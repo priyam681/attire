@@ -61,7 +61,7 @@
   {%- comment %} Headings, buttons and panels. Empty values are left out so the stylesheet's defaults apply. {% endcomment %}
   :root{
     --heading-scale:{{ settings.heading_scale | default: 100 | divided_by: 100.0 }};--body-size:{{ settings.body_size | default: 14 }}px;
-    --btn-radius:{{ settings.btn_radius | default: 2 }}px;--btn-border-width:{{ settings.btn_border_width | default: 1 }}px;--btn-pad-y:{{ settings.btn_pad_y | default: 14 }}px;--btn-pad-x:{{ settings.btn_pad_x | default: 22 }}px;
+    --btn-radius:{{ settings.btn_radius | default: 8 }}px;--btn-border-width:{{ settings.btn_border_width | default: 1 }}px;--btn-pad-y:{{ settings.btn_pad_y | default: 14 }}px;--btn-pad-x:{{ settings.btn_pad_x | default: 22 }}px;
     {% if settings.btn_size and settings.btn_size != 14 %}--btn-size:{{ settings.btn_size }}px;{% endif %}--btn-case:{{ settings.btn_case | default: 'none' }};--btn-spacing:{{ settings.btn_spacing | default: 0 }}px;--size-radius:{{ settings.size_radius | default: 2 }}px;
     {%- if settings.btn_font == 'heading' %}--btn-font:var(--font-heading);{% endif %}
   }

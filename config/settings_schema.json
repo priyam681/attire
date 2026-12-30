@@ -505,7 +505,7 @@
         "min": 0,
         "max": 40,
         "step": 1,
-        "default": 2,
+        "default": 8,
         "unit": "px"
       },
       {
