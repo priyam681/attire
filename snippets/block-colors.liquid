@@ -1,0 +1,3 @@
+{%- comment -%} A block's own Background and Text colour, as a style attribute. Expects: s (block settings), pad (optional) {%- endcomment -%}
+{%- capture css %}{% render 'color-vars', bg: s.bg_color, ink: s.text_color %}{% endcapture -%}
+{%- if css != blank %} style="{{ css }}{% if pad and s.bg_color != blank and s.bg_color != 'rgba(0,0,0,0)' %}padding:{{ pad }};{% endif %}"{% endif -%}

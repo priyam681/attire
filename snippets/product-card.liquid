@@ -5,8 +5,8 @@
     </a>
     {%- unless hide_quick %}
     <div class="quick">
-      <span>{{ settings.label_quick_add }}</span>
-      <div>{% for v in product.variants %}<button data-add="{{ v.id }}"{% unless v.available %} disabled{% endunless %}>{% if product.has_only_default_variant %}{{ settings.label_add }}{% else %}{{ v.title }}{% endif %}</button>{% endfor %}</div>
+      <span>{% render 'tx', v: settings.label_quick_add %}</span>
+      <div>{% for v in product.variants %}<button data-add="{{ v.id }}"{% unless v.available %} disabled{% endunless %}>{% if product.has_only_default_variant %}{% render 'tx', v: settings.label_add %}{% else %}{{ v.title }}{% endif %}</button>{% endfor %}</div>
     </div>
     {%- endunless %}
   </div>

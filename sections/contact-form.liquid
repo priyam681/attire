@@ -1,0 +1,117 @@
+{% render 'section-colors', section: section %}
+<div class="two" id="contact">
+  <div><h2 class="italic" style="font-size:calc(44px*var(--heading-scale,1))">{% render 'tx', v: section.settings.contact_heading %}</h2><p class="muted">{% render 'tx', v: section.settings.contact_text %}</p><p><a href="mailto:{{ section.settings.email }}">{{ section.settings.email }}</a></p></div>
+  {% form 'contact', class: 'form' %}
+    {% if form.posted_successfully? %}<p>{% render 'tx', v: section.settings.success %}</p>{% endif %}
+    {{ form.errors | default_errors }}
+    <input name="contact[name]" placeholder="{% render 'tx', v: section.settings.name, e: true %}" aria-label="{% render 'tx', v: section.settings.name, e: true %}" required>
+    <input type="email" name="contact[email]" placeholder="{% render 'tx', v: section.settings.email_field, e: true %}" aria-label="{% render 'tx', v: section.settings.email_field, e: true %}" required>
+    <label>{% render 'tx', v: section.settings.about %}<select name="contact[about]">{% assign options = section.settings.about_options | split: ',' %}{% for o in options %}{% assign opt = o | strip %}<option value="{{ opt }}">{% render 'tx', v: opt %}</option>{% endfor %}</select></label>
+    <label>{% render 'tx', v: section.settings.house %}<select name="contact[house]">{% assign houses = section.settings.houses | split: ',' %}{% for h in houses %}<option>{{ h | strip }}</option>{% endfor %}</select></label>
+    <textarea name="contact[body]" rows="4" placeholder="{% render 'tx', v: section.settings.message, e: true %}" aria-label="{% render 'tx', v: section.settings.message, e: true %}"></textarea>
+    <button class="btn"><span>{% render 'tx', v: section.settings.send %}</span><span>→</span></button>
+  {% endform %}
+</div>
+{% schema %}
+{
+ "name": "Contact form",
+ "disabled_on": {
+  "templates": [
+   "index"
+  ]
+ },
+ "settings": [
+  {
+   "type": "text",
+   "id": "contact_heading",
+   "label": "Contact heading",
+   "default": "Write to us"
+  },
+  {
+   "type": "textarea",
+   "id": "contact_text",
+   "label": "Contact text",
+   "default": "We answer within one working day, in English, French, Spanish, Russian, Chinese or Arabic."
+  },
+  {
+   "type": "text",
+   "id": "email",
+   "label": "Email",
+   "default": "atelier@example.com"
+  },
+  {
+   "type": "text",
+   "id": "name",
+   "label": "Name field",
+   "default": "Name"
+  },
+  {
+   "type": "text",
+   "id": "email_field",
+   "label": "Email field",
+   "default": "Email"
+  },
+  {
+   "type": "text",
+   "id": "about",
+   "label": "Topic field",
+   "default": "About"
+  },
+  {
+   "type": "text",
+   "id": "about_options",
+   "label": "Topics (comma separated)",
+   "default": "A fitting, An order, Alterations, Something else"
+  },
+  {
+   "type": "text",
+   "id": "house",
+   "label": "Store field",
+   "default": "House"
+  },
+  {
+   "type": "text",
+   "id": "houses",
+   "label": "Store options (comma separated)",
+   "default": "Paris, Milan, Dubai, Shanghai"
+  },
+  {
+   "type": "text",
+   "id": "message",
+   "label": "Message field",
+   "default": "Message"
+  },
+  {
+   "type": "text",
+   "id": "send",
+   "label": "Send button",
+   "default": "Send"
+  },
+  {
+   "type": "text",
+   "id": "success",
+   "label": "Thank-you message",
+   "default": "Thank you. We will answer within one working day."
+  },
+  {
+   "type": "header",
+   "content": "Colours (leave empty for theme colours)"
+  },
+  {
+   "type": "color",
+   "id": "bg_color",
+   "label": "Background colour"
+  },
+  {
+   "type": "color",
+   "id": "text_color",
+   "label": "Text colour"
+  }
+ ],
+ "presets": [
+  {
+   "name": "Contact form"
+  }
+ ]
+}
+{% endschema %}

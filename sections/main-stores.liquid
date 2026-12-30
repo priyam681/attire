@@ -1,45 +1,100 @@
-<div class="head"><h1>{{ page.title }}</h1><div class="head__side"><p>{{ section.settings.intro }}</p></div></div>
-<div class="two" style="padding-top:0">
+{% render 'section-colors', section: section %}
+<div class="two">
   {%- for block in section.blocks -%}
-    <div {{ block.shopify_attributes }}>
+    <div {{ block.shopify_attributes }}{% render 'block-colors', s: block.settings, pad: '16px' %}>
       {%- if block.settings.image -%}{{ block.settings.image | image_url: width: 1400 | image_tag }}
       {%- else -%}{%- assign file = 'store-' | append: forloop.index | append: '.jpg' -%}<img loading="lazy" width="1700" height="1275" src="{{ file | asset_url }}" alt="{{ block.settings.city }}">{%- endif -%}
       <div class="row" style="align-items:flex-start;padding-top:16px">
-        <h2 class="italic" style="font-size:56px">{{ block.settings.city }}</h2>
-        <div style="text-align:right"><a href="https://maps.google.com/?q={{ block.settings.address | url_encode }}" target="_blank" rel="noopener">{{ block.settings.address }}</a><p class="muted">{{ block.settings.hours }}</p><a href="#contact">{{ section.settings.book }}</a></div>
+        <h2 class="italic" style="font-size:calc(56px*var(--heading-scale,1))">{{ block.settings.city }}</h2>
+        <div style="text-align:right"><a href="https://maps.google.com/?q={{ block.settings.address | url_encode }}" target="_blank" rel="noopener">{{ block.settings.address }}</a><p class="muted">{% render 'tx', v: block.settings.hours %}</p><a href="#contact">{% render 'tx', v: section.settings.book %}</a></div>
       </div>
     </div>
   {%- endfor -%}
 </div>
-<div class="two" id="contact">
-  <div><h2 class="italic" style="font-size:44px">{{ section.settings.contact_heading }}</h2><p class="muted">{{ section.settings.contact_text }}</p><p><a href="mailto:{{ section.settings.email }}">{{ section.settings.email }}</a></p></div>
-  {% form 'contact', class: 'form' %}
-    {% if form.posted_successfully? %}<p>{{ section.settings.success }}</p>{% endif %}
-    {{ form.errors | default_errors }}
-    <input name="contact[name]" placeholder="{{ section.settings.name | escape }}" aria-label="{{ section.settings.name | escape }}" required>
-    <input type="email" name="contact[email]" placeholder="{{ section.settings.email_field | escape }}" aria-label="{{ section.settings.email_field | escape }}" required>
-    <label>{{ section.settings.about }}<select name="contact[about]">{% assign options = section.settings.about_options | split: ',' %}{% for o in options %}<option>{{ o | strip }}</option>{% endfor %}</select></label>
-    <label>{{ section.settings.house }}<select name="contact[house]">{% for block in section.blocks %}<option>{{ block.settings.city }}</option>{% endfor %}</select></label>
-    <textarea name="contact[body]" rows="4" placeholder="{{ section.settings.message | escape }}" aria-label="{{ section.settings.message | escape }}"></textarea>
-    <button class="btn"><span>{{ section.settings.send }}</span><span>→</span></button>
-  {% endform %}
-</div>
 {% schema %}
-{"name":"Stores","settings":[
- {"type": "textarea", "id": "intro", "label": "Intro", "default": "Four houses and one appointment book. Every fitting is private and takes about an hour."},
- {"type": "textarea", "id": "contact_text", "label": "Contact text", "default": "We answer within one working day, in English, French, Spanish, Russian, Chinese or Arabic."},
- {"type": "text", "id": "email", "label": "Email", "default": "atelier@example.com"},
- {"type": "header", "content": "Store cards and contact form"},
- {"type": "text", "id": "book", "label": "Booking link", "default": "Book a fitting →"},
- {"type": "text", "id": "contact_heading", "label": "Contact heading", "default": "Write to us"},
- {"type": "text", "id": "name", "label": "Name field", "default": "Name"},
- {"type": "text", "id": "email_field", "label": "Email field", "default": "Email"},
- {"type": "text", "id": "about", "label": "Topic field", "default": "About"},
- {"type": "text", "id": "about_options", "label": "Topics (comma separated)", "default": "A fitting, An order, Alterations, Something else"},
- {"type": "text", "id": "house", "label": "Store field", "default": "House"},
- {"type": "text", "id": "message", "label": "Message field", "default": "Message"},
- {"type": "text", "id": "send", "label": "Send button", "default": "Send"},
- {"type": "text", "id": "success", "label": "Thank-you message", "default": "Thank you. We will answer within one working day."}
-],
-"blocks":[{"type": "store", "name": "Store", "settings": [{"type": "text", "id": "city", "label": "City"}, {"type": "text", "id": "address", "label": "Address"}, {"type": "text", "id": "hours", "label": "Hours"}, {"type": "image_picker", "id": "image", "label": "Image"}]}]}
+{
+ "name": "Stores",
+ "disabled_on": {
+  "templates": [
+   "index"
+  ]
+ },
+ "settings": [
+  {
+   "type": "text",
+   "id": "book",
+   "label": "Booking link",
+   "default": "Book a fitting →"
+  },
+  {
+   "type": "header",
+   "content": "Colours (leave empty for theme colours)"
+  },
+  {
+   "type": "color",
+   "id": "bg_color",
+   "label": "Background colour"
+  },
+  {
+   "type": "color",
+   "id": "text_color",
+   "label": "Text colour"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "store",
+   "name": "Store",
+   "settings": [
+    {
+     "type": "text",
+     "id": "city",
+     "label": "City"
+    },
+    {
+     "type": "text",
+     "id": "address",
+     "label": "Address"
+    },
+    {
+     "type": "text",
+     "id": "hours",
+     "label": "Hours"
+    },
+    {
+     "type": "image_picker",
+     "id": "image",
+     "label": "Image"
+    },
+    {
+     "type": "header",
+     "content": "Colours (leave empty for theme colours)"
+    },
+    {
+     "type": "color",
+     "id": "bg_color",
+     "label": "Background colour"
+    },
+    {
+     "type": "color",
+     "id": "text_color",
+     "label": "Text colour"
+    }
+   ]
+  }
+ ],
+ "presets": [
+  {
+   "name": "Stores",
+   "blocks": [
+    {
+     "type": "store"
+    },
+    {
+     "type": "store"
+    }
+   ]
+  }
+ ]
+}
 {% endschema %}

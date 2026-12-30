@@ -1,7 +1,30 @@
-<div class="head"><h1>{{ section.settings.title }}</h1></div>
+{% render 'section-colors', section: section %}
+<div class="head"><h1>{% render 'tx', v: section.settings.title %}</h1></div>
 <div class="grid">{% for c in collections %}<a href="{{ c.url }}"><h3 class="big">{{ c.title }}</h3></a>{% endfor %}</div>
 {% schema %}
-{"name":"Collections","settings":[
- {"type": "text", "id": "title", "label": "Title", "default": "Collections"}
-]}
+{
+ "name": "Collections",
+ "settings": [
+  {
+   "type": "text",
+   "id": "title",
+   "label": "Title",
+   "default": "Collections"
+  },
+  {
+   "type": "header",
+   "content": "Colours (leave empty for theme colours)"
+  },
+  {
+   "type": "color",
+   "id": "bg_color",
+   "label": "Background colour"
+  },
+  {
+   "type": "color",
+   "id": "text_color",
+   "label": "Text colour"
+  }
+ ]
+}
 {% endschema %}

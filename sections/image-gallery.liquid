@@ -1,8 +1,9 @@
+{% render 'section-colors', section: section %}
 <div class="{% case section.settings.columns %}{% when '1' %}wide{% when '3' %}two two--three{% else %}two{% endcase %}">
   {%- for block in section.blocks -%}
-    <figure {{ block.shopify_attributes }}>
+    <figure {{ block.shopify_attributes }}{% render 'block-colors', s: block.settings, pad: '10px' %}>
       {%- render 'theme-image', image: block.settings.image, fallback: block.settings.fallback, alt: block.settings.alt -%}
-      {%- if block.settings.caption != blank -%}<figcaption>{{ block.settings.caption }}</figcaption>{%- endif -%}
+      {%- if block.settings.caption != blank -%}<figcaption>{% render 'tx', v: block.settings.caption %}</figcaption>{%- endif -%}
     </figure>
   {%- endfor -%}
 </div>
@@ -34,6 +35,20 @@
      "label": "3"
     }
    ]
+  },
+  {
+   "type": "header",
+   "content": "Colours (leave empty for theme colours)"
+  },
+  {
+   "type": "color",
+   "id": "bg_color",
+   "label": "Background colour"
+  },
+  {
+   "type": "color",
+   "id": "text_color",
+   "label": "Text colour"
   }
  ],
  "blocks": [
@@ -87,6 +102,20 @@
      "type": "text",
      "id": "caption",
      "label": "Caption"
+    },
+    {
+     "type": "header",
+     "content": "Colours (leave empty for theme colours)"
+    },
+    {
+     "type": "color",
+     "id": "bg_color",
+     "label": "Background colour"
+    },
+    {
+     "type": "color",
+     "id": "text_color",
+     "label": "Text colour"
     }
    ]
   }

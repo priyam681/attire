@@ -18,13 +18,17 @@
   {% section 'cart-drawer' %}
   <div class="drawer drawer--top" id="search-drawer" hidden>
     <form action="{{ routes.search_url }}" class="search-form">
-      <input type="search" name="q" placeholder="{{ settings.search_placeholder | escape }}" autocomplete="off" aria-label="Search">
-      <button type="button" data-close>{{ settings.label_close }}</button>
+      <input type="search" name="q" placeholder="{% render 'tx', v: settings.search_placeholder %}" autocomplete="off" aria-label="{% render 'tx', v: 'Search', e: true %}">
+      <button type="button" data-close>{% render 'tx', v: settings.label_close %}</button>
     </form>
     <div id="search-results"></div>
   </div>
   <div class="scrim" data-close hidden></div>
-  <script>window.routes={add:'{{ routes.cart_add_url }}.js',change:'{{ routes.cart_change_url }}.js',root:'{{ routes.root_url | remove_last: "/" }}/',predictive:'{{ routes.predictive_search_url }}'};window.strings={looks:{{ settings.label_looks_count | json }},chooseSize:{{ settings.error_choose_size | json }},soldOut:{{ settings.error_sold_out | json }},bagError:{{ settings.error_bag | json }}};</script>
+  {% capture t_looks %}{% render 'tx', v: settings.label_looks_count %}{% endcapture %}
+  {% capture t_size %}{% render 'tx', v: settings.error_choose_size %}{% endcapture %}
+  {% capture t_sold %}{% render 'tx', v: settings.error_sold_out %}{% endcapture %}
+  {% capture t_bag %}{% render 'tx', v: settings.error_bag %}{% endcapture %}
+  <script>window.routes={add:'{{ routes.cart_add_url }}.js',change:'{{ routes.cart_change_url }}.js',root:'{{ routes.root_url | remove_last: "/" }}/',predictive:'{{ routes.predictive_search_url }}'};window.strings={looks:{{ t_looks | json }},chooseSize:{{ t_size | json }},soldOut:{{ t_sold | json }},bagError:{{ t_bag | json }}};</script>
   <script src="{{ 'theme.js' | asset_url }}" defer></script>
 </body>
 </html>

@@ -25,14 +25,22 @@
         "type": "footer",
         "settings": {
           "brand": "Attire",
-          "heading": "Letters from the atelier",
-          "text": "Four letters a year: new looks, the mill in Biella and the hands that make them.",
           "menu": "footer",
-          "note": "∞",
-          "email_placeholder": "Your email",
-          "button": "Subscribe →",
-          "success": "Thank you. The next letter is yours."
-        }
+          "note": "∞"
+        },
+        "blocks": {
+          "newsletter": {
+            "type": "newsletter",
+            "settings": {
+              "heading": "Letters from the atelier",
+              "text": "Four letters a year: new looks, the mill in Biella and the hands that make them.",
+              "email_placeholder": "Your email",
+              "button": "Subscribe →",
+              "success": "Thank you. The next letter is yours."
+            }
+          }
+        },
+        "block_order": ["newsletter"]
       },
       "cart-drawer": {
         "type": "cart-drawer",

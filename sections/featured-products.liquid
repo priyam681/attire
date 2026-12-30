@@ -1,13 +1,20 @@
-{%- if section.settings.heading != blank -%}<h2 class="section-title">{{ section.settings.heading }}</h2>{%- endif -%}
+{% render 'section-colors', section: section %}
+{%- if section.settings.heading != blank -%}<h2 class="section-title">{% render 'tx', v: section.settings.heading %}</h2>{%- endif -%}
 <div class="grid">
+  {%- if section.settings.collection != blank -%}
+    {%- for item in section.settings.collection.products limit: section.settings.limit -%}
+      {% if item.type == 'Look' %}{% render 'look-card', look: item %}{% else %}{% render 'product-card', product: item %}{% endif %}
+    {%- endfor -%}
+  {%- else -%}
   {%- for block in section.blocks -%}
     {%- assign item = block.settings.product -%}
     {%- if item != blank -%}
-      <div {{ block.shopify_attributes }}>{% if item.type == 'Look' %}{% render 'look-card', look: item %}{% else %}{% render 'product-card', product: item %}{% endif %}</div>
+      <div {{ block.shopify_attributes }}{% render 'block-colors', s: block.settings, pad: '10px' %}>{% if item.type == 'Look' %}{% render 'look-card', look: item %}{% else %}{% render 'product-card', product: item %}{% endif %}</div>
     {%- elsif request.design_mode -%}
-      <div {{ block.shopify_attributes }}>{{ 'product-1' | placeholder_svg_tag }}</div>
+      <div {{ block.shopify_attributes }}{% render 'block-colors', s: block.settings, pad: '10px' %}>{{ 'product-1' | placeholder_svg_tag }}</div>
     {%- endif -%}
   {%- endfor -%}
+  {%- endif -%}
 </div>
 {% schema %}
 {
@@ -23,6 +30,35 @@
    "id": "heading",
    "label": "Heading",
    "default": "Selected pieces"
+  },
+  {
+   "type": "collection",
+   "id": "collection",
+   "label": "Collection",
+   "info": "Shows this collection instead of the products picked below"
+  },
+  {
+   "type": "range",
+   "id": "limit",
+   "label": "Products to show",
+   "min": 4,
+   "max": 24,
+   "step": 4,
+   "default": 8
+  },
+  {
+   "type": "header",
+   "content": "Colours (leave empty for theme colours)"
+  },
+  {
+   "type": "color",
+   "id": "bg_color",
+   "label": "Background colour"
+  },
+  {
+   "type": "color",
+   "id": "text_color",
+   "label": "Text colour"
   }
  ],
  "blocks": [
@@ -34,6 +70,20 @@
      "type": "product",
      "id": "product",
      "label": "Product"
+    },
+    {
+     "type": "header",
+     "content": "Colours (leave empty for theme colours)"
+    },
+    {
+     "type": "color",
+     "id": "bg_color",
+     "label": "Background colour"
+    },
+    {
+     "type": "color",
+     "id": "text_color",
+     "label": "Text colour"
     }
    ]
   }

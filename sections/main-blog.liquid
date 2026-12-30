@@ -1,4 +1,5 @@
-<div class="head"><h1>{{ blog.title }}</h1><div class="head__side"><p>{{ section.settings.intro }}</p></div></div>
+{% render 'section-colors', section: section %}
+<div class="head"><h1>{{ blog.title }}</h1><div class="head__side"><p>{% render 'tx', v: section.settings.intro %}</p></div></div>
 {% paginate blog.articles by 13 %}
   {%- assign first = blog.articles.first -%}
   {%- if first -%}
@@ -9,11 +10,37 @@
     {%- for article in blog.articles offset: 1 -%}
       <a href="{{ article.url }}">
         {{ article.image | image_url: width: 700 | image_tag: loading: 'lazy', alt: article.title, style: 'aspect-ratio:4/5;object-fit:cover;width:100%' }}
-        <small class="muted">{% for t in article.tags %}{% if t contains 'category:' %}{{ t | remove_first: 'category:' }} · {% endif %}{% endfor %}{{ article.published_at | date: '%B %-d, %Y' }}</small>
+        <small class="muted">{% for t in article.tags %}{% if t contains 'category:' %}{{ t | remove_first: 'category:' }} · {% endif %}{% endfor %}{{ article.published_at | date: format: 'date' }}</small>
         <h3 class="big">{{ article.title }}</h3><p class="muted">{{ article.excerpt_or_content | strip_html | truncate: 140 }}</p>
       </a>
     {%- endfor -%}
   </div>
   {{ paginate | default_pagination }}
 {% endpaginate %}
-{% schema %}{"name":"Journal","settings":[{"type":"textarea","id":"intro","label":"Intro","default":"Notes from the workroom, the mill and the cities we keep stores in."}]}{% endschema %}
+{% schema %}
+{
+ "name": "Journal",
+ "settings": [
+  {
+   "type": "textarea",
+   "id": "intro",
+   "label": "Intro",
+   "default": "Notes from the workroom, the mill and the cities we keep stores in."
+  },
+  {
+   "type": "header",
+   "content": "Colours (leave empty for theme colours)"
+  },
+  {
+   "type": "color",
+   "id": "bg_color",
+   "label": "Background colour"
+  },
+  {
+   "type": "color",
+   "id": "text_color",
+   "label": "Text colour"
+  }
+ ]
+}
+{% endschema %}

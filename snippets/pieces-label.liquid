@@ -1,0 +1,17 @@
+{%- comment -%}
+  "3 pieces" from the look's piece1: … piece9: tags. Prints nothing when there are none.
+  Expects: look, many (text with [count]), one (text for a single piece)
+{%- endcomment -%}
+{%- assign count = 0 -%}
+{%- for i in (1..9) -%}
+  {%- assign prefix = 'piece' | append: i | append: ':' -%}
+  {%- for tag in look.tags -%}
+    {%- assign head = tag | slice: 0, 7 -%}
+    {%- if head == prefix -%}{%- assign count = count | plus: 1 -%}{%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- if count > 0 -%}
+  {%- if count == 1 -%}{%- assign text = one -%}{%- else -%}{%- assign text = many -%}{%- endif -%}
+  {%- capture out -%}{% render 'tx', v: text %}{%- endcapture -%}
+  {{- out | replace: '[count]', count -}}
+{%- endif -%}

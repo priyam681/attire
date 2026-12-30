@@ -1,5 +1,11 @@
 {
   "sections": {
+    "heading": {
+      "type": "page-heading",
+      "settings": {
+        "intro": "Four houses and one appointment book. Every fitting is private and takes about an hour."
+      }
+    },
     "main": {
       "type": "main-stores",
       "blocks": {
@@ -15,7 +21,7 @@
           "type": "store",
           "settings": {
             "city": "Milan",
-            "address": "Via Ges\u00f9 9, 20121",
+            "address": "Via Gesù 9, 20121",
             "hours": "Monday to Saturday, 10 to 19"
           }
         },
@@ -42,9 +48,17 @@
         "dubai",
         "shanghai"
       ]
+    },
+    "contact": {
+      "type": "contact-form",
+      "settings": {
+        "houses": "Paris, Milan, Dubai, Shanghai"
+      }
     }
   },
   "order": [
-    "main"
+    "heading",
+    "main",
+    "contact"
   ]
 }

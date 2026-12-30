@@ -9,7 +9,7 @@
 .stepin{position:fixed;inset:0;z-index:10;display:grid;grid-template-columns:340px 1fr 460px;gap:24px;padding:92px 67px 34px 64px}
 .stepin::before{content:'';position:fixed;inset:0;z-index:-1;background:color-mix(in srgb,var(--bg) 75%,transparent);backdrop-filter:blur(18px);animation:stepin-fade .5s ease both}
 .stepin__text{display:flex;flex-direction:column;justify-content:space-between;padding:40px 16px;grid-column:1}
-.stepin h2{font-size:64px;font-style:italic;font-weight:300}
+.stepin h2{font-size:calc(64px*var(--heading-scale,1));font-style:italic;font-weight:300}
 .stepin [data-nav] em{font-size:18px}
 .stepin__figure{position:fixed;left:41vw;top:100px;height:calc(100vh - 135px);transform:translateX(-50%);pointer-events:none}
 .stepin__figure img{height:100%;width:auto;max-width:none}

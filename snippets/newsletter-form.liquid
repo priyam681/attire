@@ -1,0 +1,11 @@
+{%- comment -%} Newsletter signup. Usage: {% render 'newsletter-form', settings: block.settings, id: block.id %} {%- endcomment -%}
+{%- if settings.heading != blank -%}<h2>{% render 'tx', v: settings.heading %}</h2>{%- endif -%}
+{%- if settings.text != blank -%}<p>{% render 'tx', v: settings.text %}</p>{%- endif -%}
+{%- assign form_id = 'newsletter-' | append: id -%}
+{% form 'customer', id: form_id, class: 'newsletter' %}
+  <input type="hidden" name="contact[tags]" value="newsletter">
+  <input type="email" name="contact[email]" placeholder="{% render 'tx', v: settings.email_placeholder %}" required aria-label="{% render 'tx', v: settings.email_placeholder %}">
+  <button>{% render 'tx', v: settings.button %}</button>
+  {% if form.posted_successfully? %}<p>{% render 'tx', v: settings.success %}</p>{% endif %}
+  {{ form.errors | default_errors }}
+{% endform %}

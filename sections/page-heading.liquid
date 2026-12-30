@@ -1,6 +1,24 @@
-<div class="head"><h1>{{ section.settings.title | default: page.title }}</h1>
-  {%- if section.settings.intro != blank -%}<div class="head__side"><p>{{ section.settings.intro }}</p></div>{%- endif -%}
+{% render 'section-colors', section: section %}
+{%- assign st = section.settings -%}
+{%- assign source = st.collection | default: collection -%}
+{%- assign t_title = st.title | default: source.title | default: page.title -%}
+<div class="head">
+  <div>
+    <h1>{% render 'tx', v: t_title %}</h1>
+    {%- if st.show_description and source.description != blank -%}<div class="head__desc muted">{{ source.description }}</div>{%- endif -%}
+  </div>
+  {%- if st.season != blank or st.note != blank -%}
+    <div class="head__meta head__side">
+      <em>{% render 'tx', v: st.season %}</em><small>{% capture t_note %}{% render 'tx', v: st.note %}{% endcapture %}{% render 'counts-note', text: t_note %}</small>
+      {%- if st.intro != blank -%}<p>{% render 'tx', v: st.intro %}</p>{%- endif -%}
+    </div>
+  {%- elsif st.intro != blank -%}
+    <div class="head__side"><p>{% render 'tx', v: st.intro %}</p></div>
+  {%- endif -%}
 </div>
+{%- if st.show_image and source.image -%}
+<div class="wide banner">{{ source.image | image_url: width: 2400 | image_tag: widths: '750,1200,1800,2400', sizes: '100vw', alt: source.title }}</div>
+{%- endif -%}
 {% schema %}
 {
  "name": "Page heading",
@@ -13,12 +31,56 @@
   {
    "type": "text",
    "id": "title",
-   "label": "Title (empty = page title)"
+   "label": "Title",
+   "info": "Leave empty to use the collection or page title"
   },
   {
    "type": "textarea",
    "id": "intro",
    "label": "Intro"
+  },
+  {
+   "type": "text",
+   "id": "season",
+   "label": "Season"
+  },
+  {
+   "type": "text",
+   "id": "note",
+   "label": "Note",
+   "info": "[looks] and [pieces] show the live counts"
+  },
+  {
+   "type": "collection",
+   "id": "collection",
+   "label": "Collection",
+   "info": "Only needed outside collection pages"
+  },
+  {
+   "type": "checkbox",
+   "id": "show_description",
+   "label": "Show collection description",
+   "default": false
+  },
+  {
+   "type": "checkbox",
+   "id": "show_image",
+   "label": "Show collection image",
+   "default": false
+  },
+  {
+   "type": "header",
+   "content": "Colours (leave empty for theme colours)"
+  },
+  {
+   "type": "color",
+   "id": "bg_color",
+   "label": "Background colour"
+  },
+  {
+   "type": "color",
+   "id": "text_color",
+   "label": "Text colour"
   }
  ],
  "presets": [

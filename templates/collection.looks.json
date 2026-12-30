@@ -1,10 +1,19 @@
 {
   "sections": {
+    "heading": {
+      "type": "page-heading",
+      "settings": {
+        "title": "The looks",
+        "season": "Autumn–Winter 2026",
+        "note": "[looks] looks, [pieces] pieces"
+      }
+    },
     "main": {
       "type": "main-looks"
     }
   },
   "order": [
+    "heading",
     "main"
   ]
 }

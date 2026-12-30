@@ -2,12 +2,12 @@
 {%- for block in blocks -%}
   {%- case block.type -%}
     {%- when 'heading' -%}
-      {%- if block.settings.size == 'h3' -%}<h3 {{ block.shopify_attributes }}>{{ block.settings.heading }}</h3>
-      {%- else -%}<h2 {{ block.shopify_attributes }}>{{ block.settings.heading }}</h2>{%- endif -%}
+      {%- if block.settings.size == 'h3' -%}<h3 {{ block.shopify_attributes }}{% render 'block-colors', s: block.settings, pad: '8px 16px' %}>{% render 'tx', v: block.settings.heading %}</h3>
+      {%- else -%}<h2 {{ block.shopify_attributes }}{% render 'block-colors', s: block.settings, pad: '8px 16px' %}>{% render 'tx', v: block.settings.heading %}</h2>{%- endif -%}
     {%- when 'text' -%}
-      <div {{ block.shopify_attributes }}>{{ block.settings.text }}</div>
+      <div {{ block.shopify_attributes }}{% render 'block-colors', s: block.settings, pad: '16px' %}>{% render 'tx', v: block.settings.text %}</div>
     {%- when 'button' -%}
       {%- assign url = routes.collections_url | append: '/collection' -%}
-      <p {{ block.shopify_attributes }}><a class="btn btn--line btn--auto" href="{{ block.settings.link | default: url }}">{{ block.settings.label }}</a></p>
+      <p {{ block.shopify_attributes }}><a class="btn btn--line btn--auto" href="{{ block.settings.link | default: url }}"{% render 'block-colors', s: block.settings %}>{% render 'tx', v: block.settings.label %}</a></p>
   {%- endcase -%}
 {%- endfor -%}

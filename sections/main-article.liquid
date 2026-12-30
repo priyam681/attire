@@ -1,19 +1,42 @@
+{% render 'section-colors', section: section %}
 <div class="prose" style="padding-bottom:0">
   <a href="{{ blog.url }}">← {{ blog.title }}</a>
-  <p class="muted">{% for t in article.tags %}{% if t contains 'category:' %}{{ t | remove_first: 'category:' }} · {% endif %}{% endfor %}{{ article.published_at | date: '%B %-d, %Y' }}</p>
+  <p class="muted">{% for t in article.tags %}{% if t contains 'category:' %}{{ t | remove_first: 'category:' }} · {% endif %}{% endfor %}{{ article.published_at | date: format: 'date' }}</p>
   <h2>{{ article.title }}</h2>
   {% if article.excerpt != blank %}<p class="muted">{{ article.excerpt | strip_html }}</p>{% endif %}
 </div>
 {%- if article.image -%}<div class="wide">{{ article.image | image_url: width: 2000 | image_tag: alt: article.title }}</div>{%- endif -%}
 <div class="prose">{{ article.content }}</div>
-<h2 class="section-title">{{ section.settings.products_heading }}</h2>
+<h2 class="section-title">{% render 'tx', v: section.settings.products_heading %}</h2>
 <div class="grid">
   {%- for t in article.tags -%}
     {%- if t contains 'product:' -%}{%- assign h = t | remove_first: 'product:' -%}{%- assign p = all_products[h] -%}{%- if p.title != blank -%}{% render 'product-card', product: p %}{%- endif -%}{%- endif -%}
   {%- endfor -%}
 </div>
 {% schema %}
-{"name":"Article","settings":[
- {"type": "text", "id": "products_heading", "label": "Products heading", "default": "In this story"}
-]}
+{
+ "name": "Article",
+ "settings": [
+  {
+   "type": "text",
+   "id": "products_heading",
+   "label": "Products heading",
+   "default": "In this story"
+  },
+  {
+   "type": "header",
+   "content": "Colours (leave empty for theme colours)"
+  },
+  {
+   "type": "color",
+   "id": "bg_color",
+   "label": "Background colour"
+  },
+  {
+   "type": "color",
+   "id": "text_color",
+   "label": "Text colour"
+  }
+ ]
+}
 {% endschema %}

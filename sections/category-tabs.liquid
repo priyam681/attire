@@ -1,0 +1,56 @@
+{% render 'section-colors', section: section %}
+{%- assign base = routes.collections_url | append: '/collection' -%}
+{%- if section.settings.collection != blank -%}{%- assign base = section.settings.collection.url -%}{%- endif -%}
+<div class="bar">
+  <div class="bar__tabs">
+    {% render 'category-tabs', base: base, menu: section.settings.category_menu, all_label: section.settings.all_label %}
+  </div>
+</div>
+{% schema %}
+{
+ "name": "Category tabs",
+ "disabled_on": {
+  "templates": [
+   "index"
+  ]
+ },
+ "settings": [
+  {
+   "type": "collection",
+   "id": "collection",
+   "label": "Collection for the All tab"
+  },
+  {
+   "type": "link_list",
+   "id": "category_menu",
+   "label": "Category tabs menu",
+   "info": "Each link in the menu is one tab. The All tab is added first."
+  },
+  {
+   "type": "text",
+   "id": "all_label",
+   "label": "All tab",
+   "default": "All"
+  },
+  {
+   "type": "header",
+   "content": "Colours (leave empty for theme colours)"
+  },
+  {
+   "type": "color",
+   "id": "bg_color",
+   "label": "Background colour"
+  },
+  {
+   "type": "color",
+   "id": "text_color",
+   "label": "Text colour"
+  }
+ ],
+ "presets": [
+  {
+   "name": "Category tabs"
+  }
+ ]
+}
+{% endschema %}

@@ -1,8 +1,9 @@
+{% render 'section-colors', section: section %}
 {%- assign picked = 0 -%}
 {%- for block in section.blocks -%}
   {%- if block.settings.product != blank -%}{%- assign picked = picked | plus: 1 -%}{%- endif -%}
 {%- endfor -%}
-<div class="wall" data-wall data-look-label="{{ settings.label_look | escape }}">
+<div class="wall" data-wall data-look-label="{% render 'tx', v: settings.label_look, e: true %}">
   {%- if picked > 0 -%}
     {%- for block in section.blocks -%}
       {%- if block.settings.product != blank -%}{% render 'wall-item', p: block.settings.product %}{%- endif -%}
@@ -20,25 +21,81 @@
     {%- endfor -%}
     {%- assign picked = handles.size -%}
   {%- endif -%}
-  {%- if picked == 0 -%}<p class="wall__empty">{{ section.settings.empty }}</p>{%- endif -%}
+  {%- if picked == 0 -%}<p class="wall__empty">{% render 'tx', v: section.settings.empty %}</p>{%- endif -%}
 </div>
 <div class="wall__fade wall__fade--top"></div><div class="wall__fade wall__fade--bottom"></div>
 <div class="wall__caption" aria-hidden="true"><em></em><small></small></div>
-<div class="wall__cursor" aria-hidden="true"><span>{{ section.settings.cursor }}</span></div>
-<p class="wall__hint">{{ section.settings.hint }}</p>
-<p class="wall__scroll">{{ section.settings.scroll }}</p>
+<div class="wall__cursor" aria-hidden="true"><span>{% render 'tx', v: section.settings.cursor %}</span></div>
+<p class="wall__hint">{% render 'tx', v: section.settings.hint %}</p>
+<p class="wall__scroll">{% render 'tx', v: section.settings.scroll %}</p>
 <div class="stepin" id="stepin" hidden></div>
 {{ 'wall.css' | asset_url | stylesheet_tag }}
 <script src="{{ 'wall.js' | asset_url }}" defer></script>
 {% schema %}
-{"name":"Look wall","max_blocks":50,
-"blocks":[{"type":"product","name":"Product","settings":[{"type":"product","id":"product","label":"Product"}]}],
-"settings":[
- {"type": "paragraph", "content": "Add a Product block for each item to show, in order. With no products picked, the wall uses the collection below, or else all looks."},
- {"type": "collection", "id": "collection", "label": "Collection"},
- {"type": "text", "id": "hint", "label": "Bottom hint", "default": "Drag to wander  ·  Click a look to step closer"},
- {"type": "text", "id": "scroll", "label": "Scroll hint", "default": "Scroll to move through"},
- {"type": "text", "id": "cursor", "label": "Cursor label", "default": "View"},
- {"type": "textarea", "id": "empty", "label": "Message when there are no looks", "default": "Import the products and create a collection with the handle “looks” to fill this wall."}
-]}
+{
+ "name": "Look wall",
+ "max_blocks": 50,
+ "blocks": [
+  {
+   "type": "product",
+   "name": "Product",
+   "settings": [
+    {
+     "type": "product",
+     "id": "product",
+     "label": "Product"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "type": "paragraph",
+   "content": "Add a Product block for each item to show, in order. With no products picked, the wall uses the collection below, or else all looks."
+  },
+  {
+   "type": "collection",
+   "id": "collection",
+   "label": "Collection"
+  },
+  {
+   "type": "text",
+   "id": "hint",
+   "label": "Bottom hint",
+   "default": "Drag to wander  ·  Click a look to step closer"
+  },
+  {
+   "type": "text",
+   "id": "scroll",
+   "label": "Scroll hint",
+   "default": "Scroll to move through"
+  },
+  {
+   "type": "text",
+   "id": "cursor",
+   "label": "Cursor label",
+   "default": "View"
+  },
+  {
+   "type": "textarea",
+   "id": "empty",
+   "label": "Message when there are no looks",
+   "default": "Import the products and create a collection with the handle “looks” to fill this wall."
+  },
+  {
+   "type": "header",
+   "content": "Colours (leave empty for theme colours)"
+  },
+  {
+   "type": "color",
+   "id": "bg_color",
+   "label": "Background colour"
+  },
+  {
+   "type": "color",
+   "id": "text_color",
+   "label": "Text colour"
+  }
+ ]
+}
 {% endschema %}

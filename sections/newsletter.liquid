@@ -1,0 +1,60 @@
+{% render 'section-colors', section: section %}
+<div class="news-section">
+  {%- render 'newsletter-form', settings: section.settings, id: section.id -%}
+</div>
+{% schema %}
+{
+ "name": "Newsletter",
+ "settings": [
+  {
+   "type": "text",
+   "id": "heading",
+   "label": "Heading",
+   "default": "Letters from the atelier"
+  },
+  {
+   "type": "textarea",
+   "id": "text",
+   "label": "Text",
+   "default": "Four letters a year: new looks, the mill in Biella and the hands that make them."
+  },
+  {
+   "type": "text",
+   "id": "email_placeholder",
+   "label": "Email placeholder",
+   "default": "Your email"
+  },
+  {
+   "type": "text",
+   "id": "button",
+   "label": "Button",
+   "default": "Subscribe →"
+  },
+  {
+   "type": "text",
+   "id": "success",
+   "label": "Thank-you message",
+   "default": "Thank you. The next letter is yours."
+  },
+  {
+   "type": "header",
+   "content": "Colours (leave empty for theme colours)"
+  },
+  {
+   "type": "color",
+   "id": "bg_color",
+   "label": "Background colour"
+  },
+  {
+   "type": "color",
+   "id": "text_color",
+   "label": "Text colour"
+  }
+ ],
+ "presets": [
+  {
+   "name": "Newsletter"
+  }
+ ]
+}
+{% endschema %}

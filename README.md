@@ -22,6 +22,11 @@
 - Page and section text: theme editor, on the section itself (header, footer, bag, each page template).
 - Shared wording (buttons, messages, look labels): theme editor → Theme settings.
 - Colours and fonts: theme editor → Theme settings. To change fonts, turn off "Use original fonts" first.
+- Page width (preset or custom px / %) and left-right padding (desktop and mobile, px / %): Theme settings → Layout.
+- Heading size, weight, style and colour, and body text size: Theme settings → Headings and text.
+- All buttons: Theme settings → Buttons.
+- One section or block: click it in the theme editor → Background colour and Text colour. Leave empty for the theme colours; a chosen colour is used in light and dark mode.
+- Look pop-up and search panel colours: Theme settings → Pop-up and search colours.
 - Products, collections, pages and articles: Shopify admin.
 
 ## Collection page

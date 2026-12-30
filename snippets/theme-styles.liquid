@@ -1,7 +1,7 @@
 {%- comment -%} Colours and fonts from Theme settings, as CSS variables. {%- endcomment -%}
 {%- if settings.original_fonts -%}
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Manrope:wght@400;500&display=swap" rel="stylesheet">
 {%- endif -%}
 <style>
 {%- unless settings.original_fonts -%}
@@ -21,8 +21,14 @@
   {{ body | font_face: font_display: 'swap' }}
   {{ body_bold | font_face: font_display: 'swap' }}
   {{ logo | font_face: font_display: 'swap' }}
+  {%- if settings.heading_weight != 'default' %}
+  {%- assign heading_chosen = heading | font_modify: 'weight', settings.heading_weight %}
+  {{ heading_chosen | font_modify: 'style', 'normal' | font_face: font_display: 'swap' }}
+  {{ heading_chosen | font_modify: 'style', 'italic' | font_face: font_display: 'swap' }}
+  {%- endif %}
 {%- endunless %}
   :root{
+    --page-width:{% if settings.page_width == blank or settings.page_width == 'full' or settings.page_width == 'custom' %}100vw{% else %}{{ settings.page_width }}px{% endif %};
     {%- if settings.original_fonts %}
     --font-heading:'Cormorant Garamond',serif;--font-body:Manrope,sans-serif;--body-weight:400;
     --font-logo:'Bodoni Moda',serif;--logo-style:italic;--logo-weight:400;
@@ -35,4 +41,52 @@
     --footer-bg:{{ settings.footer_bg }};--footer-ink:{{ settings.footer_ink }};--footer-muted:{{ settings.footer_muted }};
   }
   .dark{--bg:{{ settings.dark_bg }};--ink:{{ settings.dark_ink }};--muted:{{ settings.dark_muted }};--accent:{{ settings.dark_accent }};--accent-ink:{{ settings.dark_accent_ink }};--panel:{{ settings.dark_panel }};--stage-centre:{{ settings.dark_stage_centre }};--stage-edge:{{ settings.dark_stage_edge }};--wall-centre:{{ settings.dark_wall_centre }};--wall-edge:{{ settings.dark_wall_edge }};}
+  {%- comment %} Custom page width and side padding. % means a share of the screen width (vw). {% endcomment %}
+  {%- if settings.page_width == 'custom' and settings.page_width_value > 0 %}
+    {%- if settings.page_width_unit == 'percent' -%}
+      {%- assign width = settings.page_width_value | at_least: 30 | at_most: 100 | append: 'vw' -%}
+    {%- else -%}
+      {%- assign width = settings.page_width_value | at_least: 320 | append: 'px' -%}
+    {%- endif %}
+  @media(min-width:991px){:root{--page-width:{{ width }}}}
+  {%- endif %}
+  {%- assign side = settings.gutter_desktop | default: 32 | at_least: 0 -%}
+  {%- assign side_unit = 'px' -%}
+  {%- if settings.gutter_desktop_unit == 'percent' -%}{%- assign side = side | at_most: 20 -%}{%- assign side_unit = 'vw' -%}{%- endif %}
+  :root{--gutter:{{ side }}{{ side_unit }}}
+  {%- assign side = settings.gutter_mobile | default: 16 | at_least: 0 -%}
+  {%- assign side_unit = 'px' -%}
+  {%- if settings.gutter_mobile_unit == 'percent' -%}{%- assign side = side | at_most: 20 -%}{%- assign side_unit = 'vw' -%}{%- endif %}
+  @media(max-width:990px){:root{--gutter:{{ side }}{{ side_unit }}}}
+  {%- comment %} Headings, buttons and panels. Empty values are left out so the stylesheet's defaults apply. {% endcomment %}
+  :root{
+    --heading-scale:{{ settings.heading_scale | default: 100 | divided_by: 100.0 }};--body-size:{{ settings.body_size | default: 14 }}px;
+    --btn-radius:{{ settings.btn_radius | default: 2 }}px;--btn-border-width:{{ settings.btn_border_width | default: 1 }}px;--btn-pad-y:{{ settings.btn_pad_y | default: 14 }}px;--btn-pad-x:{{ settings.btn_pad_x | default: 22 }}px;
+    {% if settings.btn_size and settings.btn_size != 14 %}--btn-size:{{ settings.btn_size }}px;{% endif %}--btn-case:{{ settings.btn_case | default: 'none' }};--btn-spacing:{{ settings.btn_spacing | default: 0 }}px;--size-radius:{{ settings.size_radius | default: 2 }}px;
+    {%- if settings.btn_font == 'heading' %}--btn-font:var(--font-heading);{% endif %}
+  }
+  {%- assign names = 'btn_bg,btn_ink,btn_border,btn_hover_bg,btn_hover_ink,btn2_bg,btn2_ink,btn2_border,btn2_hover_bg,btn2_hover_ink,selected_bg,selected_ink' | split: ',' %}
+  :root{ {%- for name in names -%}
+    {%- assign value = settings[name] -%}
+    {%- if value != blank and value != 'rgba(0,0,0,0)' -%}--{{ name | replace: '_', '-' }}:{{ value }};{%- endif -%}
+  {%- endfor -%} }
+  {%- if settings.heading_color != blank and settings.heading_color != 'rgba(0,0,0,0)' %}
+  :root{--heading-color:{{ settings.heading_color }}}
+  {%- endif %}
+  {%- if settings.dark_heading_color != blank and settings.dark_heading_color != 'rgba(0,0,0,0)' %}
+  .dark{--heading-color:{{ settings.dark_heading_color }}}
+  {%- elsif settings.heading_color != blank %}
+  .dark{--heading-color:initial}
+  {%- endif %}
+  h1,h2,h3,.section-title{
+    {%- if settings.heading_weight != blank and settings.heading_weight != 'default' %}font-weight:{{ settings.heading_weight }}!important;{% endif -%}
+    {%- if settings.heading_style != blank and settings.heading_style != 'default' %}font-style:{{ settings.heading_style }}!important;{% endif -%}
+    {%- if settings.heading_case != blank and settings.heading_case != 'none' %}text-transform:{{ settings.heading_case }};{% endif -%}
+    {%- if settings.heading_spacing and settings.heading_spacing != 0 %}letter-spacing:{{ settings.heading_spacing }}px!important;{% endif -%}
+  }
+  {%- if settings.btn_weight != blank and settings.btn_weight != 'default' %}
+  .btn{font-weight:{{ settings.btn_weight }}}
+  {%- endif %}
+  #stepin .stepin__panel{ {%- render 'color-vars', bg: settings.popup_bg, ink: settings.popup_ink -%} }
+  #search-drawer{ {%- render 'color-vars', bg: settings.search_bg, ink: settings.search_ink -%} }
 </style>

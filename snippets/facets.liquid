@@ -7,8 +7,8 @@
     <div class="facet__body">
     {%- if filter.type == 'price_range' -%}
       <div class="facet__price">
-        <input type="number" min="0" step="any" name="{{ filter.min_value.param_name }}" placeholder="{{ from | escape }}" aria-label="{{ from | escape }}"{% if filter.min_value.value != nil %} value="{{ filter.min_value.value | divided_by: 100.0 }}"{% endif %}{% if auto %} onchange="this.form.submit()"{% endif %}>
-        <input type="number" min="0" step="any" name="{{ filter.max_value.param_name }}" placeholder="{{ filter.range_max | divided_by: 100.0 | ceil }}" aria-label="{{ to | escape }}"{% if filter.max_value.value != nil %} value="{{ filter.max_value.value | divided_by: 100.0 }}"{% endif %}{% if auto %} onchange="this.form.submit()"{% endif %}>
+        <input type="number" min="0" step="any" name="{{ filter.min_value.param_name }}" placeholder="{% render 'tx', v: from, e: true %}" aria-label="{% render 'tx', v: from, e: true %}"{% if filter.min_value.value != nil %} value="{{ filter.min_value.value | divided_by: 100.0 }}"{% endif %}{% if auto %} onchange="this.form.submit()"{% endif %}>
+        <input type="number" min="0" step="any" name="{{ filter.max_value.param_name }}" placeholder="{{ filter.range_max | divided_by: 100.0 | ceil }}" aria-label="{% render 'tx', v: to, e: true %}"{% if filter.max_value.value != nil %} value="{{ filter.max_value.value | divided_by: 100.0 }}"{% endif %}{% if auto %} onchange="this.form.submit()"{% endif %}>
       </div>
     {%- else -%}
       {%- for v in filter.values -%}

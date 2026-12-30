@@ -1,0 +1,12 @@
+{%- comment -%} Translates built-in theme text by its English wording (locales: str.*). Unknown text, such as your own edits or Translate & Adapt, shows as it is. Pass e: true inside attributes. {%- endcomment -%}
+{%- assign out = '' -%}
+{%- unless request.locale.primary -%}
+  {%- assign slug = v | replace: '→', ' arrow' | replace: '←', 'back ' | strip_html | handleize | truncate: 80, '' -%}
+  {%- if slug != blank -%}
+    {%- assign key = 'str.' | append: slug -%}
+    {%- if v contains '<' -%}{%- assign key = key | append: '_html' -%}{%- endif -%}
+    {%- assign out = key | t -%}
+    {%- if out contains 'translation missing' -%}{%- assign out = '' -%}{%- endif -%}
+  {%- endif -%}
+{%- endunless -%}
+{%- if out != '' -%}{{ out }}{%- elsif e -%}{{ v | escape }}{%- else -%}{{ v }}{%- endif -%}

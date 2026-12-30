@@ -2,9 +2,17 @@
   "sections": {
     "main": {
       "type": "home-wall"
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "heading": "Letters from the atelier",
+        "text": ""
+      }
     }
   },
   "order": [
-    "main"
+    "main",
+    "newsletter"
   ]
 }

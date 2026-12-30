@@ -1,3 +1,4 @@
+{% render 'section-colors', section: section %}
 <div class="two{% if section.settings.image_right %} two--flip{% endif %}">
   <div>{% render 'theme-image', image: section.settings.image, fallback: section.settings.fallback, alt: section.settings.alt %}</div>
   <div class="prose" style="align-self:center">{% render 'content-blocks', blocks: section.blocks %}</div>
@@ -58,6 +59,20 @@
    "id": "image_right",
    "label": "Image on the right",
    "default": false
+  },
+  {
+   "type": "header",
+   "content": "Colours (leave empty for theme colours)"
+  },
+  {
+   "type": "color",
+   "id": "bg_color",
+   "label": "Background colour"
+  },
+  {
+   "type": "color",
+   "id": "text_color",
+   "label": "Text colour"
   }
  ],
  "blocks": [
@@ -86,6 +101,20 @@
        "label": "Small"
       }
      ]
+    },
+    {
+     "type": "header",
+     "content": "Colours (leave empty for theme colours)"
+    },
+    {
+     "type": "color",
+     "id": "bg_color",
+     "label": "Background colour"
+    },
+    {
+     "type": "color",
+     "id": "text_color",
+     "label": "Text colour"
     }
    ]
   },
@@ -98,6 +127,20 @@
      "id": "text",
      "label": "Text",
      "default": "<p>Write your text here.</p>"
+    },
+    {
+     "type": "header",
+     "content": "Colours (leave empty for theme colours)"
+    },
+    {
+     "type": "color",
+     "id": "bg_color",
+     "label": "Background colour"
+    },
+    {
+     "type": "color",
+     "id": "text_color",
+     "label": "Text colour"
     }
    ]
   },
@@ -115,6 +158,20 @@
      "type": "url",
      "id": "link",
      "label": "Link (empty = the collection)"
+    },
+    {
+     "type": "header",
+     "content": "Colours (leave empty for theme colours)"
+    },
+    {
+     "type": "color",
+     "id": "bg_color",
+     "label": "Background colour"
+    },
+    {
+     "type": "color",
+     "id": "text_color",
+     "label": "Text colour"
     }
    ]
   }

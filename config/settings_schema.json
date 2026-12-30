@@ -8,6 +8,112 @@
     "theme_support_url": "https://help.shopify.com"
   },
   {
+    "name": "Layout",
+    "settings": [
+      {
+        "type": "select",
+        "id": "page_width",
+        "label": "Page width",
+        "options": [
+          {
+            "value": "full",
+            "label": "Full width"
+          },
+          {
+            "value": "1200",
+            "label": "Narrow (1200px)"
+          },
+          {
+            "value": "1440",
+            "label": "Medium (1440px)"
+          },
+          {
+            "value": "1680",
+            "label": "Wide (1680px)"
+          },
+          {
+            "value": "custom",
+            "label": "Custom"
+          }
+        ],
+        "default": "custom",
+        "info": "On large screens, keeps the content centred. Backgrounds and the home wall stay full width."
+      },
+      {
+        "type": "number",
+        "id": "page_width_value",
+        "label": "Custom page width",
+        "default": 1920,
+        "info": "Used when Page width is Custom. For %, enter a value from 30 to 100. Applies on desktop only."
+      },
+      {
+        "type": "select",
+        "id": "page_width_unit",
+        "label": "Custom page width unit",
+        "options": [
+          {
+            "value": "px",
+            "label": "px"
+          },
+          {
+            "value": "percent",
+            "label": "% of screen width"
+          }
+        ],
+        "default": "px"
+      },
+      {
+        "type": "header",
+        "content": "Side padding (left and right)"
+      },
+      {
+        "type": "number",
+        "id": "gutter_desktop",
+        "label": "Desktop",
+        "default": 32
+      },
+      {
+        "type": "select",
+        "id": "gutter_desktop_unit",
+        "label": "Desktop unit",
+        "options": [
+          {
+            "value": "px",
+            "label": "px"
+          },
+          {
+            "value": "percent",
+            "label": "% of screen width"
+          }
+        ],
+        "default": "px"
+      },
+      {
+        "type": "number",
+        "id": "gutter_mobile",
+        "label": "Mobile",
+        "default": 16
+      },
+      {
+        "type": "select",
+        "id": "gutter_mobile_unit",
+        "label": "Mobile unit",
+        "options": [
+          {
+            "value": "px",
+            "label": "px"
+          },
+          {
+            "value": "percent",
+            "label": "% of screen width"
+          }
+        ],
+        "default": "px",
+        "info": "% can be up to 20."
+      }
+    ]
+  },
+  {
     "name": "Colours",
     "settings": [
       {
@@ -193,6 +299,393 @@
     ]
   },
   {
+    "name": "Headings and text",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "Applies to the whole store. The heading font itself is chosen under Fonts."
+      },
+      {
+        "type": "header",
+        "content": "Headings"
+      },
+      {
+        "type": "range",
+        "id": "heading_scale",
+        "label": "Size",
+        "min": 60,
+        "max": 160,
+        "step": 5,
+        "default": 100,
+        "unit": "%"
+      },
+      {
+        "type": "select",
+        "id": "heading_weight",
+        "label": "Weight",
+        "options": [
+          {
+            "value": "default",
+            "label": "Theme default"
+          },
+          {
+            "value": "300",
+            "label": "Light"
+          },
+          {
+            "value": "400",
+            "label": "Regular"
+          },
+          {
+            "value": "500",
+            "label": "Medium"
+          },
+          {
+            "value": "600",
+            "label": "Semi bold"
+          },
+          {
+            "value": "700",
+            "label": "Bold"
+          }
+        ],
+        "default": "default"
+      },
+      {
+        "type": "select",
+        "id": "heading_style",
+        "label": "Style",
+        "options": [
+          {
+            "value": "default",
+            "label": "Theme default"
+          },
+          {
+            "value": "normal",
+            "label": "Upright"
+          },
+          {
+            "value": "italic",
+            "label": "Italic"
+          }
+        ],
+        "default": "default"
+      },
+      {
+        "type": "select",
+        "id": "heading_case",
+        "label": "Letter case",
+        "options": [
+          {
+            "value": "none",
+            "label": "As typed"
+          },
+          {
+            "value": "uppercase",
+            "label": "UPPERCASE"
+          },
+          {
+            "value": "capitalize",
+            "label": "Capitalise"
+          }
+        ],
+        "default": "none"
+      },
+      {
+        "type": "range",
+        "id": "heading_spacing",
+        "label": "Letter spacing",
+        "min": -2,
+        "max": 10,
+        "step": 1,
+        "default": 0,
+        "unit": "px"
+      },
+      {
+        "type": "color",
+        "id": "heading_color",
+        "label": "Heading colour (light mode)",
+        "info": "Empty = same as text"
+      },
+      {
+        "type": "color",
+        "id": "dark_heading_color",
+        "label": "Heading colour (dark mode)",
+        "info": "Empty = same as text"
+      },
+      {
+        "type": "header",
+        "content": "Body text"
+      },
+      {
+        "type": "range",
+        "id": "body_size",
+        "label": "Size",
+        "min": 12,
+        "max": 20,
+        "step": 1,
+        "default": 14,
+        "unit": "px"
+      }
+    ]
+  },
+  {
+    "name": "Buttons",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "Empty colours follow the theme colours in light and dark mode. A chosen colour is used in both modes."
+      },
+      {
+        "type": "header",
+        "content": "Main button"
+      },
+      {
+        "type": "color",
+        "id": "btn_bg",
+        "label": "Background"
+      },
+      {
+        "type": "color",
+        "id": "btn_ink",
+        "label": "Text"
+      },
+      {
+        "type": "color",
+        "id": "btn_border",
+        "label": "Border"
+      },
+      {
+        "type": "color",
+        "id": "btn_hover_bg",
+        "label": "Hover background"
+      },
+      {
+        "type": "color",
+        "id": "btn_hover_ink",
+        "label": "Hover text"
+      },
+      {
+        "type": "header",
+        "content": "Outline button"
+      },
+      {
+        "type": "color",
+        "id": "btn2_bg",
+        "label": "Background"
+      },
+      {
+        "type": "color",
+        "id": "btn2_ink",
+        "label": "Text"
+      },
+      {
+        "type": "color",
+        "id": "btn2_border",
+        "label": "Border"
+      },
+      {
+        "type": "color",
+        "id": "btn2_hover_bg",
+        "label": "Hover background"
+      },
+      {
+        "type": "color",
+        "id": "btn2_hover_ink",
+        "label": "Hover text"
+      },
+      {
+        "type": "header",
+        "content": "Shape and text"
+      },
+      {
+        "type": "range",
+        "id": "btn_radius",
+        "label": "Corner roundness",
+        "min": 0,
+        "max": 40,
+        "step": 1,
+        "default": 2,
+        "unit": "px"
+      },
+      {
+        "type": "range",
+        "id": "btn_border_width",
+        "label": "Border thickness",
+        "min": 0,
+        "max": 4,
+        "step": 1,
+        "default": 1,
+        "unit": "px"
+      },
+      {
+        "type": "range",
+        "id": "btn_pad_y",
+        "label": "Height padding",
+        "min": 6,
+        "max": 24,
+        "step": 1,
+        "default": 14,
+        "unit": "px"
+      },
+      {
+        "type": "range",
+        "id": "btn_pad_x",
+        "label": "Side padding",
+        "min": 10,
+        "max": 48,
+        "step": 2,
+        "default": 22,
+        "unit": "px"
+      },
+      {
+        "type": "select",
+        "id": "btn_font",
+        "label": "Font",
+        "options": [
+          {
+            "value": "body",
+            "label": "Body font"
+          },
+          {
+            "value": "heading",
+            "label": "Heading font"
+          }
+        ],
+        "default": "body"
+      },
+      {
+        "type": "range",
+        "id": "btn_size",
+        "label": "Text size",
+        "min": 11,
+        "max": 22,
+        "step": 1,
+        "default": 14,
+        "unit": "px"
+      },
+      {
+        "type": "select",
+        "id": "btn_weight",
+        "label": "Weight",
+        "options": [
+          {
+            "value": "default",
+            "label": "Theme default"
+          },
+          {
+            "value": "300",
+            "label": "Light"
+          },
+          {
+            "value": "400",
+            "label": "Regular"
+          },
+          {
+            "value": "500",
+            "label": "Medium"
+          },
+          {
+            "value": "600",
+            "label": "Semi bold"
+          },
+          {
+            "value": "700",
+            "label": "Bold"
+          }
+        ],
+        "default": "default"
+      },
+      {
+        "type": "select",
+        "id": "btn_case",
+        "label": "Letter case",
+        "options": [
+          {
+            "value": "none",
+            "label": "As typed"
+          },
+          {
+            "value": "uppercase",
+            "label": "UPPERCASE"
+          },
+          {
+            "value": "capitalize",
+            "label": "Capitalise"
+          }
+        ],
+        "default": "none"
+      },
+      {
+        "type": "range",
+        "id": "btn_spacing",
+        "label": "Letter spacing",
+        "min": 0,
+        "max": 5,
+        "step": 1,
+        "default": 0,
+        "unit": "px"
+      },
+      {
+        "type": "header",
+        "content": "Size and filter buttons"
+      },
+      {
+        "type": "range",
+        "id": "size_radius",
+        "label": "Size button roundness",
+        "min": 0,
+        "max": 30,
+        "step": 1,
+        "default": 2,
+        "unit": "px"
+      },
+      {
+        "type": "color",
+        "id": "selected_bg",
+        "label": "Selected background"
+      },
+      {
+        "type": "color",
+        "id": "selected_ink",
+        "label": "Selected text"
+      }
+    ]
+  },
+  {
+    "name": "Pop-up and search colours",
+    "settings": [
+      {
+        "type": "header",
+        "content": "Look pop-up on the home page"
+      },
+      {
+        "type": "color",
+        "id": "popup_bg",
+        "label": "Background colour"
+      },
+      {
+        "type": "color",
+        "id": "popup_ink",
+        "label": "Text colour"
+      },
+      {
+        "type": "header",
+        "content": "Search panel"
+      },
+      {
+        "type": "color",
+        "id": "search_bg",
+        "label": "Background colour"
+      },
+      {
+        "type": "color",
+        "id": "search_ink",
+        "label": "Text colour"
+      }
+    ]
+  },
+  {
     "name": "General labels",
     "settings": [
       {
@@ -278,8 +771,15 @@
       {
         "type": "text",
         "id": "label_three_pieces",
-        "label": "Three pieces (on cards)",
-        "default": "three pieces"
+        "label": "Number of pieces (on cards)",
+        "info": "[count] shows how many pieces the look has",
+        "default": "[count] pieces"
+      },
+      {
+        "type": "text",
+        "id": "label_one_piece",
+        "label": "Single piece (cards and pop-up)",
+        "default": "[count] piece"
       },
       {
         "type": "text",
@@ -325,7 +825,8 @@
         "type": "text",
         "id": "overlay_heading",
         "label": "Panel heading",
-        "default": "Three pieces"
+        "info": "[count] shows how many pieces the look has",
+        "default": "[count] pieces"
       },
       {
         "type": "textarea",

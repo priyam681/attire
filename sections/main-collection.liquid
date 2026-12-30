@@ -1,13 +1,4 @@
-<div class="head">
-  <div>
-    <h1>{{ section.settings.title | default: collection.title }}</h1>
-    {%- if section.settings.show_description and collection.description != blank -%}<div class="head__desc muted">{{ collection.description }}</div>{%- endif -%}
-  </div>
-  <div class="head__meta head__side"><em>{{ section.settings.season }}</em><small>{% render 'counts-note', text: section.settings.note %}</small></div>
-</div>
-{%- if section.settings.show_image and collection.image -%}
-<div class="wide banner">{{ collection.image | image_url: width: 2400 | image_tag: widths: '750,1200,1800,2400', sizes: '100vw', alt: collection.title }}</div>
-{%- endif -%}
+{% render 'section-colors', section: section %}
 {%- assign st = section.settings -%}
 {%- assign base = routes.collections_url | append: '/' | append: collection.handle -%}
 {%- assign here = base -%}
@@ -26,23 +17,15 @@
 <div class="bar">
   <div class="bar__tabs">
   {%- if st.show_tabs -%}
-    <a href="{{ base }}"{% unless current_tags %} class="on"{% endunless %}>{{ st.all_label }}</a>
-    {%- assign tabs = linklists[st.category_menu] -%}
-    {%- if tabs.links.size == 0 -%}{%- assign tabs = linklists['category-tabs'] -%}{%- endif -%}
-    {%- for link in tabs.links -%}
-      {%- assign slug = link.url | split: '?' | first | split: '/' | last -%}
-      {%- assign on = link.active -%}
-      {%- for tag in current_tags -%}{%- assign tag_slug = tag | handleize -%}{%- if tag_slug == slug -%}{%- assign on = true -%}{%- endif -%}{%- endfor -%}
-      <a href="{{ link.url }}"{% if on %} class="on"{% endif %}>{{ link.title }}</a>
-    {%- endfor -%}
+    {% render 'category-tabs', base: base, menu: st.category_menu, all_label: st.all_label %}
   {%- endif -%}
   </div>
   <div class="bar__tools">
     {%- if filtering and st.filter_type == 'drawer' -%}
-      <button type="button" data-open="filter-drawer">{{ st.filter_label }}{% if active_count > 0 %} ({{ active_count }}){% endif %}</button>
+      <button type="button" data-open="filter-drawer">{% render 'tx', v: st.filter_label %}{% if active_count > 0 %} ({{ active_count }}){% endif %}</button>
     {%- endif -%}
     {%- if st.enable_sorting -%}
-    <label>{{ st.sort_label }}
+    <label>{% render 'tx', v: st.sort_label %}
       <select name="sort_by" form="facet-form" onchange="this.form.submit()">
         {%- for o in collection.sort_options -%}<option value="{{ o.value }}"{% if o.value == sort %} selected{% endif %}>{{ o.name }}</option>{%- endfor -%}
       </select>
@@ -55,17 +38,17 @@
 <div class="plp{% if filtering and st.filter_type == 'vertical' %} plp--side{% endif %}">
   {%- if filtering and st.filter_type == 'drawer' -%}
     <form id="facet-form" action="{{ here }}" class="drawer drawer--right" hidden>
-      <div class="drawer__head"><em>{{ st.filter_label }}</em><button type="button" data-close>{{ settings.label_close }}</button></div>
+      <div class="drawer__head"><em>{% render 'tx', v: st.filter_label %}</em><button type="button" data-close>{% render 'tx', v: settings.label_close %}</button></div>
       {% render 'facets', filters: collection.filters, open_active: true, show_counts: st.show_filter_counts, from: st.price_from, to: st.price_to %}
       {%- unless st.enable_sorting -%}{% if collection.sort_by != blank %}<input type="hidden" name="sort_by" value="{{ sort }}">{% endif %}{%- endunless -%}
-      <button class="btn">{{ st.apply_label }}</button>
+      <button class="btn">{% render 'tx', v: st.apply_label %}</button>
     </form>
   {%- else -%}
     <form id="facet-form" action="{{ here }}" class="facets facets--{{ st.filter_type }}"{% unless filtering %} hidden{% endunless %}>
       {%- if filtering -%}
-        {%- if st.filter_type == 'horizontal' -%}<span class="muted">{{ st.filter_label }}</span>{%- endif -%}
+        {%- if st.filter_type == 'horizontal' -%}<span class="muted">{% render 'tx', v: st.filter_label %}</span>{%- endif -%}
         {% render 'facets', filters: collection.filters, auto: true, open_active: st.open_side, show_counts: st.show_filter_counts, from: st.price_from, to: st.price_to %}
-        <noscript><button class="btn btn--line btn--auto">{{ st.apply_label }}</button></noscript>
+        <noscript><button class="btn btn--line btn--auto">{% render 'tx', v: st.apply_label %}</button></noscript>
       {%- endif -%}
       {%- unless st.enable_sorting -%}{% if collection.sort_by != blank %}<input type="hidden" name="sort_by" value="{{ sort }}">{% endif %}{%- endunless -%}
     </form>
@@ -82,7 +65,7 @@
             {%- endif -%}
           {%- endif -%}
         {%- endfor -%}
-        <a class="active__clear" href="{{ here }}?sort_by={{ sort }}">{{ st.clear_label }}</a>
+        <a class="active__clear" href="{{ here }}?sort_by={{ sort }}">{% render 'tx', v: st.clear_label %}</a>
       </div>
     {%- endif -%}
 
@@ -98,80 +81,385 @@
             {%- assign b = forloop.index | divided_by: every | modulo: section.blocks.size -%}
             {%- assign look = section.blocks[b].settings.look -%}
             {%- if look.title != blank -%}
-              <a class="promo" href="{{ look.url }}" {{ section.blocks[b].shopify_attributes }}>
-                <div><h3>{{ look.title }}</h3><p class="muted">{{ look.description | split: '<p class="summary">' | last | strip_html }}</p><p>{{ st.promo_link }}</p></div>
+              <a class="promo" href="{{ look.url }}" {{ section.blocks[b].shopify_attributes }}{% render 'block-colors', s: section.blocks[b].settings %}>
+                <div><h3>{{ look.title }}</h3><p class="muted">{{ look.description | split: '<p class="summary">' | last | strip_html }}</p><p>{% render 'tx', v: st.promo_link %}</p></div>
                 {{ look.featured_image | image_url: width: 600 | image_tag: loading: 'lazy', alt: look.title }}
               </a>
             {%- endif -%}
           {%- endif -%}
         {%- else -%}
-          <p class="grid__empty">{{ st.empty }}{% if active_count > 0 %} <a href="{{ here }}"><u>{{ st.clear_label }}</u></a>{% endif %}</p>
+          <p class="grid__empty">{% render 'tx', v: st.empty %}{% if active_count > 0 %} <a href="{{ here }}"><u>{% render 'tx', v: st.clear_label %}</u></a>{% endif %}</p>
         {%- endfor -%}
       </div>
       <div class="center">
         {%- if st.show_count -%}
           <p class="muted">
-          {%- if st.pagination_type == 'numbers' -%}{{ paginate.items }} {{ st.results_label }}
-          {%- else -%}{{ st.showing }} <span data-shown>{{ paginate.current_offset | plus: collection.products.size }}</span> {{ st.of }} {{ paginate.items }}{%- endif -%}
+          {%- if st.pagination_type == 'numbers' -%}{{ paginate.items }} {% render 'tx', v: st.results_label %}
+          {%- else -%}{% render 'tx', v: st.showing %} <span data-shown>{{ paginate.current_offset | plus: collection.products.size }}</span> {% render 'tx', v: st.of %} {{ paginate.items }}{%- endif -%}
           </p>
         {%- endif -%}
         {%- if st.pagination_type == 'numbers' -%}
           {%- if paginate.pages > 1 -%}<nav class="pages">{{ paginate | default_pagination }}</nav>{%- endif -%}
         {%- elsif paginate.next -%}
-          <button class="btn btn--line btn--auto" data-more{% if st.pagination_type == 'infinite' %} data-infinite{% endif %} data-url="{{ paginate.next.url }}">{{ st.more }}</button>
+          <button class="btn btn--line btn--auto" data-more{% if st.pagination_type == 'infinite' %} data-infinite{% endif %} data-url="{{ paginate.next.url }}">{% render 'tx', v: st.more %}</button>
         {%- endif -%}
       </div>
     {% endpaginate %}
   </div>
 </div>
 {% schema %}
-{"name":"Collection","settings":[
- {"type": "header", "content": "Banner"},
- {"type": "text", "id": "title", "label": "Title", "info": "Leave empty to use the collection title", "default": "The collection"},
- {"type": "text", "id": "season", "label": "Season", "default": "Autumn–Winter 2026"},
- {"type": "text", "id": "note", "label": "Note", "info": "[looks] and [pieces] show the live counts", "default": "[pieces] pieces, [looks] looks"},
- {"type": "checkbox", "id": "show_description", "label": "Show collection description", "default": false},
- {"type": "checkbox", "id": "show_image", "label": "Show collection image", "default": false},
- {"type": "header", "content": "Product grid"},
- {"type": "range", "id": "per_page", "label": "Products per page", "min": 8, "max": 48, "step": 4, "default": 16},
- {"type": "range", "id": "columns_desktop", "label": "Columns on desktop", "min": 2, "max": 5, "step": 1, "default": 4},
- {"type": "select", "id": "columns_mobile", "label": "Columns on mobile", "options": [{"value": "1", "label": "1"}, {"value": "2", "label": "2"}], "default": "2"},
- {"type": "range", "id": "padding_top", "label": "Space above grid", "min": 0, "max": 96, "step": 4, "default": 48, "unit": "px"},
- {"type": "range", "id": "padding_bottom", "label": "Space below grid", "min": 0, "max": 96, "step": 4, "default": 48, "unit": "px"},
- {"type": "header", "content": "Product card"},
- {"type": "select", "id": "image_ratio", "label": "Image shape", "options": [{"value": "portrait", "label": "Portrait"}, {"value": "square", "label": "Square"}, {"value": "adapt", "label": "Adapt to image"}], "default": "portrait"},
- {"type": "select", "id": "image_fit", "label": "Image style", "options": [{"value": "contain", "label": "Cut-out on backdrop"}, {"value": "cover", "label": "Fill the frame"}], "default": "contain"},
- {"type": "checkbox", "id": "show_second_image", "label": "Show second image on hover", "default": false},
- {"type": "checkbox", "id": "show_vendor", "label": "Show vendor", "default": false},
- {"type": "checkbox", "id": "quick_add", "label": "Enable quick add", "default": true},
- {"type": "header", "content": "Filtering and sorting"},
- {"type": "checkbox", "id": "enable_filtering", "label": "Enable filtering", "default": true, "info": "Choose the filters in the Shopify Search & Discovery app"},
- {"type": "select", "id": "filter_type", "label": "Filter layout", "options": [{"value": "horizontal", "label": "Horizontal"}, {"value": "vertical", "label": "Sidebar"}, {"value": "drawer", "label": "Drawer"}], "default": "horizontal"},
- {"type": "checkbox", "id": "open_side", "label": "Open applied filters in sidebar", "default": true},
- {"type": "checkbox", "id": "show_filter_counts", "label": "Show product count per filter value", "default": true},
- {"type": "checkbox", "id": "enable_sorting", "label": "Enable sorting", "default": true},
- {"type": "checkbox", "id": "show_tabs", "label": "Show category tabs", "default": true},
- {"type": "link_list", "id": "category_menu", "label": "Category tabs menu", "info": "Each link in the menu is one tab. The All tab is added first."},
- {"type": "header", "content": "Pagination"},
- {"type": "select", "id": "pagination_type", "label": "Pagination type", "options": [{"value": "load_more", "label": "Show more button"}, {"value": "infinite", "label": "Infinite scroll"}, {"value": "numbers", "label": "Page numbers"}], "default": "load_more"},
- {"type": "checkbox", "id": "show_count", "label": "Show product count", "default": true},
- {"type": "header", "content": "Look features"},
- {"type": "checkbox", "id": "show_promos", "label": "Show look features", "default": true},
- {"type": "range", "id": "promo_every", "label": "Show a look feature every X products", "min": 4, "max": 16, "step": 1, "default": 8},
- {"type": "header", "content": "Labels"},
- {"type": "text", "id": "all_label", "label": "All tab", "default": "All"},
- {"type": "text", "id": "filter_label", "label": "Filter", "default": "Filter"},
- {"type": "text", "id": "apply_label", "label": "Apply filters button", "default": "Apply"},
- {"type": "text", "id": "clear_label", "label": "Clear filters", "default": "Clear all"},
- {"type": "text", "id": "price_from", "label": "Price from", "default": "From"},
- {"type": "text", "id": "price_to", "label": "Price to", "default": "To"},
- {"type": "text", "id": "sort_label", "label": "Sort", "default": "Sort"},
- {"type": "text", "id": "promo_link", "label": "Look feature link", "default": "Shop the look →"},
- {"type": "text", "id": "empty", "label": "Empty message", "default": "No pieces here yet."},
- {"type": "text", "id": "showing", "label": "Showing", "default": "Showing"},
- {"type": "text", "id": "of", "label": "Of", "default": "of"},
- {"type": "text", "id": "results_label", "label": "Results (page numbers)", "default": "pieces"},
- {"type": "text", "id": "more", "label": "Show more button", "default": "Show more"}
-],
-"blocks":[{"type": "look", "name": "Look feature", "settings": [{"type": "product", "id": "look", "label": "Look"}]}]}
+{
+ "name": "Collection",
+ "settings": [
+  {
+   "type": "header",
+   "content": "Product grid"
+  },
+  {
+   "type": "range",
+   "id": "per_page",
+   "label": "Products per page",
+   "min": 8,
+   "max": 48,
+   "step": 4,
+   "default": 16
+  },
+  {
+   "type": "range",
+   "id": "columns_desktop",
+   "label": "Columns on desktop",
+   "min": 2,
+   "max": 5,
+   "step": 1,
+   "default": 4
+  },
+  {
+   "type": "select",
+   "id": "columns_mobile",
+   "label": "Columns on mobile",
+   "options": [
+    {
+     "value": "1",
+     "label": "1"
+    },
+    {
+     "value": "2",
+     "label": "2"
+    }
+   ],
+   "default": "2"
+  },
+  {
+   "type": "range",
+   "id": "padding_top",
+   "label": "Space above grid",
+   "min": 0,
+   "max": 96,
+   "step": 4,
+   "default": 48,
+   "unit": "px"
+  },
+  {
+   "type": "range",
+   "id": "padding_bottom",
+   "label": "Space below grid",
+   "min": 0,
+   "max": 96,
+   "step": 4,
+   "default": 48,
+   "unit": "px"
+  },
+  {
+   "type": "header",
+   "content": "Product card"
+  },
+  {
+   "type": "select",
+   "id": "image_ratio",
+   "label": "Image shape",
+   "options": [
+    {
+     "value": "portrait",
+     "label": "Portrait"
+    },
+    {
+     "value": "square",
+     "label": "Square"
+    },
+    {
+     "value": "adapt",
+     "label": "Adapt to image"
+    }
+   ],
+   "default": "portrait"
+  },
+  {
+   "type": "select",
+   "id": "image_fit",
+   "label": "Image style",
+   "options": [
+    {
+     "value": "contain",
+     "label": "Cut-out on backdrop"
+    },
+    {
+     "value": "cover",
+     "label": "Fill the frame"
+    }
+   ],
+   "default": "contain"
+  },
+  {
+   "type": "checkbox",
+   "id": "show_second_image",
+   "label": "Show second image on hover",
+   "default": false
+  },
+  {
+   "type": "checkbox",
+   "id": "show_vendor",
+   "label": "Show vendor",
+   "default": false
+  },
+  {
+   "type": "checkbox",
+   "id": "quick_add",
+   "label": "Enable quick add",
+   "default": true
+  },
+  {
+   "type": "header",
+   "content": "Filtering and sorting"
+  },
+  {
+   "type": "checkbox",
+   "id": "enable_filtering",
+   "label": "Enable filtering",
+   "default": true,
+   "info": "Choose the filters in the Shopify Search & Discovery app"
+  },
+  {
+   "type": "select",
+   "id": "filter_type",
+   "label": "Filter layout",
+   "options": [
+    {
+     "value": "horizontal",
+     "label": "Horizontal"
+    },
+    {
+     "value": "vertical",
+     "label": "Sidebar"
+    },
+    {
+     "value": "drawer",
+     "label": "Drawer"
+    }
+   ],
+   "default": "horizontal"
+  },
+  {
+   "type": "checkbox",
+   "id": "open_side",
+   "label": "Open applied filters in sidebar",
+   "default": true
+  },
+  {
+   "type": "checkbox",
+   "id": "show_filter_counts",
+   "label": "Show product count per filter value",
+   "default": true
+  },
+  {
+   "type": "checkbox",
+   "id": "enable_sorting",
+   "label": "Enable sorting",
+   "default": true
+  },
+  {
+   "type": "checkbox",
+   "id": "show_tabs",
+   "label": "Show category tabs",
+   "default": true
+  },
+  {
+   "type": "link_list",
+   "id": "category_menu",
+   "label": "Category tabs menu",
+   "info": "Each link in the menu is one tab. The All tab is added first."
+  },
+  {
+   "type": "header",
+   "content": "Pagination"
+  },
+  {
+   "type": "select",
+   "id": "pagination_type",
+   "label": "Pagination type",
+   "options": [
+    {
+     "value": "load_more",
+     "label": "Show more button"
+    },
+    {
+     "value": "infinite",
+     "label": "Infinite scroll"
+    },
+    {
+     "value": "numbers",
+     "label": "Page numbers"
+    }
+   ],
+   "default": "load_more"
+  },
+  {
+   "type": "checkbox",
+   "id": "show_count",
+   "label": "Show product count",
+   "default": true
+  },
+  {
+   "type": "header",
+   "content": "Look features"
+  },
+  {
+   "type": "checkbox",
+   "id": "show_promos",
+   "label": "Show look features",
+   "default": true
+  },
+  {
+   "type": "range",
+   "id": "promo_every",
+   "label": "Show a look feature every X products",
+   "min": 4,
+   "max": 16,
+   "step": 1,
+   "default": 8
+  },
+  {
+   "type": "header",
+   "content": "Labels"
+  },
+  {
+   "type": "text",
+   "id": "all_label",
+   "label": "All tab",
+   "default": "All"
+  },
+  {
+   "type": "text",
+   "id": "filter_label",
+   "label": "Filter",
+   "default": "Filter"
+  },
+  {
+   "type": "text",
+   "id": "apply_label",
+   "label": "Apply filters button",
+   "default": "Apply"
+  },
+  {
+   "type": "text",
+   "id": "clear_label",
+   "label": "Clear filters",
+   "default": "Clear all"
+  },
+  {
+   "type": "text",
+   "id": "price_from",
+   "label": "Price from",
+   "default": "From"
+  },
+  {
+   "type": "text",
+   "id": "price_to",
+   "label": "Price to",
+   "default": "To"
+  },
+  {
+   "type": "text",
+   "id": "sort_label",
+   "label": "Sort",
+   "default": "Sort"
+  },
+  {
+   "type": "text",
+   "id": "promo_link",
+   "label": "Look feature link",
+   "default": "Shop the look →"
+  },
+  {
+   "type": "text",
+   "id": "empty",
+   "label": "Empty message",
+   "default": "No pieces here yet."
+  },
+  {
+   "type": "text",
+   "id": "showing",
+   "label": "Showing",
+   "default": "Showing"
+  },
+  {
+   "type": "text",
+   "id": "of",
+   "label": "Of",
+   "default": "of"
+  },
+  {
+   "type": "text",
+   "id": "results_label",
+   "label": "Results (page numbers)",
+   "default": "pieces"
+  },
+  {
+   "type": "text",
+   "id": "more",
+   "label": "Show more button",
+   "default": "Show more"
+  },
+  {
+   "type": "header",
+   "content": "Colours (leave empty for theme colours)"
+  },
+  {
+   "type": "color",
+   "id": "bg_color",
+   "label": "Background colour"
+  },
+  {
+   "type": "color",
+   "id": "text_color",
+   "label": "Text colour"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "look",
+   "name": "Look feature",
+   "settings": [
+    {
+     "type": "product",
+     "id": "look",
+     "label": "Look"
+    },
+    {
+     "type": "header",
+     "content": "Colours (leave empty for theme colours)"
+    },
+    {
+     "type": "color",
+     "id": "bg_color",
+     "label": "Background colour"
+    },
+    {
+     "type": "color",
+     "id": "text_color",
+     "label": "Text colour"
+    }
+   ]
+  }
+ ]
+}
 {% endschema %}

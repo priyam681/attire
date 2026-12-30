@@ -3,7 +3,7 @@
   <div>
     <h2>{{ product.title }}</h2>
     <p class="muted">{{ product.description | split: '<p class="summary">' | first | strip_html }}</p>
-    <p><a href="{{ product.url }}">{% if tag_list contains 'piece1:' %}{{ settings.overlay_link }}{% else %}{{ settings.overlay_product_link }}{% endif %}</a></p>
+    <p><a href="{{ product.url }}">{% if tag_list contains 'piece1:' %}{% render 'tx', v: settings.overlay_link %}{% else %}{% render 'tx', v: settings.overlay_product_link %}{% endif %}</a></p>
   </div>
   <div class="row" data-nav style="justify-content:flex-start;gap:28px">
     <button data-prev>← <em></em></button><small data-pos class="muted"></small><button data-next><em></em> →</button>
@@ -11,7 +11,7 @@
 </div>
 <div class="stepin__figure">{{ product.featured_image | image_url: height: 1600 | image_tag: alt: product.title }}</div>
 <div class="stepin__panel">
-  <div class="row"><em class="big">{% if tag_list contains 'piece1:' %}{{ settings.overlay_heading }}{% else %}{{ product.title }}{% endif %}</em><button data-stepout>{{ settings.label_close }}</button></div>
+  <div class="row"><em class="big">{% if tag_list contains 'piece1:' %}{% render 'pieces-label', look: product, many: settings.overlay_heading, one: settings.label_one_piece %}{% else %}{{ product.title }}{% endif %}</em><button data-stepout>{% render 'tx', v: settings.label_close %}</button></div>
   {%- for tag in product.tags -%}
     {%- assign head = tag | slice: 0, 7 -%}
     {%- if head == 'piece1:' -%}
@@ -21,6 +21,6 @@
     {%- endif -%}
   {%- endfor -%}
   {% render 'look-buy', look: product %}
-  <small class="muted">{{ settings.overlay_note }}</small>
+  <small class="muted">{% render 'tx', v: settings.overlay_note %}</small>
 </div>
 {% schema %}{"name":"Look overlay"}{% endschema %}

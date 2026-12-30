@@ -1,6 +1,7 @@
+{% render 'section-colors', section: section %}
 {%- for block in section.blocks -%}
-  <div class="quote" {{ block.shopify_attributes }}>“{{ block.settings.quote }}”
-    {%- if block.settings.author != blank -%}<p style="font:14px var(--font-body)">{{ block.settings.author }}</p>{%- endif -%}
+  <div class="quote" {{ block.shopify_attributes }}{% render 'block-colors', s: block.settings, pad: '32px' %}>“{% render 'tx', v: block.settings.quote %}”
+    {%- if block.settings.author != blank -%}<p style="font:14px var(--font-body)">{% render 'tx', v: block.settings.author %}</p>{%- endif -%}
   </div>
 {%- endfor -%}
 {% schema %}
@@ -26,6 +27,20 @@
      "type": "text",
      "id": "author",
      "label": "Author"
+    },
+    {
+     "type": "header",
+     "content": "Colours (leave empty for theme colours)"
+    },
+    {
+     "type": "color",
+     "id": "bg_color",
+     "label": "Background colour"
+    },
+    {
+     "type": "color",
+     "id": "text_color",
+     "label": "Text colour"
     }
    ]
   }
@@ -38,6 +53,22 @@
      "type": "quote"
     }
    ]
+  }
+ ],
+ "settings": [
+  {
+   "type": "header",
+   "content": "Colours (leave empty for theme colours)"
+  },
+  {
+   "type": "color",
+   "id": "bg_color",
+   "label": "Background colour"
+  },
+  {
+   "type": "color",
+   "id": "text_color",
+   "label": "Text colour"
   }
  ]
 }

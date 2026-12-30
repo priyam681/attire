@@ -51,9 +51,10 @@ document.addEventListener('click',async e=>{
     addItems(ids);
   }
   else if(t.dataset.filter){
-    $$('[data-filter]').forEach(b=>b.classList.toggle('on',b===t));
-    let n=0;$$('[data-gender]').forEach(c=>{c.hidden=t.dataset.filter!=='all'&&c.dataset.gender!==t.dataset.filter;n+=!c.hidden});
-    $('[data-look-count]').textContent=n+' '+window.strings.looks;
+    const box=t.closest('.shopify-section');
+    $$('[data-filter]',box).forEach(b=>b.classList.toggle('on',b===t));
+    let n=0;$$('[data-gender]',box).forEach(c=>{c.hidden=t.dataset.filter!=='all'&&c.dataset.gender!==t.dataset.filter;n+=!c.hidden});
+    $('[data-look-count]',box).textContent=n+' '+window.strings.looks;
   }
   else if(t.hasAttribute('data-more')){
     if(t.disabled)return;t.disabled=true;
@@ -78,3 +79,7 @@ $('#search-drawer input').addEventListener('input',e=>{
     $('#search-results').innerHTML=html;
   },250);
 });
+/* the language menu closes on an outside click or Escape */
+const closeLang=t=>$$('.lang details[open]').forEach(d=>{if(!d.contains(t))d.open=false});
+document.addEventListener('click',e=>closeLang(e.target));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLang(null)});

@@ -1,0 +1,7 @@
+{%- comment -%} CSS for a chosen background and text colour. Expects: bg, ink (either may be blank) {%- endcomment -%}
+{%- if bg != blank and bg != 'rgba(0,0,0,0)' -%}
+--bg:{{ bg }};--footer-bg:{{ bg }};--panel:{{ bg }};--panel-fill:color-mix(in srgb,{{ bg }} var(--panel-alpha),transparent);--wall-centre:{{ bg }};--wall-edge:{{ bg }};background-color:{{ bg }};
+{%- endif -%}
+{%- if ink != blank and ink != 'rgba(0,0,0,0)' -%}
+--ink:{{ ink }};--footer-ink:{{ ink }};--heading-color:{{ ink }};--muted:color-mix(in srgb,{{ ink }} 68%,transparent);--footer-muted:color-mix(in srgb,{{ ink }} 68%,transparent);--line:color-mix(in srgb,{{ ink }} 13.3%,transparent);color:{{ ink }};
+{%- endif -%}
