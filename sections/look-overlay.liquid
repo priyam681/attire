@@ -1,0 +1,26 @@
+{%- assign tag_list = product.tags | join: ',' -%}
+<div class="stepin__text">
+  <div>
+    <h2>{{ product.title }}</h2>
+    <p class="muted">{{ product.description | split: '<p class="summary">' | first | strip_html }}</p>
+    <p><a href="{{ product.url }}">{% if tag_list contains 'piece1:' %}{{ settings.overlay_link }}{% else %}{{ settings.overlay_product_link }}{% endif %}</a></p>
+  </div>
+  <div class="row" data-nav style="justify-content:flex-start;gap:28px">
+    <button data-prev>← <em></em></button><small data-pos class="muted"></small><button data-next><em></em> →</button>
+  </div>
+</div>
+<div class="stepin__figure">{{ product.featured_image | image_url: height: 1600 | image_tag: alt: product.title }}</div>
+<div class="stepin__panel">
+  <div class="row"><em class="big">{% if tag_list contains 'piece1:' %}{{ settings.overlay_heading }}{% else %}{{ product.title }}{% endif %}</em><button data-stepout>{{ settings.label_close }}</button></div>
+  {%- for tag in product.tags -%}
+    {%- assign head = tag | slice: 0, 7 -%}
+    {%- if head == 'piece1:' -%}
+      {%- assign handle = tag | remove_first: 'piece1:' -%}
+      {%- assign first = all_products[handle] -%}
+      <div class="stepin__hero">{{ first.featured_image | image_url: width: 800 | image_tag: alt: first.title }}</div>
+    {%- endif -%}
+  {%- endfor -%}
+  {% render 'look-buy', look: product %}
+  <small class="muted">{{ settings.overlay_note }}</small>
+</div>
+{% schema %}{"name":"Look overlay"}{% endschema %}

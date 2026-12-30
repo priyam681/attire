@@ -1,0 +1,136 @@
+<div class="two{% if section.settings.image_right %} two--flip{% endif %}">
+  <div>{% render 'theme-image', image: section.settings.image, fallback: section.settings.fallback, alt: section.settings.alt %}</div>
+  <div class="prose" style="align-self:center">{% render 'content-blocks', blocks: section.blocks %}</div>
+</div>
+{% schema %}
+{
+ "name": "Image with text",
+ "disabled_on": {
+  "templates": [
+   "index"
+  ]
+ },
+ "settings": [
+  {
+   "type": "image_picker",
+   "id": "image",
+   "label": "Image"
+  },
+  {
+   "type": "select",
+   "id": "fallback",
+   "label": "Theme image (used when none is chosen)",
+   "default": "none",
+   "options": [
+    {
+     "value": "none",
+     "label": "None"
+    },
+    {
+     "value": "atelier-1.jpg",
+     "label": "Atelier 1"
+    },
+    {
+     "value": "atelier-2.jpg",
+     "label": "Atelier 2"
+    },
+    {
+     "value": "atelier-3.jpg",
+     "label": "Atelier 3"
+    },
+    {
+     "value": "atelier-4.jpg",
+     "label": "Atelier 4"
+    },
+    {
+     "value": "atelier-5.jpg",
+     "label": "Atelier 5"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "id": "alt",
+   "label": "Image description"
+  },
+  {
+   "type": "checkbox",
+   "id": "image_right",
+   "label": "Image on the right",
+   "default": false
+  }
+ ],
+ "blocks": [
+  {
+   "type": "heading",
+   "name": "Heading",
+   "settings": [
+    {
+     "type": "text",
+     "id": "heading",
+     "label": "Heading",
+     "default": "Heading"
+    },
+    {
+     "type": "select",
+     "id": "size",
+     "label": "Size",
+     "default": "h2",
+     "options": [
+      {
+       "value": "h2",
+       "label": "Large"
+      },
+      {
+       "value": "h3",
+       "label": "Small"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "name": "Text",
+   "settings": [
+    {
+     "type": "richtext",
+     "id": "text",
+     "label": "Text",
+     "default": "<p>Write your text here.</p>"
+    }
+   ]
+  },
+  {
+   "type": "button",
+   "name": "Button",
+   "settings": [
+    {
+     "type": "text",
+     "id": "label",
+     "label": "Label",
+     "default": "See the collection"
+    },
+    {
+     "type": "url",
+     "id": "link",
+     "label": "Link (empty = the collection)"
+    }
+   ]
+  }
+ ],
+ "presets": [
+  {
+   "name": "Image with text",
+   "blocks": [
+    {
+     "type": "heading"
+    },
+    {
+     "type": "text"
+    }
+   ]
+  }
+ ]
+}
+{% endschema %}

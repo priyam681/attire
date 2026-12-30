@@ -1,0 +1,378 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Attire",
+    "theme_version": "1.0.0",
+    "theme_author": "Attire",
+    "theme_documentation_url": "https://help.shopify.com",
+    "theme_support_url": "https://help.shopify.com"
+  },
+  {
+    "name": "Colours",
+    "settings": [
+      {
+        "type": "header",
+        "content": "Light mode"
+      },
+      {
+        "type": "color",
+        "id": "color_bg",
+        "label": "Background",
+        "default": "#ece8e2"
+      },
+      {
+        "type": "color",
+        "id": "color_ink",
+        "label": "Text and buttons",
+        "default": "#16130f"
+      },
+      {
+        "type": "color",
+        "id": "color_muted",
+        "label": "Secondary text",
+        "default": "#6e665c"
+      },
+      {
+        "type": "color",
+        "id": "color_accent",
+        "label": "Accent (bag count, errors)",
+        "default": "#5c1f24"
+      },
+      {
+        "type": "color",
+        "id": "color_accent_ink",
+        "label": "Text on accent",
+        "default": "#ffffff"
+      },
+      {
+        "type": "color",
+        "id": "color_panel",
+        "label": "Pop-up panels",
+        "default": "#f5f3ef"
+      },
+      {
+        "type": "color",
+        "id": "color_stage_centre",
+        "label": "Image backdrop centre",
+        "default": "#f3f0ea"
+      },
+      {
+        "type": "color",
+        "id": "color_stage_edge",
+        "label": "Image backdrop edge",
+        "default": "#e1ddd6"
+      },
+      {
+        "type": "color",
+        "id": "color_wall_centre",
+        "label": "Home wall centre",
+        "default": "#f6f3ee"
+      },
+      {
+        "type": "color",
+        "id": "color_wall_edge",
+        "label": "Home wall edge",
+        "default": "#e2ddd5"
+      },
+      {
+        "type": "header",
+        "content": "Dark mode"
+      },
+      {
+        "type": "color",
+        "id": "dark_bg",
+        "label": "Background",
+        "default": "#100e0c"
+      },
+      {
+        "type": "color",
+        "id": "dark_ink",
+        "label": "Text and buttons",
+        "default": "#eee7dc"
+      },
+      {
+        "type": "color",
+        "id": "dark_muted",
+        "label": "Secondary text",
+        "default": "#a39a8e"
+      },
+      {
+        "type": "color",
+        "id": "dark_accent",
+        "label": "Accent (bag count, errors)",
+        "default": "#5c1f24"
+      },
+      {
+        "type": "color",
+        "id": "dark_accent_ink",
+        "label": "Text on accent",
+        "default": "#ffffff"
+      },
+      {
+        "type": "color",
+        "id": "dark_panel",
+        "label": "Pop-up panels",
+        "default": "#1a1714"
+      },
+      {
+        "type": "color",
+        "id": "dark_stage_centre",
+        "label": "Image backdrop centre",
+        "default": "#23201c"
+      },
+      {
+        "type": "color",
+        "id": "dark_stage_edge",
+        "label": "Image backdrop edge",
+        "default": "#161412"
+      },
+      {
+        "type": "color",
+        "id": "dark_wall_centre",
+        "label": "Home wall centre",
+        "default": "#211e1a"
+      },
+      {
+        "type": "color",
+        "id": "dark_wall_edge",
+        "label": "Home wall edge",
+        "default": "#100e0c"
+      },
+      {
+        "type": "header",
+        "content": "Footer (both modes)"
+      },
+      {
+        "type": "color",
+        "id": "footer_bg",
+        "label": "Background",
+        "default": "#100e0c"
+      },
+      {
+        "type": "color",
+        "id": "footer_ink",
+        "label": "Text",
+        "default": "#eee7dc"
+      },
+      {
+        "type": "color",
+        "id": "footer_muted",
+        "label": "Secondary text",
+        "default": "#a39a8e"
+      }
+    ]
+  },
+  {
+    "name": "Fonts",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "original_fonts",
+        "label": "Use original fonts",
+        "default": true,
+        "info": "Cormorant Garamond, Manrope and Bodoni Moda. Turn off to use the fonts chosen below."
+      },
+      {
+        "type": "font_picker",
+        "id": "font_heading",
+        "label": "Headings",
+        "default": "cormorant_n4"
+      },
+      {
+        "type": "font_picker",
+        "id": "font_body",
+        "label": "Body text",
+        "default": "manrope_n4"
+      },
+      {
+        "type": "font_picker",
+        "id": "font_logo",
+        "label": "Logo text",
+        "default": "bodoni_moda_i4"
+      }
+    ]
+  },
+  {
+    "name": "General labels",
+    "settings": [
+      {
+        "type": "text",
+        "id": "label_close",
+        "label": "Close button",
+        "default": "Close ×"
+      },
+      {
+        "type": "text",
+        "id": "search_placeholder",
+        "label": "Search field placeholder",
+        "default": "Search the collection"
+      },
+      {
+        "type": "text",
+        "id": "search_nothing",
+        "label": "No search results",
+        "default": "Nothing found."
+      }
+    ]
+  },
+  {
+    "name": "Products",
+    "settings": [
+      {
+        "type": "text",
+        "id": "label_add_to_bag",
+        "label": "Add to bag",
+        "default": "Add to bag"
+      },
+      {
+        "type": "text",
+        "id": "label_sold_out",
+        "label": "Sold out",
+        "default": "Sold out"
+      },
+      {
+        "type": "text",
+        "id": "label_quick_add",
+        "label": "Quick add",
+        "default": "Quick add"
+      },
+      {
+        "type": "text",
+        "id": "label_add",
+        "label": "Quick add button (one size)",
+        "default": "Add"
+      },
+      {
+        "type": "header",
+        "content": "Messages"
+      },
+      {
+        "type": "text",
+        "id": "error_choose_size",
+        "label": "No size chosen",
+        "default": "Choose a size"
+      },
+      {
+        "type": "text",
+        "id": "error_sold_out",
+        "label": "Size sold out",
+        "default": "That size is sold out"
+      },
+      {
+        "type": "text",
+        "id": "error_bag",
+        "label": "Bag update failed",
+        "default": "Could not update the bag."
+      }
+    ]
+  },
+  {
+    "name": "Looks",
+    "settings": [
+      {
+        "type": "text",
+        "id": "label_add_look",
+        "label": "Add the full look",
+        "default": "Add the full look"
+      },
+      {
+        "type": "text",
+        "id": "label_three_pieces",
+        "label": "Three pieces (on cards)",
+        "default": "three pieces"
+      },
+      {
+        "type": "text",
+        "id": "label_look",
+        "label": "Look (wall caption)",
+        "default": "Look"
+      },
+      {
+        "type": "text",
+        "id": "label_looks_count",
+        "label": "Looks (count)",
+        "default": "looks"
+      },
+      {
+        "type": "text",
+        "id": "label_women",
+        "label": "Women",
+        "default": "Women"
+      },
+      {
+        "type": "text",
+        "id": "label_men",
+        "label": "Men",
+        "default": "Men"
+      },
+      {
+        "type": "header",
+        "content": "Look pop-up on the home page"
+      },
+      {
+        "type": "text",
+        "id": "overlay_link",
+        "label": "Link to look page",
+        "default": "View the look page →"
+      },
+      {
+        "type": "text",
+        "id": "overlay_product_link",
+        "label": "Link to product page (items that are not looks)",
+        "default": "View the product →"
+      },
+      {
+        "type": "text",
+        "id": "overlay_heading",
+        "label": "Panel heading",
+        "default": "Three pieces"
+      },
+      {
+        "type": "textarea",
+        "id": "overlay_note",
+        "label": "Panel note",
+        "default": "Complimentary delivery and returns. Woven in Biella, made in Italy."
+      },
+      {
+        "type": "header",
+        "content": "Look page"
+      },
+      {
+        "type": "text",
+        "id": "look_all",
+        "label": "Back to all looks",
+        "default": "← All looks"
+      },
+      {
+        "type": "text",
+        "id": "look_previous",
+        "label": "Previous look",
+        "default": "← Previous"
+      },
+      {
+        "type": "text",
+        "id": "look_next",
+        "label": "Next look",
+        "default": "Next →"
+      },
+      {
+        "type": "text",
+        "id": "look_hint",
+        "label": "Note under the button",
+        "default": "Or choose pieces one by one below."
+      },
+      {
+        "type": "text",
+        "id": "look_pieces",
+        "label": "Pieces heading",
+        "default": "The pieces"
+      },
+      {
+        "type": "text",
+        "id": "look_more",
+        "label": "More looks heading",
+        "default": "More looks"
+      }
+    ]
+  }
+]

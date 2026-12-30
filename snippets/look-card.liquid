@@ -1,0 +1,14 @@
+{%- liquid
+  assign summary = look.description | split: '<p class="summary">' | last | strip_html
+  assign code = look.selected_or_first_available_variant.sku
+  assign gender = 'women'
+  if look.tags contains 'men'
+    assign gender = 'men'
+  endif
+-%}
+<a class="card card--look" href="{{ look.url }}" data-gender="{{ gender }}">
+  <div class="card__media stage">{{ look.featured_image | image_url: width: 700 | image_tag: loading: 'lazy', alt: look.title }}</div>
+  <div class="card__info"><span class="serif italic big">{{ look.title }}</span><small class="muted">{{ code }}</small></div>
+  <small class="muted">{{ summary }}</small>
+  <small>{{ look.price | money_without_trailing_zeros }} <span class="muted">· {{ settings.label_three_pieces }}</span></small>
+</a>

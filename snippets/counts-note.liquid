@@ -1,0 +1,4 @@
+{%- comment -%} Replaces [looks] and [pieces] in a text with the live product counts. {%- endcomment -%}
+{%- assign looks_total = collections['looks'].all_products_count -%}
+{%- assign pieces_total = collections['collection'].all_products_count -%}
+{{- text | replace: '[looks]', looks_total | replace: '[pieces]', pieces_total -}}

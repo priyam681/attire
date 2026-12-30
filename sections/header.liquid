@@ -1,0 +1,35 @@
+<header class="header">
+  <button class="header__menu" data-menu aria-label="{{ section.settings.menu_label | escape }}"><i></i>{{ section.settings.menu_label }}</button>
+  <nav class="header__nav">
+    {%- for link in linklists[section.settings.menu].links -%}<a href="{{ link.url }}">{{ link.title }}</a>{%- endfor -%}
+  </nav>
+  <a class="logo" href="{{ routes.root_url }}">
+    {%- if section.settings.logo -%}{{ section.settings.logo | image_url: width: 400 | image_tag: alt: shop.name }}
+    {%- else -%}{{ section.settings.logo_text }}{%- endif -%}
+  </a>
+  <div class="header__tools">
+    <button data-open="search-drawer" class="hide-m">{{ section.settings.search_label }}</button>
+    {%- if section.settings.show_language and localization.available_languages.size > 1 -%}
+    {%- form 'localization', class: 'lang hide-m' -%}
+      <select name="locale_code" onchange="this.form.submit()" aria-label="Language">
+        {%- for l in localization.available_languages -%}<option value="{{ l.iso_code }}"{% if l.iso_code == localization.language.iso_code %} selected{% endif %}>{{ l.iso_code | upcase }}</option>{%- endfor -%}
+      </select>
+      <svg width="9" height="6" viewBox="0 0 9 6" aria-hidden="true"><path d="M1 1l3.5 3.5L8 1" stroke="currentColor" fill="none" stroke-width="1.1"/></svg>
+    {%- endform -%}
+    {%- endif -%}
+    <button class="theme-toggle hide-m" data-theme aria-label="Light or dark"><span><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="2.7"/><path d="M7 .9V2.2M7 11.8V13.1M.9 7H2.2M11.8 7H13.1M2.69 2.69l.92.92M10.39 10.39l.92.92M2.69 11.31l.92-.92M10.39 3.61l.92-.92"/></svg></span><span><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round" aria-hidden="true"><path d="M12.2 8.6A5.4 5.4 0 0 1 5.4 1.8 5.4 5.4 0 1 0 12.2 8.6Z"/></svg></span></button>
+    <a href="{{ routes.cart_url }}" data-open="cart-drawer">{{ section.settings.bag_label }} <b class="count{% if cart.item_count > 0 %} count--on{% endif %}" data-count>{{ cart.item_count }}</b></a>
+  </div>
+</header>
+{% schema %}
+{"name":"Header","settings":[
+ {"type": "link_list", "id": "menu", "label": "Menu", "default": "main-menu", "info": "Add and order the links in Content → Menus"},
+ {"type": "image_picker", "id": "logo", "label": "Logo image"},
+ {"type": "text", "id": "logo_text", "label": "Logo text", "default": "Attire"},
+ {"type": "checkbox", "id": "show_language", "label": "Show language switcher", "info": "Appears once a second language is published in Settings → Languages", "default": true},
+ {"type": "header", "content": "Labels"},
+ {"type": "text", "id": "menu_label", "label": "Menu button", "default": "Menu"},
+ {"type": "text", "id": "search_label", "label": "Search button", "default": "Search"},
+ {"type": "text", "id": "bag_label", "label": "Bag link", "default": "Bag"}
+]}
+{% endschema %}

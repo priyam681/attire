@@ -1,0 +1,44 @@
+.wall{position:fixed;inset:0;overflow:hidden;touch-action:none;cursor:grab;user-select:none;background:radial-gradient(80% 75%,var(--wall-centre) 0,var(--bg) 55%,var(--wall-edge) 100%)}
+.dark .wall{background:radial-gradient(ellipse at 50% 55%,var(--wall-centre),var(--wall-edge) 75%)}
+.wall.dragging{cursor:grabbing}
+.wall img{position:absolute;left:0;top:0;pointer-events:auto;will-change:transform;-webkit-user-drag:none}
+.wall__empty{position:absolute;top:50%;width:100%;text-align:center}
+.wall__hint{position:fixed;bottom:28px;width:100%;text-align:center;font-size:12px;color:var(--muted);pointer-events:none}
+.wall__scroll{position:fixed;bottom:28px;right:var(--pad);font-size:12px;color:var(--muted);pointer-events:none}
+@media(max-width:990px){.wall__scroll{display:none}}
+.stepin{position:fixed;inset:0;z-index:10;display:grid;grid-template-columns:340px 1fr 460px;gap:24px;padding:92px 67px 34px 64px}
+.stepin::before{content:'';position:fixed;inset:0;z-index:-1;background:color-mix(in srgb,var(--bg) 75%,transparent);backdrop-filter:blur(18px);animation:stepin-fade .5s ease both}
+.stepin__text{display:flex;flex-direction:column;justify-content:space-between;padding:40px 16px;grid-column:1}
+.stepin h2{font-size:64px;font-style:italic;font-weight:300}
+.stepin [data-nav] em{font-size:18px}
+.stepin__figure{position:fixed;left:41vw;top:100px;height:calc(100vh - 135px);transform:translateX(-50%);pointer-events:none}
+.stepin__figure img{height:100%;width:auto;max-width:none}
+.stepin__figure::after{content:'';position:absolute;z-index:-1;left:14%;right:14%;bottom:-13px;height:26px;border-radius:50%;filter:blur(2px);background:radial-gradient(closest-side,#16130f38,#0000)}
+.stepin.flying .stepin__figure{visibility:hidden}
+.stepin__panel{grid-column:3}
+.stepin__text{animation:stepin-left .7s cubic-bezier(.2,.7,.2,1) var(--wait,0ms) both}
+.stepin__panel{animation:stepin-right .7s cubic-bezier(.2,.7,.2,1) var(--wait,0ms) both}
+.stepin.leaving::before,.stepin.leaving .stepin__text,.stepin.leaving .stepin__panel{animation:stepin-fade .45s ease reverse both}
+.stepin.leaving{pointer-events:none}
+.wall__fly{position:fixed;z-index:15;pointer-events:none;max-width:none;object-fit:contain}
+@keyframes stepin-fade{from{opacity:0}}
+@keyframes stepin-left{from{opacity:0;transform:translateY(20px)}}
+@keyframes stepin-right{from{opacity:0;transform:translateX(40px)}}
+.stepin__panel{background:var(--panel-fill);padding:28px;overflow:auto;display:grid;gap:14px;align-content:start;box-shadow:0 20px 60px #0002}
+.stepin__hero{height:clamp(96px,calc(100vh - 668px),228px);background:var(--stage)}.stepin__hero img{width:100%;height:100%;object-fit:contain;padding:12px}
+@media(max-width:990px){.stepin{display:flex;flex-direction:column;overflow:auto;padding:76px 16px 24px}.stepin__figure{position:static;transform:none;order:-1;height:60vh;height:60dvh;flex:none;display:flex;justify-content:center}.stepin__text{padding:0;gap:16px}.stepin__panel{flex:none}}
+.wall__shadow{position:absolute;left:0;top:0;pointer-events:none;border-radius:50%;filter:blur(2px);background:radial-gradient(closest-side,#16130f38,#0000)}
+.dark .wall__shadow{background:radial-gradient(closest-side,#0009,#0000)}
+.wall__fade{position:fixed;left:0;right:0;pointer-events:none;z-index:1}
+.wall__fade--top{top:0;height:127px;background:linear-gradient(var(--bg),#0000)}
+.wall__fade--bottom{bottom:0;height:152px;background:linear-gradient(#0000,var(--bg) 70%)}
+.wall__hint,.wall__scroll{z-index:2}
+.wall__caption{position:fixed;left:0;top:0;z-index:2;width:200px;margin-left:-100px;text-align:center;pointer-events:none;opacity:0;transition:opacity .25s}
+.wall__caption em{display:block;font-size:18px}.wall__caption small{display:block;color:var(--muted);font-size:12px}
+.wall__caption.on{opacity:1}
+.wall__cursor{position:fixed;left:0;top:0;z-index:25;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;pointer-events:none;opacity:0;transition:width .25s,height .25s,margin .25s,opacity .2s}
+.wall__cursor span{font-size:12px;opacity:0;transition:opacity .2s}
+.wall__cursor.on{opacity:1}.wall__cursor.view{width:76px;height:76px;margin:-38px 0 0 -38px}.wall__cursor.view span{opacity:1}
+@media(hover:hover) and (pointer:fine){.wall,.wall.dragging{cursor:none}}
+@media(hover:none){.wall__cursor{display:none}}
+@media(min-width:991px) and (max-height:820px){.stepin__panel{gap:10px;padding:20px 28px}.stepin__panel .piece{padding:6px 0}.stepin__panel .sizes button{padding:6px}.stepin__panel .btn{padding:10px 22px;margin-top:8px!important}}

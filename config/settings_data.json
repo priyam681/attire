@@ -1,0 +1,52 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "current": {
+    "sections": {
+      "header": {
+        "type": "header",
+        "settings": {
+          "menu": "main-menu",
+          "logo_text": "Attire",
+          "show_language": true,
+          "menu_label": "Menu",
+          "search_label": "Search",
+          "bag_label": "Bag"
+        }
+      },
+      "footer": {
+        "type": "footer",
+        "settings": {
+          "brand": "Attire",
+          "heading": "Letters from the atelier",
+          "text": "Four letters a year: new looks, the mill in Biella and the hands that make them.",
+          "menu": "footer",
+          "note": "∞",
+          "email_placeholder": "Your email",
+          "button": "Subscribe →",
+          "success": "Thank you. The next letter is yours."
+        }
+      },
+      "cart-drawer": {
+        "type": "cart-drawer",
+        "settings": {
+          "title": "Your bag",
+          "empty": "Your bag is empty.",
+          "empty_button": "See the collection",
+          "size_label": "Size",
+          "remove": "Remove",
+          "total": "Total",
+          "checkout": "Checkout"
+        }
+      }
+    },
+    "content_for_index": []
+  }
+}

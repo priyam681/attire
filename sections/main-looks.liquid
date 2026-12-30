@@ -1,0 +1,23 @@
+<div class="head">
+  <h1>{{ section.settings.title }}</h1>
+  <div class="head__meta head__side"><em>{{ section.settings.season }}</em><small>{% render 'counts-note', text: section.settings.note %}</small></div>
+</div>
+<div class="bar">
+  <div class="chips"><button class="on" data-filter="all">{{ section.settings.all_label }}</button><button data-filter="women">{{ settings.label_women }}</button><button data-filter="men">{{ settings.label_men }}</button></div>
+  <small class="muted" data-look-count>{{ collection.products_count }} {{ settings.label_looks_count }}</small>
+</div>
+{%- capture handles -%}{% render 'look-handles' %}{%- endcapture -%}
+{%- assign handles = handles | strip | split: ',' -%}
+<div class="grid">
+  {%- for h in handles -%}
+    {%- for p in collections['looks'].products -%}{%- if p.handle == h -%}{% render 'look-card', look: p %}{%- endif -%}{%- endfor -%}
+  {%- endfor -%}
+</div>
+{% schema %}
+{"name":"Looks","settings":[
+ {"type": "text", "id": "title", "label": "Title", "default": "The looks"},
+ {"type": "text", "id": "season", "label": "Season", "default": "Autumn–Winter 2026"},
+ {"type": "text", "id": "note", "label": "Note", "info": "[looks] and [pieces] show the live counts", "default": "[looks] looks, [pieces] pieces"},
+ {"type": "text", "id": "all_label", "label": "All filter", "default": "All"}
+]}
+{% endschema %}

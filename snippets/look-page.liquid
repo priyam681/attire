@@ -1,0 +1,42 @@
+{%- capture handles -%}{% render 'look-handles' %}{%- endcapture -%}
+{%- assign handles = handles | strip | split: ',' -%}
+{%- assign at = -1 -%}
+{%- for h in handles -%}{%- if h == product.handle -%}{%- assign at = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+{%- assign prev_i = at | minus: 1 -%}{%- assign next_i = at | plus: 1 -%}
+<div class="pager">
+  <a href="{{ routes.collections_url }}/looks">{{ settings.look_all }}</a>
+  <span>
+    {%- if at > 0 -%}<a href="{{ routes.root_url | remove_last: '/' }}/products/{{ handles[prev_i] }}">{{ settings.look_previous }}</a>&emsp;{%- endif -%}
+    {{ product.selected_or_first_available_variant.sku }} <small class="muted">/ {{ handles.size }}</small>
+    {%- if next_i < handles.size -%}&emsp;<a href="{{ routes.root_url | remove_last: '/' }}/products/{{ handles[next_i] }}">{{ settings.look_next }}</a>{%- endif -%}
+  </span>
+</div>
+<div class="split">
+  <div class="split__media"><div class="stage">{{ product.featured_image | image_url: width: 1400 | image_tag: alt: product.title }}</div></div>
+  <div class="split__info">
+    <small class="muted">{{ product.selected_or_first_available_variant.sku }} · {% if product.tags contains 'men' %}{{ settings.label_men }}{% else %}{{ settings.label_women }}{% endif %}</small>
+    <h1 class="italic">{{ product.title }}</h1>
+    <p>{{ product.description | split: '<p class="summary">' | first | strip_html }}</p>
+    {% render 'look-buy', look: product %}
+    <small class="muted">{{ settings.look_hint }}</small>
+  </div>
+</div>
+<h2 class="section-title">{{ settings.look_pieces }}</h2>
+<div class="grid">
+  {%- for i in (1..3) -%}
+    {%- assign prefix = 'piece' | append: i | append: ':' -%}
+    {%- for tag in product.tags -%}
+      {%- assign head = tag | slice: 0, 7 -%}
+      {%- if head == prefix -%}{%- assign h = tag | remove_first: prefix -%}{%- assign piece = all_products[h] -%}{% render 'product-card', product: piece %}{%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+</div>
+<h2 class="section-title">{{ settings.look_more }}</h2>
+<div class="grid">
+  {%- if handles.size > 0 -%}
+  {%- for k in (1..4) -%}
+    {%- assign j = at | plus: k | modulo: handles.size -%}
+    {%- for p in collections['looks'].products -%}{%- if p.handle == handles[j] -%}{% render 'look-card', look: p %}{%- endif -%}{%- endfor -%}
+  {%- endfor -%}
+  {%- endif -%}
+</div>

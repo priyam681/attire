@@ -1,0 +1,28 @@
+<div class="head"><h1>{{ section.settings.title }}</h1></div>
+<div class="prose">
+  {%- if cart.item_count == 0 -%}<p>{{ section.settings.empty }}</p><a class="btn btn--line btn--auto" href="{{ routes.collections_url }}/collection">{{ section.settings.empty_button }}</a>
+  {%- else -%}
+    <form action="{{ routes.cart_url }}" method="post">
+      {%- for item in cart.items -%}
+        <div class="line"><a class="thumb" href="{{ item.url }}">{{ item.image | image_url: width: 160 | image_tag }}</a>
+          <div><p class="serif">{{ item.product.title }}</p><small class="muted">{{ item.variant.title | remove: 'Default Title' }}</small><br>
+          <input type="number" name="updates[]" value="{{ item.quantity }}" min="0" style="width:60px;border-bottom:1px solid var(--line)" aria-label="{{ section.settings.quantity | escape }}"></div>
+          <span>{{ item.final_line_price | money_without_trailing_zeros }}</span></div>
+      {%- endfor -%}
+      <p class="total">{{ section.settings.total }} <span>{{ cart.total_price | money_without_trailing_zeros }}</span></p>
+      <button class="btn btn--line" name="update" style="margin-bottom:8px"><span>{{ section.settings.update }}</span></button>
+      <button class="btn" name="checkout"><span>{{ section.settings.checkout }}</span><span>→</span></button>
+    </form>
+  {%- endif -%}
+</div>
+{% schema %}
+{"name":"Cart","settings":[
+ {"type": "text", "id": "title", "label": "Title", "default": "Your bag"},
+ {"type": "text", "id": "empty", "label": "Empty message", "default": "Your bag is empty."},
+ {"type": "text", "id": "empty_button", "label": "Empty button", "default": "See the collection"},
+ {"type": "text", "id": "quantity", "label": "Quantity field label", "default": "Quantity"},
+ {"type": "text", "id": "total", "label": "Total", "default": "Total"},
+ {"type": "text", "id": "update", "label": "Update button", "default": "Update bag"},
+ {"type": "text", "id": "checkout", "label": "Checkout button", "default": "Checkout"}
+]}
+{% endschema %}

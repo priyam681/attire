@@ -1,0 +1,74 @@
+{%- if product.type == 'Look' -%}
+  {% render 'look-page' %}
+{%- else -%}
+  <div class="split{% unless section.settings.sticky_info %} split--static{% endunless %}" style="padding-top:24px;--info-w:{{ section.settings.info_width }}px">
+    <div class="split__media{% if section.settings.gallery == 'grid' %} split__media--grid{% endif %}">
+      {%- for image in product.images -%}
+        <div class="stage">{{ image | image_url: width: 1400 | image_tag: alt: product.title, widths: '600,1000,1400', sizes: '(max-width:990px) 100vw, 60vw' }}</div>
+      {%- endfor -%}
+    </div>
+    <div class="split__info" data-buy>
+      {%- if section.settings.show_breadcrumb -%}
+      <small class="muted"><a href="{{ routes.collections_url }}/collection">{{ section.settings.breadcrumb }}</a> · <a href="{{ routes.collections_url }}/collection/{{ product.type | handleize }}">{{ product.type }}</a></small>
+      {%- endif -%}
+      <h1>{{ product.title }}</h1>
+      <p class="price">{{ product.price | money_without_trailing_zeros }}</p>
+      <div hidden data-piece='[{% for v in product.variants %}{"id":{{ v.id }},"title":{{ v.title | json }},"available":{{ v.available }}}{% unless forloop.last %},{% endunless %}{% endfor %}]' data-sizes="size"></div>
+      {%- assign fit = '' -%}
+      {%- if product.description contains '<p class="fit">' -%}{%- assign fit = product.description | split: '<p class="fit">' | last | strip_html -%}{%- endif -%}
+      {%- if product.variants.size > 1 -%}
+        <div class="rule row"><small>{{ section.settings.size_label }}</small>{% if section.settings.show_fit %}<small class="muted">{{ fit }}</small>{% endif %}</div>
+        <div class="sizes" data-group="size">{% for v in product.variants %}<button data-size="{{ v.title }}"{% unless v.available %} disabled{% endunless %}>{{ v.title }}</button>{% endfor %}</div>
+      {%- endif -%}
+      <p class="error" hidden></p>
+      <button class="btn" data-buy-button{% unless product.available %} disabled{% endunless %}><span>{% if product.available %}{{ settings.label_add_to_bag }}{% else %}{{ settings.label_sold_out }}{% endif %}</span><span>{{ product.price | money_without_trailing_zeros }}</span></button>
+      {%- if section.settings.delivery_note != blank -%}<small class="muted">{{ section.settings.delivery_note }}</small>{%- endif -%}
+      {%- if section.settings.show_description -%}
+      <div class="rule"><em class="big">{{ section.settings.piece_heading }}</em><p class="muted">{{ product.description | split: '<p class="fit">' | first | strip_html }}</p></div>
+      {%- endif -%}
+      {%- if section.settings.delivery != blank -%}
+      <details class="rule"{% if section.settings.delivery_open %} open{% endif %}><summary>{{ section.settings.delivery_heading }}</summary><p class="muted">{{ section.settings.delivery }}</p></details>
+      {%- endif -%}
+    </div>
+  </div>
+  {%- for tag in product.tags -%}
+    {%- if section.settings.show_look and tag contains 'look:' -%}
+      {%- assign look_handle = tag | remove_first: 'look:' -%}
+      {%- assign look = all_products[look_handle] -%}
+      <h2 class="section-title">{{ section.settings.worn_as }} {{ look.title }}</h2>
+      <div class="grid">
+        {% render 'look-card', look: look %}
+        {%- for t in look.tags -%}
+          {%- if t contains 'piece' -%}
+            {%- assign h = t | split: ':' | last -%}
+            {%- if h != product.handle -%}{%- assign other = all_products[h] -%}{% render 'product-card', product: other %}{%- endif -%}
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+      {%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
+{% schema %}
+{"name":"Product","settings":[
+ {"type": "header", "content": "Layout"},
+ {"type": "select", "id": "gallery", "label": "Image layout on desktop", "options": [{"value": "stack", "label": "One per row"}, {"value": "grid", "label": "Two per row"}], "default": "stack"},
+ {"type": "range", "id": "info_width", "label": "Details column width", "min": 360, "max": 560, "step": 8, "unit": "px", "default": 432},
+ {"type": "checkbox", "id": "sticky_info", "label": "Keep details in view while scrolling", "default": true},
+ {"type": "header", "content": "Show or hide"},
+ {"type": "checkbox", "id": "show_breadcrumb", "label": "Breadcrumb", "default": true},
+ {"type": "checkbox", "id": "show_fit", "label": "Fit note next to sizes", "default": true},
+ {"type": "checkbox", "id": "show_description", "label": "Description", "default": true},
+ {"type": "checkbox", "id": "show_look", "label": "Related look", "default": true},
+ {"type": "checkbox", "id": "delivery_open", "label": "Delivery and returns open by default", "default": false},
+ {"type": "header", "content": "Delivery (leave empty to hide)"},
+ {"type": "textarea", "id": "delivery_note", "label": "Delivery note", "default": "Delivered in two to four days in a cotton garment bag. Returns within thirty days."},
+ {"type": "textarea", "id": "delivery", "label": "Delivery and returns", "default": "Delivery in two to four days. Returns within thirty days, unworn and with labels, collected from your door at no cost."},
+ {"type": "header", "content": "Labels"},
+ {"type": "text", "id": "breadcrumb", "label": "Breadcrumb", "default": "Collection"},
+ {"type": "text", "id": "size_label", "label": "Size", "default": "Size"},
+ {"type": "text", "id": "piece_heading", "label": "Description heading", "default": "The piece"},
+ {"type": "text", "id": "delivery_heading", "label": "Delivery heading", "default": "Delivery and returns"},
+ {"type": "text", "id": "worn_as", "label": "Look heading (before the look name)", "default": "Worn as"}
+]}
+{% endschema %}

@@ -1,0 +1,13 @@
+{%- comment -%} Prints every handle in the looks collection, comma separated: SKU L01, L02… first, then any others in the collection's own order. {%- endcomment -%}
+{%- assign looks = collections['looks'].products -%}
+{%- assign listed = ',' -%}
+{%- for i in (1..99) -%}
+  {%- assign code = i | prepend: '0' | slice: -2, 2 | prepend: 'L' -%}
+  {%- for p in looks -%}
+    {%- if p.selected_or_first_available_variant.sku == code -%}{{ p.handle }},{%- assign listed = listed | append: p.handle | append: ',' -%}{%- break -%}{%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- for p in looks -%}
+  {%- assign key = ',' | append: p.handle | append: ',' -%}
+  {%- unless listed contains key -%}{{ p.handle }},{%- endunless -%}
+{%- endfor -%}

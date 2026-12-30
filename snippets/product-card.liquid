@@ -1,0 +1,14 @@
+<article class="card">
+  <div class="card__media stage">
+    <a href="{{ product.url }}">{{ product.featured_image | image_url: width: 700 | image_tag: loading: 'lazy', alt: product.title, widths: '300,500,700', sizes: '(max-width:750px) 50vw, 25vw' }}
+      {%- if hover_image and product.images[1] -%}{{ product.images[1] | image_url: width: 700 | image_tag: loading: 'lazy', alt: '', class: 'card__hover', widths: '300,500,700', sizes: '(max-width:750px) 50vw, 25vw' }}{%- endif -%}
+    </a>
+    {%- unless hide_quick %}
+    <div class="quick">
+      <span>{{ settings.label_quick_add }}</span>
+      <div>{% for v in product.variants %}<button data-add="{{ v.id }}"{% unless v.available %} disabled{% endunless %}>{% if product.has_only_default_variant %}{{ settings.label_add }}{% else %}{{ v.title }}{% endif %}</button>{% endfor %}</div>
+    </div>
+    {%- endunless %}
+  </div>
+  <a class="card__info" href="{{ product.url }}"><span>{% if show_vendor %}<small class="muted card__vendor">{{ product.vendor }}</small>{% endif %}<span class="serif">{{ product.title }}</span></span><span>{{ product.price | money_without_trailing_zeros }}</span></a>
+</article>

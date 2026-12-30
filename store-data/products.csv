@@ -1,0 +1,461 @@
+Handle,Title,Body (HTML),Vendor,Type,Tags,Published,Option1 Name,Option1 Value,Variant SKU,Variant Inventory Qty,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Requires Shipping,Variant Taxable,Image Src,Image Position,Image Alt Text,Status
+camel-hour,Camel Hour,"<p>Double-face camel, ivory wool, tan suede. Cut long and easy for the first cold mornings.</p><p class=""summary"">Wrap coat, ivory wool, tan slingbacks</p>",Attire,Look,"women, piece1:double-face-wrap-coat-camel, piece2:wide-wool-trousers-ivory, piece3:suede-slingback-tan",TRUE,Title,Default Title,L01,10,deny,manual,4500,FALSE,TRUE,https://framerusercontent.com/images/K3N2vsc2M9svXYhadXbsXiTHibk.png,1,Camel Hour,active
+brun,Brun,"<p>Chocolate suede over charcoal flannel. A weekend look that still goes to dinner.</p><p class=""summary"">Suede overshirt, pleated wool, penny loafers</p>",Attire,Look,"men, piece1:suede-overshirt-chocolate, piece2:pleated-wool-trousers-charcoal, piece3:penny-loafer-dark-brown",TRUE,Title,Default Title,L02,10,deny,manual,3760,FALSE,TRUE,https://framerusercontent.com/images/uZxWHEraAfYOtmjNLCoPQtLVSY.png,1,Brun,active
+oxblood,Oxblood,"<p>Oxblood silk and black satin, both cut to move. For evenings that start early.</p><p class=""summary"">Silk bow blouse, bias satin, kitten heels</p>",Attire,Look,"women, piece1:silk-bow-blouse-oxblood, piece2:bias-satin-skirt-black, piece3:kitten-heel-slingback-black",TRUE,Title,Default Title,L03,10,deny,manual,2860,FALSE,TRUE,https://framerusercontent.com/images/YnjLoU5eu2ISm7Ha5DrswOQwZHY.png,1,Oxblood,active
+north-cable,North Cable,"<p>Hand-linked cashmere, olive gabardine and a soft suede derby. Made for long walks.</p><p class=""summary"">Cable cashmere, olive wool, suede derbies</p>",Attire,Look,"men, piece1:cable-cashmere-crewneck-ivory, piece2:wide-trousers-olive, piece3:suede-derby-taupe",TRUE,Title,Default Title,L04,10,deny,manual,2950,FALSE,TRUE,https://framerusercontent.com/images/VaNLR4zQRHOO1ZAFdyrzkJRsxk.png,1,North Cable,active
+slate,Slate,"<p>One cloth, cut twice: a sharp blazer and a wide trouser in slate twill.</p><p class=""summary"">Wool blazer, slate trousers, patent loafers</p>",Attire,Look,"women, piece1:tailored-wool-blazer-slate, piece2:wide-tailored-trousers-slate, piece3:patent-loafer-black",TRUE,Title,Default Title,L05,10,deny,manual,4050,FALSE,TRUE,https://framerusercontent.com/images/PQpeM5T2NBw10nVhjvrnzqnquY4.png,1,Slate,active
+trench-weather,Trench Weather,"<p>Cream gabardine over a chocolate rib dress. The coat for changeable days.</p><p class=""summary"">Gabardine trench, ribbed knit, knee boots</p>",Attire,Look,"women, piece1:gabardine-trench-cream, piece2:ribbed-knit-dress-chocolate, piece3:leather-knee-boot-brown",TRUE,Title,Default Title,L06,10,deny,manual,5280,FALSE,TRUE,https://framerusercontent.com/images/dDy7GCPXTbkJzgZkBW74ETxeXoA.png,1,Trench Weather,active
+navy-hours,Navy Hours,"<p>Navy melton, grey flannel, black chelsea boots. The overcoat for the city.</p><p class=""summary"">Overcoat, flannel, chelsea boots</p>",Attire,Look,"men, piece1:double-breasted-overcoat-navy, piece2:flannel-trousers-grey, piece3:chelsea-boot-black",TRUE,Title,Default Title,L07,10,deny,manual,4870,FALSE,TRUE,https://framerusercontent.com/images/m1X7Ysfnj1Bx8VGzNG15eSOKCM.png,1,Navy Hours,active
+butter,Butter,"<p>Butter cashmere and ecru silk. Soft from neck to ankle.</p><p class=""summary"">Cashmere cardigan, silk trousers, ballet flats</p>",Attire,Look,"women, piece1:cashmere-cardigan-butter, piece2:silk-wide-trousers-ecru, piece3:leather-ballet-flat-ivory",TRUE,Title,Default Title,L08,10,deny,manual,3050,FALSE,TRUE,https://framerusercontent.com/images/KBdiQH5v8QurjTCHsRCuPLk7u98.png,1,Butter,active
+tobacco,Tobacco,"<p>Tobacco corduroy, cream wool and cognac tassels. Country cloth in town.</p><p class=""summary"">Corduroy, cream wool, cognac loafers</p>",Attire,Look,"men, piece1:corduroy-jacket-tobacco, piece2:pleated-trousers-cream, piece3:tassel-loafer-cognac",TRUE,Title,Default Title,L09,10,deny,manual,3310,FALSE,TRUE,https://framerusercontent.com/images/6lUQitXPYhGxfm85DrhM8iTykI.png,1,Tobacco,active
+velours,Velours,"<p>Bottle-green velvet and a black cigarette trouser. Evening, quietly.</p><p class=""summary"">Velvet blazer, cigarette trousers, ankle boots</p>",Attire,Look,"women, piece1:velvet-blazer-bottle-green, piece2:cigarette-trousers-black, piece3:pointed-ankle-boot-black",TRUE,Title,Default Title,L10,10,deny,manual,4280,FALSE,TRUE,https://framerusercontent.com/images/Ye7TT2G9up0XJI7VrvFQ03DFikM.png,1,Velours,active
+nappa,Nappa,"<p>Black lamb nappa over ecru wool. Simple, and never casual.</p><p class=""summary"">Nappa jacket, ecru wool, polished derbies</p>",Attire,Look,"men, piece1:nappa-zip-jacket-black, piece2:wide-wool-trousers-ecru, piece3:polished-derby-black",TRUE,Title,Default Title,L11,10,deny,manual,4950,FALSE,TRUE,https://framerusercontent.com/images/UKXImPsGD5va733WHf1uayASPk.png,1,Nappa,active
+dove,Dove,"<p>Pure cashmere in dove grey, worn long over pale grey crêpe.</p><p class=""summary"">Cashmere wrap coat, fluid trousers, burgundy loafers</p>",Attire,Look,"women, piece1:cashmere-wrap-coat-dove, piece2:fluid-wide-trousers-pale-grey, piece3:penny-loafer-burgundy",TRUE,Title,Default Title,L12,10,deny,manual,4870,FALSE,TRUE,https://framerusercontent.com/images/AWkKT97RJ6trbUGg72nt5daxncA.png,1,Dove,active
+rose-hour,Rose Hour,"<p>Blush silk cut on the bias, cream cashmere over the shoulders. For long evenings that begin at the table.</p><p class=""summary"">Slip dress, cashmere cardigan, satin mules</p>",Attire,Look,"women, piece1:silk-slip-dress-blush, piece2:cashmere-cardigan-cream, piece3:satin-mule-blush",TRUE,Title,Default Title,L13,10,deny,manual,3530,FALSE,TRUE,https://framerusercontent.com/images/Ct6xE0HcfG5wQvbLpMg1vJGSr1Q.png,1,Rose Hour,active
+ballet,Ballet,"<p>Pale pink bouclé and a short tweed skirt, finished with a bow. Light on its feet.</p><p class=""summary"">Bouclé jacket, tweed mini skirt, bow flats</p>",Attire,Look,"women, piece1:boucle-jacket-pale-pink, piece2:tweed-mini-skirt-pale-pink, piece3:bow-ballet-flat-ivory",TRUE,Title,Default Title,L14,10,deny,manual,4270,FALSE,TRUE,https://framerusercontent.com/images/9SaEc03lfHmfucMtxaQOmtPZk.png,1,Ballet,active
+soiree,Soirée,"<p>Black velvet to the floor, a pearl clutch, satin pumps. Evening, without explanation.</p><p class=""summary"">Velvet gown, pearl clutch, satin pumps</p>",Attire,Look,"women, piece1:velvet-column-gown-black, piece2:pearl-clutch-ivory, piece3:satin-pump-black",TRUE,Title,Default Title,L15,10,deny,manual,5940,FALSE,TRUE,https://framerusercontent.com/images/1hmvfBjiRmFwO1YrrAQCr8GXoA.png,1,Soirée,active
+ivory-lace,Ivory Lace,"<p>Ivory lace to the ankle under a camel cashmere cape. For ceremonies and the hour after.</p><p class=""summary"">Lace maxi dress, cashmere cape, nude pumps</p>",Attire,Look,"women, piece1:lace-maxi-dress-ivory, piece2:cashmere-cape-camel, piece3:pointed-pump-nude",TRUE,Title,Default Title,L16,10,deny,manual,6390,FALSE,TRUE,https://framerusercontent.com/images/wdHaHym0XOlY0n0x5evRA6qjN4.png,1,Ivory Lace,active
+cherry,Cherry,"<p>Cherry satin with a bow, a black wool bolero, patent Mary Janes. A little theatre.</p><p class=""summary"">Satin bow dress, wool bolero, patent Mary Janes</p>",Attire,Look,"women, piece1:satin-bow-dress-cherry, piece2:wool-bolero-black, piece3:patent-mary-jane-black",TRUE,Title,Default Title,L17,10,deny,manual,4060,FALSE,TRUE,https://framerusercontent.com/images/i8IkDvEYOgnIhP7vsvWtAGs2zjw.png,1,Cherry,active
+powder,Powder,"<p>Ivory silk and a powder-blue pleated skirt that moves when you do. From morning to a late lunch.</p><p class=""summary"">Silk shirt, pleated maxi skirt, satin slingbacks</p>",Attire,Look,"women, piece1:silk-crepe-shirt-ivory, piece2:pleated-maxi-skirt-powder-blue, piece3:satin-slingback-nude",TRUE,Title,Default Title,L18,10,deny,manual,3060,FALSE,TRUE,https://framerusercontent.com/images/XiCuS9FRftviMzOvIUl6EVeHZxw.png,1,Powder,active
+champagne,Champagne,"<p>Champagne satin wrapped close, a cream coat with a shearling collar, gold sandals. Winter light.</p><p class=""summary"">Satin wrap dress, shearling-collar coat, gold sandals</p>",Attire,Look,"women, piece1:satin-wrap-dress-champagne, piece2:shearling-collar-coat-cream, piece3:strappy-sandal-gold",TRUE,Title,Default Title,L19,10,deny,manual,7130,FALSE,TRUE,https://framerusercontent.com/images/lgAFlaPo3nSlCkidpDFPvXw8aY.png,1,Champagne,active
+polka,Polka,"<p>Navy silk with white dots, a cropped cardigan, burgundy flats. Easy, and a little nostalgic.</p><p class=""summary"">Polka dot dress, cropped cardigan, Mary Jane flats</p>",Attire,Look,"women, piece1:polka-dot-dress-navy, piece2:cropped-cardigan-navy, piece3:mary-jane-flat-burgundy",TRUE,Title,Default Title,L20,10,deny,manual,3130,FALSE,TRUE,https://framerusercontent.com/images/qYSt2wdN6hZni2pFqNVpJx8WGWU.png,1,Polka,active
+midnight,Midnight,"<p>Midnight velvet with a satin shawl, tuxedo trousers, patent loafers. The dinner jacket, softened.</p><p class=""summary"">Velvet dinner jacket, tuxedo trousers, patent loafers</p>",Attire,Look,"men, piece1:velvet-dinner-jacket-midnight, piece2:tuxedo-trousers-black, piece3:patent-evening-loafer-black",TRUE,Title,Default Title,L21,10,deny,manual,4690,FALSE,TRUE,https://framerusercontent.com/images/GKC8pjg50uWiltFNPh7usB1Ftw.png,1,Midnight,active
+stone,Stone,"<p>Stone twill cut double-breasted, pleated trousers, sand suede loafers. A suit for warm rooms.</p><p class=""summary"">Double-breasted jacket, pleated trousers, suede loafers</p>",Attire,Look,"men, piece1:double-breasted-jacket-stone, piece2:pleated-suit-trousers-stone, piece3:suede-loafer-sand",TRUE,Title,Default Title,L22,10,deny,manual,4200,FALSE,TRUE,https://framerusercontent.com/images/67BYP5s91sPpO4HZpas6Dlyj0ss.png,1,Stone,active
+russet,Russet,"<p>Rust suede over cream wool, brown chelsea boots. Autumn, worn lightly.</p><p class=""summary"">Suede bomber, cream wool trousers, chelsea boots</p>",Attire,Look,"men, piece1:suede-bomber-rust, piece2:wide-wool-trousers-cream, piece3:suede-chelsea-boot-brown",TRUE,Title,Default Title,L23,10,deny,manual,4910,FALSE,TRUE,https://framerusercontent.com/images/TupU1dwP2faa4Tq2FEwNJFxUJaM.png,1,Russet,active
+ash,Ash,"<p>An ash-grey cashmere polo, black pleated wool, suede loafers. Quiet, and exactly right.</p><p class=""summary"">Cashmere polo, pleated trousers, suede loafers</p>",Attire,Look,"men, piece1:cashmere-knit-polo-ash, piece2:pleated-wool-trousers-black, piece3:suede-loafer-black",TRUE,Title,Default Title,L24,10,deny,manual,2600,FALSE,TRUE,https://framerusercontent.com/images/A3B9fJtpkoN5KHIPPcGbmFfalY.png,1,Ash,active
+double-face-wrap-coat-camel,Double-face wrap coat,"<p>Double-face wool and cashmere, cut from one cloth and finished by hand at every edge, so there is no lining and nothing to stiffen it. A wide shawl collar, a dropped shoulder and a belt that ties low.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Outerwear,"outerwear, look:camel-hour",TRUE,Size,34,double-face-wrap-coat-camel-34,10,deny,manual,2890,TRUE,TRUE,https://framerusercontent.com/images/icB0zt4YVXb4xTKIQKM2aGLFkcg.png,1,Double-face wrap coat,active
+double-face-wrap-coat-camel,,,,,,,,36,double-face-wrap-coat-camel-36,10,deny,manual,2890,TRUE,TRUE,https://cdn.shopify.com/s/files/1/0913/6632/6306/files/bI5STsc9VwZUeDSXHWRGIXJYdro.png,2,Double-face wrap coat,
+double-face-wrap-coat-camel,,,,,,,,38,double-face-wrap-coat-camel-38,10,deny,manual,2890,TRUE,TRUE,https://cdn.shopify.com/s/files/1/0913/6632/6306/files/LDFBHHFJjmtA8v8X8TholyIfrM.jpg,3,Double-face wrap coat,
+double-face-wrap-coat-camel,,,,,,,,40,double-face-wrap-coat-camel-40,10,deny,manual,2890,TRUE,TRUE,,,,
+double-face-wrap-coat-camel,,,,,,,,42,double-face-wrap-coat-camel-42,10,deny,manual,2890,TRUE,TRUE,,,,
+double-face-wrap-coat-camel,,,,,,,,44,double-face-wrap-coat-camel-44,10,deny,manual,2890,TRUE,TRUE,,,,
+wide-wool-trousers-ivory,Wide wool trousers,"<p>High-waisted and cut wide from the hip, with two deep pleats and a long, clean break over the shoe.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Trousers and skirts,"trousers-and-skirts, look:camel-hour",TRUE,Size,34,wide-wool-trousers-ivory-34,10,deny,manual,890,TRUE,TRUE,https://framerusercontent.com/images/i6Sy8hoX0uw2nfTr1CWSZBoK7s.png,1,Wide wool trousers,active
+wide-wool-trousers-ivory,,,,,,,,36,wide-wool-trousers-ivory-36,10,deny,manual,890,TRUE,TRUE,,,,
+wide-wool-trousers-ivory,,,,,,,,38,wide-wool-trousers-ivory-38,10,deny,manual,890,TRUE,TRUE,,,,
+wide-wool-trousers-ivory,,,,,,,,40,wide-wool-trousers-ivory-40,10,deny,manual,890,TRUE,TRUE,,,,
+wide-wool-trousers-ivory,,,,,,,,42,wide-wool-trousers-ivory-42,10,deny,manual,890,TRUE,TRUE,,,,
+wide-wool-trousers-ivory,,,,,,,,44,wide-wool-trousers-ivory-44,10,deny,manual,890,TRUE,TRUE,,,,
+suede-slingback-tan,Suede slingback,"<p>A pointed slingback on a slim 70 mm heel, lined in leather and set on a leather sole.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:camel-hour",TRUE,Size,36,suede-slingback-tan-36,10,deny,manual,720,TRUE,TRUE,https://framerusercontent.com/images/zgvf8WQgUHyOUBLJc8clT83phfY.png,1,Suede slingback,active
+suede-slingback-tan,,,,,,,,37,suede-slingback-tan-37,10,deny,manual,720,TRUE,TRUE,,,,
+suede-slingback-tan,,,,,,,,38,suede-slingback-tan-38,10,deny,manual,720,TRUE,TRUE,,,,
+suede-slingback-tan,,,,,,,,39,suede-slingback-tan-39,10,deny,manual,720,TRUE,TRUE,,,,
+suede-slingback-tan,,,,,,,,40,suede-slingback-tan-40,10,deny,manual,720,TRUE,TRUE,,,,
+suede-slingback-tan,,,,,,,,41,suede-slingback-tan-41,10,deny,manual,720,TRUE,TRUE,,,,
+suede-overshirt-chocolate,Suede overshirt,"<p>Cut like a shirt and worn like a jacket: two flap pockets, horn buttons and a soft, unlined body.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Outerwear,"outerwear, look:brun",TRUE,Size,46,suede-overshirt-chocolate-46,10,deny,manual,2150,TRUE,TRUE,https://framerusercontent.com/images/Jqu3NO3kDsynO4k1V0WuEMMrG0.png,1,Suede overshirt,active
+suede-overshirt-chocolate,,,,,,,,48,suede-overshirt-chocolate-48,10,deny,manual,2150,TRUE,TRUE,,,,
+suede-overshirt-chocolate,,,,,,,,50,suede-overshirt-chocolate-50,10,deny,manual,2150,TRUE,TRUE,,,,
+suede-overshirt-chocolate,,,,,,,,52,suede-overshirt-chocolate-52,10,deny,manual,2150,TRUE,TRUE,,,,
+suede-overshirt-chocolate,,,,,,,,54,suede-overshirt-chocolate-54,10,deny,manual,2150,TRUE,TRUE,,,,
+suede-overshirt-chocolate,,,,,,,,56,suede-overshirt-chocolate-56,10,deny,manual,2150,TRUE,TRUE,,,,
+pleated-wool-trousers-charcoal,Pleated wool trousers,"<p>Double pleats, a high rise and a straight leg finished with turn-ups.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Trousers and skirts,"trousers-and-skirts, look:brun",TRUE,Size,46,pleated-wool-trousers-charcoal-46,10,deny,manual,790,TRUE,TRUE,https://framerusercontent.com/images/Fv3PYSNIoYCR0DuL9btqNxyJOI.png,1,Pleated wool trousers,active
+pleated-wool-trousers-charcoal,,,,,,,,48,pleated-wool-trousers-charcoal-48,10,deny,manual,790,TRUE,TRUE,,,,
+pleated-wool-trousers-charcoal,,,,,,,,50,pleated-wool-trousers-charcoal-50,10,deny,manual,790,TRUE,TRUE,,,,
+pleated-wool-trousers-charcoal,,,,,,,,52,pleated-wool-trousers-charcoal-52,10,deny,manual,790,TRUE,TRUE,,,,
+pleated-wool-trousers-charcoal,,,,,,,,54,pleated-wool-trousers-charcoal-54,10,deny,manual,790,TRUE,TRUE,,,,
+pleated-wool-trousers-charcoal,,,,,,,,56,pleated-wool-trousers-charcoal-56,10,deny,manual,790,TRUE,TRUE,,,,
+penny-loafer-dark-brown,Penny loafer,"<p>A hand-sewn moccasin loafer with a slim saddle strap and a leather sole.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:brun",TRUE,Size,40,penny-loafer-dark-brown-40,10,deny,manual,820,TRUE,TRUE,https://framerusercontent.com/images/zdTUukABcjKdzImYDGcDQQXWQI.png,1,Penny loafer,active
+penny-loafer-dark-brown,,,,,,,,41,penny-loafer-dark-brown-41,10,deny,manual,820,TRUE,TRUE,,,,
+penny-loafer-dark-brown,,,,,,,,42,penny-loafer-dark-brown-42,10,deny,manual,820,TRUE,TRUE,,,,
+penny-loafer-dark-brown,,,,,,,,43,penny-loafer-dark-brown-43,10,deny,manual,820,TRUE,TRUE,,,,
+penny-loafer-dark-brown,,,,,,,,44,penny-loafer-dark-brown-44,10,deny,manual,820,TRUE,TRUE,,,,
+penny-loafer-dark-brown,,,,,,,,45,penny-loafer-dark-brown-45,10,deny,manual,820,TRUE,TRUE,,,,
+penny-loafer-dark-brown,,,,,,,,46,penny-loafer-dark-brown-46,10,deny,manual,820,TRUE,TRUE,,,,
+silk-bow-blouse-oxblood,Silk bow blouse,"<p>Fluid silk with a long tie at the neck, worn as a soft bow or left loose. Mother-of-pearl buttons at the cuff.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Tailoring,"tailoring, look:oxblood",TRUE,Size,34,silk-bow-blouse-oxblood-34,10,deny,manual,1190,TRUE,TRUE,https://framerusercontent.com/images/RYjc3iMkhN71MvKTvWnOY6H4uk.png,1,Silk bow blouse,active
+silk-bow-blouse-oxblood,,,,,,,,36,silk-bow-blouse-oxblood-36,10,deny,manual,1190,TRUE,TRUE,,,,
+silk-bow-blouse-oxblood,,,,,,,,38,silk-bow-blouse-oxblood-38,10,deny,manual,1190,TRUE,TRUE,,,,
+silk-bow-blouse-oxblood,,,,,,,,40,silk-bow-blouse-oxblood-40,10,deny,manual,1190,TRUE,TRUE,,,,
+silk-bow-blouse-oxblood,,,,,,,,42,silk-bow-blouse-oxblood-42,10,deny,manual,1190,TRUE,TRUE,,,,
+silk-bow-blouse-oxblood,,,,,,,,44,silk-bow-blouse-oxblood-44,10,deny,manual,1190,TRUE,TRUE,,,,
+bias-satin-skirt-black,Bias satin skirt,"<p>Cut on the bias so it falls close and moves with you. Ankle length, with an invisible side zip.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Trousers and skirts,"trousers-and-skirts, look:oxblood",TRUE,Size,34,bias-satin-skirt-black-34,10,deny,manual,980,TRUE,TRUE,https://framerusercontent.com/images/YqYdmfhzRmyo5EF3Rl6xVxr1Kc.png,1,Bias satin skirt,active
+bias-satin-skirt-black,,,,,,,,36,bias-satin-skirt-black-36,10,deny,manual,980,TRUE,TRUE,,,,
+bias-satin-skirt-black,,,,,,,,38,bias-satin-skirt-black-38,10,deny,manual,980,TRUE,TRUE,,,,
+bias-satin-skirt-black,,,,,,,,40,bias-satin-skirt-black-40,10,deny,manual,980,TRUE,TRUE,,,,
+bias-satin-skirt-black,,,,,,,,42,bias-satin-skirt-black-42,10,deny,manual,980,TRUE,TRUE,,,,
+bias-satin-skirt-black,,,,,,,,44,bias-satin-skirt-black-44,10,deny,manual,980,TRUE,TRUE,,,,
+kitten-heel-slingback-black,Kitten-heel slingback,"<p>A low 40 mm kitten heel with an adjustable slingback strap and a pointed toe.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:oxblood",TRUE,Size,36,kitten-heel-slingback-black-36,10,deny,manual,690,TRUE,TRUE,https://framerusercontent.com/images/wsgK3jAAN6YortI97M1Ux53R1x0.png,1,Kitten-heel slingback,active
+kitten-heel-slingback-black,,,,,,,,37,kitten-heel-slingback-black-37,10,deny,manual,690,TRUE,TRUE,,,,
+kitten-heel-slingback-black,,,,,,,,38,kitten-heel-slingback-black-38,10,deny,manual,690,TRUE,TRUE,,,,
+kitten-heel-slingback-black,,,,,,,,39,kitten-heel-slingback-black-39,10,deny,manual,690,TRUE,TRUE,,,,
+kitten-heel-slingback-black,,,,,,,,40,kitten-heel-slingback-black-40,10,deny,manual,690,TRUE,TRUE,,,,
+kitten-heel-slingback-black,,,,,,,,41,kitten-heel-slingback-black-41,10,deny,manual,690,TRUE,TRUE,,,,
+cable-cashmere-crewneck-ivory,Cable cashmere crewneck,"<p>Heavy cables in pure cashmere, knitted on hand frames and linked by hand at the collar.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Knitwear,"knitwear, look:north-cable",TRUE,Size,46,cable-cashmere-crewneck-ivory-46,10,deny,manual,1450,TRUE,TRUE,https://framerusercontent.com/images/kgz6Jv8uETTKZkmT0DqJxgQ0.png,1,Cable cashmere crewneck,active
+cable-cashmere-crewneck-ivory,,,,,,,,48,cable-cashmere-crewneck-ivory-48,10,deny,manual,1450,TRUE,TRUE,,,,
+cable-cashmere-crewneck-ivory,,,,,,,,50,cable-cashmere-crewneck-ivory-50,10,deny,manual,1450,TRUE,TRUE,,,,
+cable-cashmere-crewneck-ivory,,,,,,,,52,cable-cashmere-crewneck-ivory-52,10,deny,manual,1450,TRUE,TRUE,,,,
+cable-cashmere-crewneck-ivory,,,,,,,,54,cable-cashmere-crewneck-ivory-54,10,deny,manual,1450,TRUE,TRUE,,,,
+cable-cashmere-crewneck-ivory,,,,,,,,56,cable-cashmere-crewneck-ivory-56,10,deny,manual,1450,TRUE,TRUE,,,,
+wide-trousers-olive,Wide trousers,"<p>A relaxed, wide leg in dense cotton gabardine with a single forward pleat.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Trousers and skirts,"trousers-and-skirts, look:north-cable",TRUE,Size,46,wide-trousers-olive-46,10,deny,manual,760,TRUE,TRUE,https://framerusercontent.com/images/eTscYxJF2gchLvdC7WMZRj6dKQ.png,1,Wide trousers,active
+wide-trousers-olive,,,,,,,,48,wide-trousers-olive-48,10,deny,manual,760,TRUE,TRUE,,,,
+wide-trousers-olive,,,,,,,,50,wide-trousers-olive-50,10,deny,manual,760,TRUE,TRUE,,,,
+wide-trousers-olive,,,,,,,,52,wide-trousers-olive-52,10,deny,manual,760,TRUE,TRUE,,,,
+wide-trousers-olive,,,,,,,,54,wide-trousers-olive-54,10,deny,manual,760,TRUE,TRUE,,,,
+wide-trousers-olive,,,,,,,,56,wide-trousers-olive-56,10,deny,manual,760,TRUE,TRUE,,,,
+suede-derby-taupe,Suede derby,"<p>An open-laced derby in soft suede on a light crepe sole.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:north-cable",TRUE,Size,40,suede-derby-taupe-40,10,deny,manual,740,TRUE,TRUE,https://framerusercontent.com/images/iOdym64jSlTnYeWsNS4oTsyqBtk.png,1,Suede derby,active
+suede-derby-taupe,,,,,,,,41,suede-derby-taupe-41,10,deny,manual,740,TRUE,TRUE,,,,
+suede-derby-taupe,,,,,,,,42,suede-derby-taupe-42,10,deny,manual,740,TRUE,TRUE,,,,
+suede-derby-taupe,,,,,,,,43,suede-derby-taupe-43,10,deny,manual,740,TRUE,TRUE,,,,
+suede-derby-taupe,,,,,,,,44,suede-derby-taupe-44,10,deny,manual,740,TRUE,TRUE,,,,
+suede-derby-taupe,,,,,,,,45,suede-derby-taupe-45,10,deny,manual,740,TRUE,TRUE,,,,
+suede-derby-taupe,,,,,,,,46,suede-derby-taupe-46,10,deny,manual,740,TRUE,TRUE,,,,
+tailored-wool-blazer-slate,Tailored wool blazer,"<p>Single-breasted with a sharp shoulder and a long, nipped line. Half-lined in silk.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Tailoring,"tailoring, look:slate",TRUE,Size,34,tailored-wool-blazer-slate-34,10,deny,manual,2350,TRUE,TRUE,https://framerusercontent.com/images/M3TJ2mhZ09xK03h9suJHM9IdVw.png,1,Tailored wool blazer,active
+tailored-wool-blazer-slate,,,,,,,,36,tailored-wool-blazer-slate-36,10,deny,manual,2350,TRUE,TRUE,,,,
+tailored-wool-blazer-slate,,,,,,,,38,tailored-wool-blazer-slate-38,10,deny,manual,2350,TRUE,TRUE,,,,
+tailored-wool-blazer-slate,,,,,,,,40,tailored-wool-blazer-slate-40,10,deny,manual,2350,TRUE,TRUE,,,,
+tailored-wool-blazer-slate,,,,,,,,42,tailored-wool-blazer-slate-42,10,deny,manual,2350,TRUE,TRUE,,,,
+tailored-wool-blazer-slate,,,,,,,,44,tailored-wool-blazer-slate-44,10,deny,manual,2350,TRUE,TRUE,,,,
+wide-tailored-trousers-slate,Wide tailored trousers,"<p>The blazer&#x27;s trouser: a high rise, a pressed crease and a wide, straight leg.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Trousers and skirts,"trousers-and-skirts, look:slate",TRUE,Size,34,wide-tailored-trousers-slate-34,10,deny,manual,920,TRUE,TRUE,https://framerusercontent.com/images/draiHJr6qBATN8QyvjmdpLyDlgM.png,1,Wide tailored trousers,active
+wide-tailored-trousers-slate,,,,,,,,36,wide-tailored-trousers-slate-36,10,deny,manual,920,TRUE,TRUE,,,,
+wide-tailored-trousers-slate,,,,,,,,38,wide-tailored-trousers-slate-38,10,deny,manual,920,TRUE,TRUE,,,,
+wide-tailored-trousers-slate,,,,,,,,40,wide-tailored-trousers-slate-40,10,deny,manual,920,TRUE,TRUE,,,,
+wide-tailored-trousers-slate,,,,,,,,42,wide-tailored-trousers-slate-42,10,deny,manual,920,TRUE,TRUE,,,,
+wide-tailored-trousers-slate,,,,,,,,44,wide-tailored-trousers-slate-44,10,deny,manual,920,TRUE,TRUE,,,,
+patent-loafer-black,Patent loafer,"<p>A slim loafer in mirror-bright patent leather on a stacked leather heel.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:slate",TRUE,Size,36,patent-loafer-black-36,10,deny,manual,780,TRUE,TRUE,https://framerusercontent.com/images/QTg0V4ubXUXs7jHixbBkN4IhQs.png,1,Patent loafer,active
+patent-loafer-black,,,,,,,,37,patent-loafer-black-37,10,deny,manual,780,TRUE,TRUE,,,,
+patent-loafer-black,,,,,,,,38,patent-loafer-black-38,10,deny,manual,780,TRUE,TRUE,,,,
+patent-loafer-black,,,,,,,,39,patent-loafer-black-39,10,deny,manual,780,TRUE,TRUE,,,,
+patent-loafer-black,,,,,,,,40,patent-loafer-black-40,10,deny,manual,780,TRUE,TRUE,,,,
+patent-loafer-black,,,,,,,,41,patent-loafer-black-41,10,deny,manual,780,TRUE,TRUE,,,,
+gabardine-trench-cream,Gabardine trench,"<p>A double-breasted trench in water-repellent gabardine, with storm flap, belt and buckled cuffs.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Outerwear,"outerwear, look:trench-weather",TRUE,Size,34,gabardine-trench-cream-34,10,deny,manual,2690,TRUE,TRUE,https://framerusercontent.com/images/gtUcU1ZsWdleoZacNcr66ZIxqM.png,1,Gabardine trench,active
+gabardine-trench-cream,,,,,,,,36,gabardine-trench-cream-36,10,deny,manual,2690,TRUE,TRUE,,,,
+gabardine-trench-cream,,,,,,,,38,gabardine-trench-cream-38,10,deny,manual,2690,TRUE,TRUE,,,,
+gabardine-trench-cream,,,,,,,,40,gabardine-trench-cream-40,10,deny,manual,2690,TRUE,TRUE,,,,
+gabardine-trench-cream,,,,,,,,42,gabardine-trench-cream-42,10,deny,manual,2690,TRUE,TRUE,,,,
+gabardine-trench-cream,,,,,,,,44,gabardine-trench-cream-44,10,deny,manual,2690,TRUE,TRUE,,,,
+ribbed-knit-dress-chocolate,Ribbed knit dress,"<p>A long, close rib in fine merino with a high neck and long sleeves.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Knitwear,"knitwear, look:trench-weather",TRUE,Size,34,ribbed-knit-dress-chocolate-34,10,deny,manual,1240,TRUE,TRUE,https://framerusercontent.com/images/dnn1CQlLvH0nBBcXQ8wuhxnto8.png,1,Ribbed knit dress,active
+ribbed-knit-dress-chocolate,,,,,,,,36,ribbed-knit-dress-chocolate-36,10,deny,manual,1240,TRUE,TRUE,,,,
+ribbed-knit-dress-chocolate,,,,,,,,38,ribbed-knit-dress-chocolate-38,10,deny,manual,1240,TRUE,TRUE,,,,
+ribbed-knit-dress-chocolate,,,,,,,,40,ribbed-knit-dress-chocolate-40,10,deny,manual,1240,TRUE,TRUE,,,,
+ribbed-knit-dress-chocolate,,,,,,,,42,ribbed-knit-dress-chocolate-42,10,deny,manual,1240,TRUE,TRUE,,,,
+ribbed-knit-dress-chocolate,,,,,,,,44,ribbed-knit-dress-chocolate-44,10,deny,manual,1240,TRUE,TRUE,,,,
+leather-knee-boot-brown,Leather knee boot,"<p>A knee-high boot on a 45 mm block heel, with a full inside zip.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:trench-weather",TRUE,Size,36,leather-knee-boot-brown-36,10,deny,manual,1350,TRUE,TRUE,https://framerusercontent.com/images/gGOdfamoAgWA6niqNNRrbahdBEg.png,1,Leather knee boot,active
+leather-knee-boot-brown,,,,,,,,37,leather-knee-boot-brown-37,10,deny,manual,1350,TRUE,TRUE,,,,
+leather-knee-boot-brown,,,,,,,,38,leather-knee-boot-brown-38,10,deny,manual,1350,TRUE,TRUE,,,,
+leather-knee-boot-brown,,,,,,,,39,leather-knee-boot-brown-39,10,deny,manual,1350,TRUE,TRUE,,,,
+leather-knee-boot-brown,,,,,,,,40,leather-knee-boot-brown-40,10,deny,manual,1350,TRUE,TRUE,,,,
+leather-knee-boot-brown,,,,,,,,41,leather-knee-boot-brown-41,10,deny,manual,1350,TRUE,TRUE,,,,
+double-breasted-overcoat-navy,Double-breasted overcoat,"<p>Six buttons, peak lapels and a long, straight body in dense melton. Fully lined in cupro.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Outerwear,"outerwear, look:navy-hours",TRUE,Size,46,double-breasted-overcoat-navy-46,10,deny,manual,3100,TRUE,TRUE,https://framerusercontent.com/images/0OEie26vuZu55fNOU25qiBhypko.png,1,Double-breasted overcoat,active
+double-breasted-overcoat-navy,,,,,,,,48,double-breasted-overcoat-navy-48,10,deny,manual,3100,TRUE,TRUE,,,,
+double-breasted-overcoat-navy,,,,,,,,50,double-breasted-overcoat-navy-50,10,deny,manual,3100,TRUE,TRUE,,,,
+double-breasted-overcoat-navy,,,,,,,,52,double-breasted-overcoat-navy-52,10,deny,manual,3100,TRUE,TRUE,,,,
+double-breasted-overcoat-navy,,,,,,,,54,double-breasted-overcoat-navy-54,10,deny,manual,3100,TRUE,TRUE,,,,
+double-breasted-overcoat-navy,,,,,,,,56,double-breasted-overcoat-navy-56,10,deny,manual,3100,TRUE,TRUE,,,,
+flannel-trousers-grey,Flannel trousers,"<p>A classic straight trouser in mid-grey flannel with side adjusters.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Trousers and skirts,"trousers-and-skirts, look:navy-hours",TRUE,Size,46,flannel-trousers-grey-46,10,deny,manual,820,TRUE,TRUE,https://framerusercontent.com/images/YJPyg3zWPdNq9Rp3kPfa2qRXSE.png,1,Flannel trousers,active
+flannel-trousers-grey,,,,,,,,48,flannel-trousers-grey-48,10,deny,manual,820,TRUE,TRUE,,,,
+flannel-trousers-grey,,,,,,,,50,flannel-trousers-grey-50,10,deny,manual,820,TRUE,TRUE,,,,
+flannel-trousers-grey,,,,,,,,52,flannel-trousers-grey-52,10,deny,manual,820,TRUE,TRUE,,,,
+flannel-trousers-grey,,,,,,,,54,flannel-trousers-grey-54,10,deny,manual,820,TRUE,TRUE,,,,
+flannel-trousers-grey,,,,,,,,56,flannel-trousers-grey-56,10,deny,manual,820,TRUE,TRUE,,,,
+chelsea-boot-black,Chelsea boot,"<p>Elastic gussets, a pull tab and a Goodyear-welted leather sole.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:navy-hours",TRUE,Size,40,chelsea-boot-black-40,10,deny,manual,950,TRUE,TRUE,https://framerusercontent.com/images/9mX2FIGKdMOBFsAimjeIsky1P2A.png,1,Chelsea boot,active
+chelsea-boot-black,,,,,,,,41,chelsea-boot-black-41,10,deny,manual,950,TRUE,TRUE,,,,
+chelsea-boot-black,,,,,,,,42,chelsea-boot-black-42,10,deny,manual,950,TRUE,TRUE,,,,
+chelsea-boot-black,,,,,,,,43,chelsea-boot-black-43,10,deny,manual,950,TRUE,TRUE,,,,
+chelsea-boot-black,,,,,,,,44,chelsea-boot-black-44,10,deny,manual,950,TRUE,TRUE,,,,
+chelsea-boot-black,,,,,,,,45,chelsea-boot-black-45,10,deny,manual,950,TRUE,TRUE,,,,
+chelsea-boot-black,,,,,,,,46,chelsea-boot-black-46,10,deny,manual,950,TRUE,TRUE,,,,
+cashmere-cardigan-butter,Cashmere cardigan,"<p>A soft V-neck cardigan in pure cashmere with horn buttons.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Knitwear,"knitwear, look:butter",TRUE,Size,34,cashmere-cardigan-butter-34,10,deny,manual,1280,TRUE,TRUE,https://framerusercontent.com/images/iDi4SUKhEqvRUVFS9Iakx4y5UY.png,1,Cashmere cardigan,active
+cashmere-cardigan-butter,,,,,,,,36,cashmere-cardigan-butter-36,10,deny,manual,1280,TRUE,TRUE,,,,
+cashmere-cardigan-butter,,,,,,,,38,cashmere-cardigan-butter-38,10,deny,manual,1280,TRUE,TRUE,,,,
+cashmere-cardigan-butter,,,,,,,,40,cashmere-cardigan-butter-40,10,deny,manual,1280,TRUE,TRUE,,,,
+cashmere-cardigan-butter,,,,,,,,42,cashmere-cardigan-butter-42,10,deny,manual,1280,TRUE,TRUE,,,,
+cashmere-cardigan-butter,,,,,,,,44,cashmere-cardigan-butter-44,10,deny,manual,1280,TRUE,TRUE,,,,
+silk-wide-trousers-ecru,Silk wide trousers,"<p>Fluid, wide and floor-grazing, with an elastic back waist.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Trousers and skirts,"trousers-and-skirts, look:butter",TRUE,Size,34,silk-wide-trousers-ecru-34,10,deny,manual,1150,TRUE,TRUE,https://framerusercontent.com/images/lbrU7vqmZByCMDJLD0FXRIJof98.png,1,Silk wide trousers,active
+silk-wide-trousers-ecru,,,,,,,,36,silk-wide-trousers-ecru-36,10,deny,manual,1150,TRUE,TRUE,,,,
+silk-wide-trousers-ecru,,,,,,,,38,silk-wide-trousers-ecru-38,10,deny,manual,1150,TRUE,TRUE,,,,
+silk-wide-trousers-ecru,,,,,,,,40,silk-wide-trousers-ecru-40,10,deny,manual,1150,TRUE,TRUE,,,,
+silk-wide-trousers-ecru,,,,,,,,42,silk-wide-trousers-ecru-42,10,deny,manual,1150,TRUE,TRUE,,,,
+silk-wide-trousers-ecru,,,,,,,,44,silk-wide-trousers-ecru-44,10,deny,manual,1150,TRUE,TRUE,,,,
+leather-ballet-flat-ivory,Leather ballet flat,"<p>A soft ballet flat in nappa leather with a fine drawstring at the topline.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:butter",TRUE,Size,36,leather-ballet-flat-ivory-36,10,deny,manual,620,TRUE,TRUE,https://framerusercontent.com/images/PHhmApaj0OfCVZmeFxAnSPfkVa4.png,1,Leather ballet flat,active
+leather-ballet-flat-ivory,,,,,,,,37,leather-ballet-flat-ivory-37,10,deny,manual,620,TRUE,TRUE,,,,
+leather-ballet-flat-ivory,,,,,,,,38,leather-ballet-flat-ivory-38,10,deny,manual,620,TRUE,TRUE,,,,
+leather-ballet-flat-ivory,,,,,,,,39,leather-ballet-flat-ivory-39,10,deny,manual,620,TRUE,TRUE,,,,
+leather-ballet-flat-ivory,,,,,,,,40,leather-ballet-flat-ivory-40,10,deny,manual,620,TRUE,TRUE,,,,
+leather-ballet-flat-ivory,,,,,,,,41,leather-ballet-flat-ivory-41,10,deny,manual,620,TRUE,TRUE,,,,
+corduroy-jacket-tobacco,Corduroy jacket,"<p>An unstructured jacket in wide-wale corduroy with patch pockets.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Tailoring,"tailoring, look:tobacco",TRUE,Size,46,corduroy-jacket-tobacco-46,10,deny,manual,1690,TRUE,TRUE,https://framerusercontent.com/images/oJT0hrDW0zNr3fZUOOdVTPonA.png,1,Corduroy jacket,active
+corduroy-jacket-tobacco,,,,,,,,48,corduroy-jacket-tobacco-48,10,deny,manual,1690,TRUE,TRUE,,,,
+corduroy-jacket-tobacco,,,,,,,,50,corduroy-jacket-tobacco-50,10,deny,manual,1690,TRUE,TRUE,,,,
+corduroy-jacket-tobacco,,,,,,,,52,corduroy-jacket-tobacco-52,10,deny,manual,1690,TRUE,TRUE,,,,
+corduroy-jacket-tobacco,,,,,,,,54,corduroy-jacket-tobacco-54,10,deny,manual,1690,TRUE,TRUE,,,,
+corduroy-jacket-tobacco,,,,,,,,56,corduroy-jacket-tobacco-56,10,deny,manual,1690,TRUE,TRUE,,,,
+pleated-trousers-cream,Pleated trousers,"<p>A single-pleat trouser in cream wool with a gently tapered leg.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Trousers and skirts,"trousers-and-skirts, look:tobacco",TRUE,Size,46,pleated-trousers-cream-46,10,deny,manual,790,TRUE,TRUE,https://framerusercontent.com/images/zAFvOBeobHlL3H05vh50hyclHfA.png,1,Pleated trousers,active
+pleated-trousers-cream,,,,,,,,48,pleated-trousers-cream-48,10,deny,manual,790,TRUE,TRUE,,,,
+pleated-trousers-cream,,,,,,,,50,pleated-trousers-cream-50,10,deny,manual,790,TRUE,TRUE,,,,
+pleated-trousers-cream,,,,,,,,52,pleated-trousers-cream-52,10,deny,manual,790,TRUE,TRUE,,,,
+pleated-trousers-cream,,,,,,,,54,pleated-trousers-cream-54,10,deny,manual,790,TRUE,TRUE,,,,
+pleated-trousers-cream,,,,,,,,56,pleated-trousers-cream-56,10,deny,manual,790,TRUE,TRUE,,,,
+tassel-loafer-cognac,Tassel loafer,"<p>A hand-sewn loafer with leather tassels and a leather sole.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:tobacco",TRUE,Size,40,tassel-loafer-cognac-40,10,deny,manual,830,TRUE,TRUE,https://framerusercontent.com/images/hlc5It7KBtcVvaHz3YcStBq5NzI.png,1,Tassel loafer,active
+tassel-loafer-cognac,,,,,,,,41,tassel-loafer-cognac-41,10,deny,manual,830,TRUE,TRUE,,,,
+tassel-loafer-cognac,,,,,,,,42,tassel-loafer-cognac-42,10,deny,manual,830,TRUE,TRUE,,,,
+tassel-loafer-cognac,,,,,,,,43,tassel-loafer-cognac-43,10,deny,manual,830,TRUE,TRUE,,,,
+tassel-loafer-cognac,,,,,,,,44,tassel-loafer-cognac-44,10,deny,manual,830,TRUE,TRUE,,,,
+tassel-loafer-cognac,,,,,,,,45,tassel-loafer-cognac-45,10,deny,manual,830,TRUE,TRUE,,,,
+tassel-loafer-cognac,,,,,,,,46,tassel-loafer-cognac-46,10,deny,manual,830,TRUE,TRUE,,,,
+velvet-blazer-bottle-green,Velvet blazer,"<p>A single-breasted blazer in deep cotton velvet with satin-faced lapels.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Tailoring,"tailoring, look:velours",TRUE,Size,34,velvet-blazer-bottle-green-34,10,deny,manual,2450,TRUE,TRUE,https://framerusercontent.com/images/CPfTMPX82VlgzTbl6CtK0fawakA.png,1,Velvet blazer,active
+velvet-blazer-bottle-green,,,,,,,,36,velvet-blazer-bottle-green-36,10,deny,manual,2450,TRUE,TRUE,,,,
+velvet-blazer-bottle-green,,,,,,,,38,velvet-blazer-bottle-green-38,10,deny,manual,2450,TRUE,TRUE,,,,
+velvet-blazer-bottle-green,,,,,,,,40,velvet-blazer-bottle-green-40,10,deny,manual,2450,TRUE,TRUE,,,,
+velvet-blazer-bottle-green,,,,,,,,42,velvet-blazer-bottle-green-42,10,deny,manual,2450,TRUE,TRUE,,,,
+velvet-blazer-bottle-green,,,,,,,,44,velvet-blazer-bottle-green-44,10,deny,manual,2450,TRUE,TRUE,,,,
+cigarette-trousers-black,Cigarette trousers,"<p>A slim, ankle-length trouser with a flat front and a side zip.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Trousers and skirts,"trousers-and-skirts, look:velours",TRUE,Size,34,cigarette-trousers-black-34,10,deny,manual,780,TRUE,TRUE,https://framerusercontent.com/images/eIORbWXoXmOzFe72ZnAFQfr8Xw.png,1,Cigarette trousers,active
+cigarette-trousers-black,,,,,,,,36,cigarette-trousers-black-36,10,deny,manual,780,TRUE,TRUE,,,,
+cigarette-trousers-black,,,,,,,,38,cigarette-trousers-black-38,10,deny,manual,780,TRUE,TRUE,,,,
+cigarette-trousers-black,,,,,,,,40,cigarette-trousers-black-40,10,deny,manual,780,TRUE,TRUE,,,,
+cigarette-trousers-black,,,,,,,,42,cigarette-trousers-black-42,10,deny,manual,780,TRUE,TRUE,,,,
+cigarette-trousers-black,,,,,,,,44,cigarette-trousers-black-44,10,deny,manual,780,TRUE,TRUE,,,,
+pointed-ankle-boot-black,Pointed ankle boot,"<p>A pointed ankle boot on a 70 mm heel with an inside zip.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:velours",TRUE,Size,36,pointed-ankle-boot-black-36,10,deny,manual,1050,TRUE,TRUE,https://framerusercontent.com/images/oNnHFeP4Axgojpmi3OuN1sYhws.png,1,Pointed ankle boot,active
+pointed-ankle-boot-black,,,,,,,,37,pointed-ankle-boot-black-37,10,deny,manual,1050,TRUE,TRUE,,,,
+pointed-ankle-boot-black,,,,,,,,38,pointed-ankle-boot-black-38,10,deny,manual,1050,TRUE,TRUE,,,,
+pointed-ankle-boot-black,,,,,,,,39,pointed-ankle-boot-black-39,10,deny,manual,1050,TRUE,TRUE,,,,
+pointed-ankle-boot-black,,,,,,,,40,pointed-ankle-boot-black-40,10,deny,manual,1050,TRUE,TRUE,,,,
+pointed-ankle-boot-black,,,,,,,,41,pointed-ankle-boot-black-41,10,deny,manual,1050,TRUE,TRUE,,,,
+nappa-zip-jacket-black,Nappa zip jacket,"<p>A clean zip jacket in soft lamb nappa with a stand collar and hidden pockets.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Outerwear,"outerwear, look:nappa",TRUE,Size,46,nappa-zip-jacket-black-46,10,deny,manual,3400,TRUE,TRUE,https://framerusercontent.com/images/6Syu1gZiikDs7vLd32HT8JufVg.png,1,Nappa zip jacket,active
+nappa-zip-jacket-black,,,,,,,,48,nappa-zip-jacket-black-48,10,deny,manual,3400,TRUE,TRUE,,,,
+nappa-zip-jacket-black,,,,,,,,50,nappa-zip-jacket-black-50,10,deny,manual,3400,TRUE,TRUE,,,,
+nappa-zip-jacket-black,,,,,,,,52,nappa-zip-jacket-black-52,10,deny,manual,3400,TRUE,TRUE,,,,
+nappa-zip-jacket-black,,,,,,,,54,nappa-zip-jacket-black-54,10,deny,manual,3400,TRUE,TRUE,,,,
+nappa-zip-jacket-black,,,,,,,,56,nappa-zip-jacket-black-56,10,deny,manual,3400,TRUE,TRUE,,,,
+wide-wool-trousers-ecru,Wide wool trousers,"<p>A wide, high-rise trouser in ecru wool with a long crease.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Trousers and skirts,"trousers-and-skirts, look:nappa",TRUE,Size,46,wide-wool-trousers-ecru-46,10,deny,manual,760,TRUE,TRUE,https://framerusercontent.com/images/3P9FsT8leWPCYBuMPqgIwbEc1A.png,1,Wide wool trousers,active
+wide-wool-trousers-ecru,,,,,,,,48,wide-wool-trousers-ecru-48,10,deny,manual,760,TRUE,TRUE,,,,
+wide-wool-trousers-ecru,,,,,,,,50,wide-wool-trousers-ecru-50,10,deny,manual,760,TRUE,TRUE,,,,
+wide-wool-trousers-ecru,,,,,,,,52,wide-wool-trousers-ecru-52,10,deny,manual,760,TRUE,TRUE,,,,
+wide-wool-trousers-ecru,,,,,,,,54,wide-wool-trousers-ecru-54,10,deny,manual,760,TRUE,TRUE,,,,
+wide-wool-trousers-ecru,,,,,,,,56,wide-wool-trousers-ecru-56,10,deny,manual,760,TRUE,TRUE,,,,
+polished-derby-black,Polished derby,"<p>A plain-toe derby in hand-polished calf on a leather sole.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:nappa",TRUE,Size,40,polished-derby-black-40,10,deny,manual,790,TRUE,TRUE,https://framerusercontent.com/images/QQNd7IILz23ZV4HMznumjO6tvVQ.png,1,Polished derby,active
+polished-derby-black,,,,,,,,41,polished-derby-black-41,10,deny,manual,790,TRUE,TRUE,,,,
+polished-derby-black,,,,,,,,42,polished-derby-black-42,10,deny,manual,790,TRUE,TRUE,,,,
+polished-derby-black,,,,,,,,43,polished-derby-black-43,10,deny,manual,790,TRUE,TRUE,,,,
+polished-derby-black,,,,,,,,44,polished-derby-black-44,10,deny,manual,790,TRUE,TRUE,,,,
+polished-derby-black,,,,,,,,45,polished-derby-black-45,10,deny,manual,790,TRUE,TRUE,,,,
+polished-derby-black,,,,,,,,46,polished-derby-black-46,10,deny,manual,790,TRUE,TRUE,,,,
+cashmere-wrap-coat-dove,Cashmere wrap coat,"<p>Pure cashmere, cut long and loose with a wide collar and a belt to tie or leave open.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Outerwear,"outerwear, look:dove",TRUE,Size,34,cashmere-wrap-coat-dove-34,10,deny,manual,3250,TRUE,TRUE,https://framerusercontent.com/images/WFNCTzzKu4zSdWgPs2JN5s2v68.png,1,Cashmere wrap coat,active
+cashmere-wrap-coat-dove,,,,,,,,36,cashmere-wrap-coat-dove-36,10,deny,manual,3250,TRUE,TRUE,,,,
+cashmere-wrap-coat-dove,,,,,,,,38,cashmere-wrap-coat-dove-38,10,deny,manual,3250,TRUE,TRUE,,,,
+cashmere-wrap-coat-dove,,,,,,,,40,cashmere-wrap-coat-dove-40,10,deny,manual,3250,TRUE,TRUE,,,,
+cashmere-wrap-coat-dove,,,,,,,,42,cashmere-wrap-coat-dove-42,10,deny,manual,3250,TRUE,TRUE,,,,
+cashmere-wrap-coat-dove,,,,,,,,44,cashmere-wrap-coat-dove-44,10,deny,manual,3250,TRUE,TRUE,,,,
+fluid-wide-trousers-pale-grey,Fluid wide trousers,"<p>A wide, fluid trouser in light wool crêpe that falls straight to the floor.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Trousers and skirts,"trousers-and-skirts, look:dove",TRUE,Size,34,fluid-wide-trousers-pale-grey-34,10,deny,manual,840,TRUE,TRUE,https://framerusercontent.com/images/SNDmmNLs4AWcR1b19UkvGqzgrgs.png,1,Fluid wide trousers,active
+fluid-wide-trousers-pale-grey,,,,,,,,36,fluid-wide-trousers-pale-grey-36,10,deny,manual,840,TRUE,TRUE,,,,
+fluid-wide-trousers-pale-grey,,,,,,,,38,fluid-wide-trousers-pale-grey-38,10,deny,manual,840,TRUE,TRUE,,,,
+fluid-wide-trousers-pale-grey,,,,,,,,40,fluid-wide-trousers-pale-grey-40,10,deny,manual,840,TRUE,TRUE,,,,
+fluid-wide-trousers-pale-grey,,,,,,,,42,fluid-wide-trousers-pale-grey-42,10,deny,manual,840,TRUE,TRUE,,,,
+fluid-wide-trousers-pale-grey,,,,,,,,44,fluid-wide-trousers-pale-grey-44,10,deny,manual,840,TRUE,TRUE,,,,
+penny-loafer-burgundy,Penny loafer,"<p>A hand-sewn penny loafer in deep burgundy on a leather sole.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:dove",TRUE,Size,36,penny-loafer-burgundy-36,10,deny,manual,780,TRUE,TRUE,https://framerusercontent.com/images/cb1L16j0OSMPArDMcUXDVSWKv4.png,1,Penny loafer,active
+penny-loafer-burgundy,,,,,,,,37,penny-loafer-burgundy-37,10,deny,manual,780,TRUE,TRUE,,,,
+penny-loafer-burgundy,,,,,,,,38,penny-loafer-burgundy-38,10,deny,manual,780,TRUE,TRUE,,,,
+penny-loafer-burgundy,,,,,,,,39,penny-loafer-burgundy-39,10,deny,manual,780,TRUE,TRUE,,,,
+penny-loafer-burgundy,,,,,,,,40,penny-loafer-burgundy-40,10,deny,manual,780,TRUE,TRUE,,,,
+penny-loafer-burgundy,,,,,,,,41,penny-loafer-burgundy-41,10,deny,manual,780,TRUE,TRUE,,,,
+silk-slip-dress-blush,Silk slip dress,"<p>A bias-cut slip in heavy silk satin, falling to mid-calf on fine adjustable straps.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Dresses,"dresses, look:rose-hour",TRUE,Size,34,silk-slip-dress-blush-34,10,deny,manual,1690,TRUE,TRUE,https://framerusercontent.com/images/LaZqjjzNN2JYGGs962Aa1IrFDCw.png,1,Silk slip dress,active
+silk-slip-dress-blush,,,,,,,,36,silk-slip-dress-blush-36,10,deny,manual,1690,TRUE,TRUE,,,,
+silk-slip-dress-blush,,,,,,,,38,silk-slip-dress-blush-38,10,deny,manual,1690,TRUE,TRUE,,,,
+silk-slip-dress-blush,,,,,,,,40,silk-slip-dress-blush-40,10,deny,manual,1690,TRUE,TRUE,,,,
+silk-slip-dress-blush,,,,,,,,42,silk-slip-dress-blush-42,10,deny,manual,1690,TRUE,TRUE,,,,
+silk-slip-dress-blush,,,,,,,,44,silk-slip-dress-blush-44,10,deny,manual,1690,TRUE,TRUE,,,,
+cashmere-cardigan-cream,Cashmere cardigan,"<p>A light cardigan in pure cashmere, made to be worn over the shoulders or buttoned.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Knitwear,"knitwear, look:rose-hour",TRUE,Size,34,cashmere-cardigan-cream-34,10,deny,manual,1150,TRUE,TRUE,https://framerusercontent.com/images/WWLV6Gwwldx3fND46OOZlIN30WI.png,1,Cashmere cardigan,active
+cashmere-cardigan-cream,,,,,,,,36,cashmere-cardigan-cream-36,10,deny,manual,1150,TRUE,TRUE,,,,
+cashmere-cardigan-cream,,,,,,,,38,cashmere-cardigan-cream-38,10,deny,manual,1150,TRUE,TRUE,,,,
+cashmere-cardigan-cream,,,,,,,,40,cashmere-cardigan-cream-40,10,deny,manual,1150,TRUE,TRUE,,,,
+cashmere-cardigan-cream,,,,,,,,42,cashmere-cardigan-cream-42,10,deny,manual,1150,TRUE,TRUE,,,,
+cashmere-cardigan-cream,,,,,,,,44,cashmere-cardigan-cream-44,10,deny,manual,1150,TRUE,TRUE,,,,
+satin-mule-blush,Satin mule,"<p>A pointed mule in silk satin on a low 45 mm heel.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:rose-hour",TRUE,Size,36,satin-mule-blush-36,10,deny,manual,690,TRUE,TRUE,https://framerusercontent.com/images/OpRfqO7WtGVnX1pVv5iPxSCtwY.png,1,Satin mule,active
+satin-mule-blush,,,,,,,,37,satin-mule-blush-37,10,deny,manual,690,TRUE,TRUE,,,,
+satin-mule-blush,,,,,,,,38,satin-mule-blush-38,10,deny,manual,690,TRUE,TRUE,,,,
+satin-mule-blush,,,,,,,,39,satin-mule-blush-39,10,deny,manual,690,TRUE,TRUE,,,,
+satin-mule-blush,,,,,,,,40,satin-mule-blush-40,10,deny,manual,690,TRUE,TRUE,,,,
+satin-mule-blush,,,,,,,,41,satin-mule-blush-41,10,deny,manual,690,TRUE,TRUE,,,,
+boucle-jacket-pale-pink,Bouclé jacket,"<p>A short, boxy jacket in soft wool bouclé with four patch pockets and pearl buttons.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Tailoring,"tailoring, look:ballet",TRUE,Size,34,boucle-jacket-pale-pink-34,10,deny,manual,2650,TRUE,TRUE,https://framerusercontent.com/images/VZCPlKlXfxcyD2j4LCU3tONYKI.png,1,Bouclé jacket,active
+boucle-jacket-pale-pink,,,,,,,,36,boucle-jacket-pale-pink-36,10,deny,manual,2650,TRUE,TRUE,,,,
+boucle-jacket-pale-pink,,,,,,,,38,boucle-jacket-pale-pink-38,10,deny,manual,2650,TRUE,TRUE,,,,
+boucle-jacket-pale-pink,,,,,,,,40,boucle-jacket-pale-pink-40,10,deny,manual,2650,TRUE,TRUE,,,,
+boucle-jacket-pale-pink,,,,,,,,42,boucle-jacket-pale-pink-42,10,deny,manual,2650,TRUE,TRUE,,,,
+boucle-jacket-pale-pink,,,,,,,,44,boucle-jacket-pale-pink-44,10,deny,manual,2650,TRUE,TRUE,,,,
+tweed-mini-skirt-pale-pink,Tweed mini skirt,"<p>A-line mini skirt in the jacket&#x27;s bouclé, lined in silk.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Trousers and skirts,"trousers-and-skirts, look:ballet",TRUE,Size,34,tweed-mini-skirt-pale-pink-34,10,deny,manual,980,TRUE,TRUE,https://framerusercontent.com/images/oDAvEzybdras1oFKOPM6Tqm0.png,1,Tweed mini skirt,active
+tweed-mini-skirt-pale-pink,,,,,,,,36,tweed-mini-skirt-pale-pink-36,10,deny,manual,980,TRUE,TRUE,,,,
+tweed-mini-skirt-pale-pink,,,,,,,,38,tweed-mini-skirt-pale-pink-38,10,deny,manual,980,TRUE,TRUE,,,,
+tweed-mini-skirt-pale-pink,,,,,,,,40,tweed-mini-skirt-pale-pink-40,10,deny,manual,980,TRUE,TRUE,,,,
+tweed-mini-skirt-pale-pink,,,,,,,,42,tweed-mini-skirt-pale-pink-42,10,deny,manual,980,TRUE,TRUE,,,,
+tweed-mini-skirt-pale-pink,,,,,,,,44,tweed-mini-skirt-pale-pink-44,10,deny,manual,980,TRUE,TRUE,,,,
+bow-ballet-flat-ivory,Bow ballet flat,"<p>A soft ballet flat in ivory nappa with a small black grosgrain bow.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:ballet",TRUE,Size,36,bow-ballet-flat-ivory-36,10,deny,manual,640,TRUE,TRUE,https://framerusercontent.com/images/UdmFnvt6jBD7TbFhodWwdjTNYFA.png,1,Bow ballet flat,active
+bow-ballet-flat-ivory,,,,,,,,37,bow-ballet-flat-ivory-37,10,deny,manual,640,TRUE,TRUE,,,,
+bow-ballet-flat-ivory,,,,,,,,38,bow-ballet-flat-ivory-38,10,deny,manual,640,TRUE,TRUE,,,,
+bow-ballet-flat-ivory,,,,,,,,39,bow-ballet-flat-ivory-39,10,deny,manual,640,TRUE,TRUE,,,,
+bow-ballet-flat-ivory,,,,,,,,40,bow-ballet-flat-ivory-40,10,deny,manual,640,TRUE,TRUE,,,,
+bow-ballet-flat-ivory,,,,,,,,41,bow-ballet-flat-ivory-41,10,deny,manual,640,TRUE,TRUE,,,,
+velvet-column-gown-black,Velvet column gown,"<p>A long-sleeved column in silk velvet that falls to the floor, with a deep open back.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Dresses,"dresses, look:soiree",TRUE,Size,34,velvet-column-gown-black-34,10,deny,manual,3900,TRUE,TRUE,https://framerusercontent.com/images/0CUEE3c4ypgk1BW5ulyTIt1m6t8.png,1,Velvet column gown,active
+velvet-column-gown-black,,,,,,,,36,velvet-column-gown-black-36,10,deny,manual,3900,TRUE,TRUE,,,,
+velvet-column-gown-black,,,,,,,,38,velvet-column-gown-black-38,10,deny,manual,3900,TRUE,TRUE,,,,
+velvet-column-gown-black,,,,,,,,40,velvet-column-gown-black-40,10,deny,manual,3900,TRUE,TRUE,,,,
+velvet-column-gown-black,,,,,,,,42,velvet-column-gown-black-42,10,deny,manual,3900,TRUE,TRUE,,,,
+velvet-column-gown-black,,,,,,,,44,velvet-column-gown-black-44,10,deny,manual,3900,TRUE,TRUE,,,,
+pearl-clutch-ivory,Pearl clutch,<p>A small evening clutch in duchesse satin closed with a single pearl clasp.</p>,Attire,Bags,"bags, look:soiree",TRUE,Size,One size,,10,deny,manual,1250,TRUE,TRUE,https://framerusercontent.com/images/JZtLLcEHHTbnrTNTc8seMT4sh0.png,1,Pearl clutch,active
+satin-pump-black,Satin pump,"<p>A pointed pump in black silk satin on a slim 85 mm heel.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:soiree",TRUE,Size,36,satin-pump-black-36,10,deny,manual,790,TRUE,TRUE,https://framerusercontent.com/images/SLNQolIkkyOZfI4pA4W3654XVDU.png,1,Satin pump,active
+satin-pump-black,,,,,,,,37,satin-pump-black-37,10,deny,manual,790,TRUE,TRUE,,,,
+satin-pump-black,,,,,,,,38,satin-pump-black-38,10,deny,manual,790,TRUE,TRUE,,,,
+satin-pump-black,,,,,,,,39,satin-pump-black-39,10,deny,manual,790,TRUE,TRUE,,,,
+satin-pump-black,,,,,,,,40,satin-pump-black-40,10,deny,manual,790,TRUE,TRUE,,,,
+satin-pump-black,,,,,,,,41,satin-pump-black-41,10,deny,manual,790,TRUE,TRUE,,,,
+lace-maxi-dress-ivory,Lace maxi dress,"<p>A high-necked maxi in fine cotton lace with long sleeves and a soft ruffle hem.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Dresses,"dresses, look:ivory-lace",TRUE,Size,34,lace-maxi-dress-ivory-34,10,deny,manual,3450,TRUE,TRUE,https://framerusercontent.com/images/lWYboJGAFL5TWgsC8ThRyr3z9EA.png,1,Lace maxi dress,active
+lace-maxi-dress-ivory,,,,,,,,36,lace-maxi-dress-ivory-36,10,deny,manual,3450,TRUE,TRUE,,,,
+lace-maxi-dress-ivory,,,,,,,,38,lace-maxi-dress-ivory-38,10,deny,manual,3450,TRUE,TRUE,,,,
+lace-maxi-dress-ivory,,,,,,,,40,lace-maxi-dress-ivory-40,10,deny,manual,3450,TRUE,TRUE,,,,
+lace-maxi-dress-ivory,,,,,,,,42,lace-maxi-dress-ivory-42,10,deny,manual,3450,TRUE,TRUE,,,,
+lace-maxi-dress-ivory,,,,,,,,44,lace-maxi-dress-ivory-44,10,deny,manual,3450,TRUE,TRUE,,,,
+cashmere-cape-camel,Cashmere cape,"<p>A wide, soft cape in double-faced cashmere that sits on the shoulders.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Outerwear,"outerwear, look:ivory-lace",TRUE,Size,34,cashmere-cape-camel-34,10,deny,manual,2200,TRUE,TRUE,https://framerusercontent.com/images/P3jklQaZH9sSL2qbUVNiJN9do.png,1,Cashmere cape,active
+cashmere-cape-camel,,,,,,,,36,cashmere-cape-camel-36,10,deny,manual,2200,TRUE,TRUE,,,,
+cashmere-cape-camel,,,,,,,,38,cashmere-cape-camel-38,10,deny,manual,2200,TRUE,TRUE,,,,
+cashmere-cape-camel,,,,,,,,40,cashmere-cape-camel-40,10,deny,manual,2200,TRUE,TRUE,,,,
+cashmere-cape-camel,,,,,,,,42,cashmere-cape-camel-42,10,deny,manual,2200,TRUE,TRUE,,,,
+cashmere-cape-camel,,,,,,,,44,cashmere-cape-camel-44,10,deny,manual,2200,TRUE,TRUE,,,,
+pointed-pump-nude,Pointed pump,"<p>A classic pointed pump in nude calf on an 85 mm heel.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:ivory-lace",TRUE,Size,36,pointed-pump-nude-36,10,deny,manual,740,TRUE,TRUE,https://framerusercontent.com/images/pVZiusKuKDOKw8DLJJsy8ZII.png,1,Pointed pump,active
+pointed-pump-nude,,,,,,,,37,pointed-pump-nude-37,10,deny,manual,740,TRUE,TRUE,,,,
+pointed-pump-nude,,,,,,,,38,pointed-pump-nude-38,10,deny,manual,740,TRUE,TRUE,,,,
+pointed-pump-nude,,,,,,,,39,pointed-pump-nude-39,10,deny,manual,740,TRUE,TRUE,,,,
+pointed-pump-nude,,,,,,,,40,pointed-pump-nude-40,10,deny,manual,740,TRUE,TRUE,,,,
+pointed-pump-nude,,,,,,,,41,pointed-pump-nude-41,10,deny,manual,740,TRUE,TRUE,,,,
+satin-bow-dress-cherry,Satin bow dress,"<p>A mini dress in heavy satin with puffed sleeves and a large bow at the back.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Dresses,"dresses, look:cherry",TRUE,Size,34,satin-bow-dress-cherry-34,10,deny,manual,1890,TRUE,TRUE,https://framerusercontent.com/images/BfRDJxnak7FdyBWccCXAr5f0LKY.png,1,Satin bow dress,active
+satin-bow-dress-cherry,,,,,,,,36,satin-bow-dress-cherry-36,10,deny,manual,1890,TRUE,TRUE,,,,
+satin-bow-dress-cherry,,,,,,,,38,satin-bow-dress-cherry-38,10,deny,manual,1890,TRUE,TRUE,,,,
+satin-bow-dress-cherry,,,,,,,,40,satin-bow-dress-cherry-40,10,deny,manual,1890,TRUE,TRUE,,,,
+satin-bow-dress-cherry,,,,,,,,42,satin-bow-dress-cherry-42,10,deny,manual,1890,TRUE,TRUE,,,,
+satin-bow-dress-cherry,,,,,,,,44,satin-bow-dress-cherry-44,10,deny,manual,1890,TRUE,TRUE,,,,
+wool-bolero-black,Wool bolero,"<p>A cropped bolero with round puffed sleeves, worn open.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Tailoring,"tailoring, look:cherry",TRUE,Size,34,wool-bolero-black-34,10,deny,manual,1350,TRUE,TRUE,https://framerusercontent.com/images/7OCsTnKcuxgViSNANsXMI7e2To.png,1,Wool bolero,active
+wool-bolero-black,,,,,,,,36,wool-bolero-black-36,10,deny,manual,1350,TRUE,TRUE,,,,
+wool-bolero-black,,,,,,,,38,wool-bolero-black-38,10,deny,manual,1350,TRUE,TRUE,,,,
+wool-bolero-black,,,,,,,,40,wool-bolero-black-40,10,deny,manual,1350,TRUE,TRUE,,,,
+wool-bolero-black,,,,,,,,42,wool-bolero-black-42,10,deny,manual,1350,TRUE,TRUE,,,,
+wool-bolero-black,,,,,,,,44,wool-bolero-black-44,10,deny,manual,1350,TRUE,TRUE,,,,
+patent-mary-jane-black,Patent Mary Jane,"<p>A Mary Jane in mirror-bright patent on a 65 mm block heel.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:cherry",TRUE,Size,36,patent-mary-jane-black-36,10,deny,manual,820,TRUE,TRUE,https://framerusercontent.com/images/v4Bz2O3ff3kuelJeZrknDpvpPQ.png,1,Patent Mary Jane,active
+patent-mary-jane-black,,,,,,,,37,patent-mary-jane-black-37,10,deny,manual,820,TRUE,TRUE,,,,
+patent-mary-jane-black,,,,,,,,38,patent-mary-jane-black-38,10,deny,manual,820,TRUE,TRUE,,,,
+patent-mary-jane-black,,,,,,,,39,patent-mary-jane-black-39,10,deny,manual,820,TRUE,TRUE,,,,
+patent-mary-jane-black,,,,,,,,40,patent-mary-jane-black-40,10,deny,manual,820,TRUE,TRUE,,,,
+patent-mary-jane-black,,,,,,,,41,patent-mary-jane-black-41,10,deny,manual,820,TRUE,TRUE,,,,
+silk-crepe-shirt-ivory,Silk crepe shirt,"<p>A fluid shirt in silk crêpe with a soft collar and mother-of-pearl buttons.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Tailoring,"tailoring, look:powder",TRUE,Size,34,silk-crepe-shirt-ivory-34,10,deny,manual,890,TRUE,TRUE,https://framerusercontent.com/images/7nLZ7aaOOFUtpInavvWsEfXkN8.png,1,Silk crepe shirt,active
+silk-crepe-shirt-ivory,,,,,,,,36,silk-crepe-shirt-ivory-36,10,deny,manual,890,TRUE,TRUE,,,,
+silk-crepe-shirt-ivory,,,,,,,,38,silk-crepe-shirt-ivory-38,10,deny,manual,890,TRUE,TRUE,,,,
+silk-crepe-shirt-ivory,,,,,,,,40,silk-crepe-shirt-ivory-40,10,deny,manual,890,TRUE,TRUE,,,,
+silk-crepe-shirt-ivory,,,,,,,,42,silk-crepe-shirt-ivory-42,10,deny,manual,890,TRUE,TRUE,,,,
+silk-crepe-shirt-ivory,,,,,,,,44,silk-crepe-shirt-ivory-44,10,deny,manual,890,TRUE,TRUE,,,,
+pleated-maxi-skirt-powder-blue,Pleated maxi skirt,"<p>A sunray-pleated maxi skirt in silk chiffon that floats around the ankles.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Trousers and skirts,"trousers-and-skirts, look:powder",TRUE,Size,34,pleated-maxi-skirt-powder-blue-34,10,deny,manual,1450,TRUE,TRUE,https://framerusercontent.com/images/JlB7RI5Nl3TbXWsTw9MDhL68es.png,1,Pleated maxi skirt,active
+pleated-maxi-skirt-powder-blue,,,,,,,,36,pleated-maxi-skirt-powder-blue-36,10,deny,manual,1450,TRUE,TRUE,,,,
+pleated-maxi-skirt-powder-blue,,,,,,,,38,pleated-maxi-skirt-powder-blue-38,10,deny,manual,1450,TRUE,TRUE,,,,
+pleated-maxi-skirt-powder-blue,,,,,,,,40,pleated-maxi-skirt-powder-blue-40,10,deny,manual,1450,TRUE,TRUE,,,,
+pleated-maxi-skirt-powder-blue,,,,,,,,42,pleated-maxi-skirt-powder-blue-42,10,deny,manual,1450,TRUE,TRUE,,,,
+pleated-maxi-skirt-powder-blue,,,,,,,,44,pleated-maxi-skirt-powder-blue-44,10,deny,manual,1450,TRUE,TRUE,,,,
+satin-slingback-nude,Satin slingback,"<p>A pointed slingback in pale satin on a 75 mm heel.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:powder",TRUE,Size,36,satin-slingback-nude-36,10,deny,manual,720,TRUE,TRUE,https://framerusercontent.com/images/s0WCQ4qgKx7BG26QXItoLNR87e4.png,1,Satin slingback,active
+satin-slingback-nude,,,,,,,,37,satin-slingback-nude-37,10,deny,manual,720,TRUE,TRUE,,,,
+satin-slingback-nude,,,,,,,,38,satin-slingback-nude-38,10,deny,manual,720,TRUE,TRUE,,,,
+satin-slingback-nude,,,,,,,,39,satin-slingback-nude-39,10,deny,manual,720,TRUE,TRUE,,,,
+satin-slingback-nude,,,,,,,,40,satin-slingback-nude-40,10,deny,manual,720,TRUE,TRUE,,,,
+satin-slingback-nude,,,,,,,,41,satin-slingback-nude-41,10,deny,manual,720,TRUE,TRUE,,,,
+satin-wrap-dress-champagne,Satin wrap dress,"<p>A wrap dress in liquid silk satin that ties at the waist and falls to mid-calf.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Dresses,"dresses, look:champagne",TRUE,Size,34,satin-wrap-dress-champagne-34,10,deny,manual,2150,TRUE,TRUE,https://framerusercontent.com/images/B1IGVXxv0PD6y6p9p1KUjpGAbQ.png,1,Satin wrap dress,active
+satin-wrap-dress-champagne,,,,,,,,36,satin-wrap-dress-champagne-36,10,deny,manual,2150,TRUE,TRUE,,,,
+satin-wrap-dress-champagne,,,,,,,,38,satin-wrap-dress-champagne-38,10,deny,manual,2150,TRUE,TRUE,,,,
+satin-wrap-dress-champagne,,,,,,,,40,satin-wrap-dress-champagne-40,10,deny,manual,2150,TRUE,TRUE,,,,
+satin-wrap-dress-champagne,,,,,,,,42,satin-wrap-dress-champagne-42,10,deny,manual,2150,TRUE,TRUE,,,,
+satin-wrap-dress-champagne,,,,,,,,44,satin-wrap-dress-champagne-44,10,deny,manual,2150,TRUE,TRUE,,,,
+shearling-collar-coat-cream,Shearling-collar coat,"<p>A long coat in dense cream wool with a soft shearling collar.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Outerwear,"outerwear, look:champagne",TRUE,Size,34,shearling-collar-coat-cream-34,10,deny,manual,4200,TRUE,TRUE,https://framerusercontent.com/images/hPQXnIwZgZ5aSbUbkAqPTrxmE.png,1,Shearling-collar coat,active
+shearling-collar-coat-cream,,,,,,,,36,shearling-collar-coat-cream-36,10,deny,manual,4200,TRUE,TRUE,,,,
+shearling-collar-coat-cream,,,,,,,,38,shearling-collar-coat-cream-38,10,deny,manual,4200,TRUE,TRUE,,,,
+shearling-collar-coat-cream,,,,,,,,40,shearling-collar-coat-cream-40,10,deny,manual,4200,TRUE,TRUE,,,,
+shearling-collar-coat-cream,,,,,,,,42,shearling-collar-coat-cream-42,10,deny,manual,4200,TRUE,TRUE,,,,
+shearling-collar-coat-cream,,,,,,,,44,shearling-collar-coat-cream-44,10,deny,manual,4200,TRUE,TRUE,,,,
+strappy-sandal-gold,Strappy sandal,"<p>A fine strappy sandal in gold leather on a slim 80 mm heel.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:champagne",TRUE,Size,36,strappy-sandal-gold-36,10,deny,manual,780,TRUE,TRUE,https://framerusercontent.com/images/97e3Bl60OBEUMndFBmA6Kl0RsWg.png,1,Strappy sandal,active
+strappy-sandal-gold,,,,,,,,37,strappy-sandal-gold-37,10,deny,manual,780,TRUE,TRUE,,,,
+strappy-sandal-gold,,,,,,,,38,strappy-sandal-gold-38,10,deny,manual,780,TRUE,TRUE,,,,
+strappy-sandal-gold,,,,,,,,39,strappy-sandal-gold-39,10,deny,manual,780,TRUE,TRUE,,,,
+strappy-sandal-gold,,,,,,,,40,strappy-sandal-gold-40,10,deny,manual,780,TRUE,TRUE,,,,
+strappy-sandal-gold,,,,,,,,41,strappy-sandal-gold-41,10,deny,manual,780,TRUE,TRUE,,,,
+polka-dot-dress-navy,Polka dot dress,"<p>A long-sleeved mini dress in dotted silk with a soft ruffled collar.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Dresses,"dresses, look:polka",TRUE,Size,34,polka-dot-dress-navy-34,10,deny,manual,1490,TRUE,TRUE,https://framerusercontent.com/images/40wiyzdKnLUC5s8ZjIvpO0Wnj4.png,1,Polka dot dress,active
+polka-dot-dress-navy,,,,,,,,36,polka-dot-dress-navy-36,10,deny,manual,1490,TRUE,TRUE,,,,
+polka-dot-dress-navy,,,,,,,,38,polka-dot-dress-navy-38,10,deny,manual,1490,TRUE,TRUE,,,,
+polka-dot-dress-navy,,,,,,,,40,polka-dot-dress-navy-40,10,deny,manual,1490,TRUE,TRUE,,,,
+polka-dot-dress-navy,,,,,,,,42,polka-dot-dress-navy-42,10,deny,manual,1490,TRUE,TRUE,,,,
+polka-dot-dress-navy,,,,,,,,44,polka-dot-dress-navy-44,10,deny,manual,1490,TRUE,TRUE,,,,
+cropped-cardigan-navy,Cropped cardigan,"<p>A short cardigan in pure cashmere with pearl buttons.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Knitwear,"knitwear, look:polka",TRUE,Size,34,cropped-cardigan-navy-34,10,deny,manual,990,TRUE,TRUE,https://framerusercontent.com/images/0k86nTT27Wsi9IfV2NPUuugw3Is.png,1,Cropped cardigan,active
+cropped-cardigan-navy,,,,,,,,36,cropped-cardigan-navy-36,10,deny,manual,990,TRUE,TRUE,,,,
+cropped-cardigan-navy,,,,,,,,38,cropped-cardigan-navy-38,10,deny,manual,990,TRUE,TRUE,,,,
+cropped-cardigan-navy,,,,,,,,40,cropped-cardigan-navy-40,10,deny,manual,990,TRUE,TRUE,,,,
+cropped-cardigan-navy,,,,,,,,42,cropped-cardigan-navy-42,10,deny,manual,990,TRUE,TRUE,,,,
+cropped-cardigan-navy,,,,,,,,44,cropped-cardigan-navy-44,10,deny,manual,990,TRUE,TRUE,,,,
+mary-jane-flat-burgundy,Mary Jane flat,"<p>A flat Mary Jane in polished burgundy calf.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:polka",TRUE,Size,36,mary-jane-flat-burgundy-36,10,deny,manual,650,TRUE,TRUE,https://framerusercontent.com/images/tAphUiL09qvePFQFVuHCTSe7Dw.png,1,Mary Jane flat,active
+mary-jane-flat-burgundy,,,,,,,,37,mary-jane-flat-burgundy-37,10,deny,manual,650,TRUE,TRUE,,,,
+mary-jane-flat-burgundy,,,,,,,,38,mary-jane-flat-burgundy-38,10,deny,manual,650,TRUE,TRUE,,,,
+mary-jane-flat-burgundy,,,,,,,,39,mary-jane-flat-burgundy-39,10,deny,manual,650,TRUE,TRUE,,,,
+mary-jane-flat-burgundy,,,,,,,,40,mary-jane-flat-burgundy-40,10,deny,manual,650,TRUE,TRUE,,,,
+mary-jane-flat-burgundy,,,,,,,,41,mary-jane-flat-burgundy-41,10,deny,manual,650,TRUE,TRUE,,,,
+velvet-dinner-jacket-midnight,Velvet dinner jacket,"<p>A shawl-collar dinner jacket in deep cotton velvet with satin facings.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Tailoring,"tailoring, look:midnight",TRUE,Size,46,velvet-dinner-jacket-midnight-46,10,deny,manual,2950,TRUE,TRUE,https://framerusercontent.com/images/9tTlj0FsQOUYvZjRjyiPcheBzg.png,1,Velvet dinner jacket,active
+velvet-dinner-jacket-midnight,,,,,,,,48,velvet-dinner-jacket-midnight-48,10,deny,manual,2950,TRUE,TRUE,,,,
+velvet-dinner-jacket-midnight,,,,,,,,50,velvet-dinner-jacket-midnight-50,10,deny,manual,2950,TRUE,TRUE,,,,
+velvet-dinner-jacket-midnight,,,,,,,,52,velvet-dinner-jacket-midnight-52,10,deny,manual,2950,TRUE,TRUE,,,,
+velvet-dinner-jacket-midnight,,,,,,,,54,velvet-dinner-jacket-midnight-54,10,deny,manual,2950,TRUE,TRUE,,,,
+velvet-dinner-jacket-midnight,,,,,,,,56,velvet-dinner-jacket-midnight-56,10,deny,manual,2950,TRUE,TRUE,,,,
+tuxedo-trousers-black,Tuxedo trousers,"<p>Straight evening trousers in fine wool with a satin side stripe.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Trousers and skirts,"trousers-and-skirts, look:midnight",TRUE,Size,46,tuxedo-trousers-black-46,10,deny,manual,890,TRUE,TRUE,https://framerusercontent.com/images/dY1Ug8ZCL8zhyjIInT4AAbfSTo.png,1,Tuxedo trousers,active
+tuxedo-trousers-black,,,,,,,,48,tuxedo-trousers-black-48,10,deny,manual,890,TRUE,TRUE,,,,
+tuxedo-trousers-black,,,,,,,,50,tuxedo-trousers-black-50,10,deny,manual,890,TRUE,TRUE,,,,
+tuxedo-trousers-black,,,,,,,,52,tuxedo-trousers-black-52,10,deny,manual,890,TRUE,TRUE,,,,
+tuxedo-trousers-black,,,,,,,,54,tuxedo-trousers-black-54,10,deny,manual,890,TRUE,TRUE,,,,
+tuxedo-trousers-black,,,,,,,,56,tuxedo-trousers-black-56,10,deny,manual,890,TRUE,TRUE,,,,
+patent-evening-loafer-black,Patent evening loafer,"<p>A slim evening loafer in mirror-bright patent calf.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:midnight",TRUE,Size,40,patent-evening-loafer-black-40,10,deny,manual,850,TRUE,TRUE,https://framerusercontent.com/images/Am07dyCTOtU5bDMKMRSLlh8.png,1,Patent evening loafer,active
+patent-evening-loafer-black,,,,,,,,41,patent-evening-loafer-black-41,10,deny,manual,850,TRUE,TRUE,,,,
+patent-evening-loafer-black,,,,,,,,42,patent-evening-loafer-black-42,10,deny,manual,850,TRUE,TRUE,,,,
+patent-evening-loafer-black,,,,,,,,43,patent-evening-loafer-black-43,10,deny,manual,850,TRUE,TRUE,,,,
+patent-evening-loafer-black,,,,,,,,44,patent-evening-loafer-black-44,10,deny,manual,850,TRUE,TRUE,,,,
+patent-evening-loafer-black,,,,,,,,45,patent-evening-loafer-black-45,10,deny,manual,850,TRUE,TRUE,,,,
+patent-evening-loafer-black,,,,,,,,46,patent-evening-loafer-black-46,10,deny,manual,850,TRUE,TRUE,,,,
+double-breasted-jacket-stone,Double-breasted jacket,"<p>A soft double-breasted jacket with peak lapels, half-lined.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Tailoring,"tailoring, look:stone",TRUE,Size,46,double-breasted-jacket-stone-46,10,deny,manual,2550,TRUE,TRUE,https://framerusercontent.com/images/i6rygx9eWhV5VIiakSrqZDCCOk.png,1,Double-breasted jacket,active
+double-breasted-jacket-stone,,,,,,,,48,double-breasted-jacket-stone-48,10,deny,manual,2550,TRUE,TRUE,,,,
+double-breasted-jacket-stone,,,,,,,,50,double-breasted-jacket-stone-50,10,deny,manual,2550,TRUE,TRUE,,,,
+double-breasted-jacket-stone,,,,,,,,52,double-breasted-jacket-stone-52,10,deny,manual,2550,TRUE,TRUE,,,,
+double-breasted-jacket-stone,,,,,,,,54,double-breasted-jacket-stone-54,10,deny,manual,2550,TRUE,TRUE,,,,
+double-breasted-jacket-stone,,,,,,,,56,double-breasted-jacket-stone-56,10,deny,manual,2550,TRUE,TRUE,,,,
+pleated-suit-trousers-stone,Pleated suit trousers,"<p>Wide, double-pleated trousers in the jacket&#x27;s twill.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Trousers and skirts,"trousers-and-skirts, look:stone",TRUE,Size,46,pleated-suit-trousers-stone-46,10,deny,manual,890,TRUE,TRUE,https://framerusercontent.com/images/2kG4Tw9zPAJPNlfwBWQfQx2qU.png,1,Pleated suit trousers,active
+pleated-suit-trousers-stone,,,,,,,,48,pleated-suit-trousers-stone-48,10,deny,manual,890,TRUE,TRUE,,,,
+pleated-suit-trousers-stone,,,,,,,,50,pleated-suit-trousers-stone-50,10,deny,manual,890,TRUE,TRUE,,,,
+pleated-suit-trousers-stone,,,,,,,,52,pleated-suit-trousers-stone-52,10,deny,manual,890,TRUE,TRUE,,,,
+pleated-suit-trousers-stone,,,,,,,,54,pleated-suit-trousers-stone-54,10,deny,manual,890,TRUE,TRUE,,,,
+pleated-suit-trousers-stone,,,,,,,,56,pleated-suit-trousers-stone-56,10,deny,manual,890,TRUE,TRUE,,,,
+suede-loafer-sand,Suede loafer,"<p>An unlined loafer in soft sand suede.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:stone",TRUE,Size,40,suede-loafer-sand-40,10,deny,manual,760,TRUE,TRUE,https://framerusercontent.com/images/8VqKtFUS1BGcSt8fg7Bg3WiVXlM.png,1,Suede loafer,active
+suede-loafer-sand,,,,,,,,41,suede-loafer-sand-41,10,deny,manual,760,TRUE,TRUE,,,,
+suede-loafer-sand,,,,,,,,42,suede-loafer-sand-42,10,deny,manual,760,TRUE,TRUE,,,,
+suede-loafer-sand,,,,,,,,43,suede-loafer-sand-43,10,deny,manual,760,TRUE,TRUE,,,,
+suede-loafer-sand,,,,,,,,44,suede-loafer-sand-44,10,deny,manual,760,TRUE,TRUE,,,,
+suede-loafer-sand,,,,,,,,45,suede-loafer-sand-45,10,deny,manual,760,TRUE,TRUE,,,,
+suede-loafer-sand,,,,,,,,46,suede-loafer-sand-46,10,deny,manual,760,TRUE,TRUE,,,,
+suede-bomber-rust,Suede bomber,"<p>A clean bomber in supple goat suede with ribbed collar and cuffs.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Outerwear,"outerwear, look:russet",TRUE,Size,46,suede-bomber-rust-46,10,deny,manual,3200,TRUE,TRUE,https://framerusercontent.com/images/kksXKS9lrXwRNA0TjRx0AJLpIUw.png,1,Suede bomber,active
+suede-bomber-rust,,,,,,,,48,suede-bomber-rust-48,10,deny,manual,3200,TRUE,TRUE,,,,
+suede-bomber-rust,,,,,,,,50,suede-bomber-rust-50,10,deny,manual,3200,TRUE,TRUE,,,,
+suede-bomber-rust,,,,,,,,52,suede-bomber-rust-52,10,deny,manual,3200,TRUE,TRUE,,,,
+suede-bomber-rust,,,,,,,,54,suede-bomber-rust-54,10,deny,manual,3200,TRUE,TRUE,,,,
+suede-bomber-rust,,,,,,,,56,suede-bomber-rust-56,10,deny,manual,3200,TRUE,TRUE,,,,
+wide-wool-trousers-cream,Wide wool trousers,"<p>A wide, straight trouser in cream flannel.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Trousers and skirts,"trousers-and-skirts, look:russet",TRUE,Size,46,wide-wool-trousers-cream-46,10,deny,manual,820,TRUE,TRUE,https://framerusercontent.com/images/hhSHUu1eGqPGO6hKBk19lp5PD4.png,1,Wide wool trousers,active
+wide-wool-trousers-cream,,,,,,,,48,wide-wool-trousers-cream-48,10,deny,manual,820,TRUE,TRUE,,,,
+wide-wool-trousers-cream,,,,,,,,50,wide-wool-trousers-cream-50,10,deny,manual,820,TRUE,TRUE,,,,
+wide-wool-trousers-cream,,,,,,,,52,wide-wool-trousers-cream-52,10,deny,manual,820,TRUE,TRUE,,,,
+wide-wool-trousers-cream,,,,,,,,54,wide-wool-trousers-cream-54,10,deny,manual,820,TRUE,TRUE,,,,
+wide-wool-trousers-cream,,,,,,,,56,wide-wool-trousers-cream-56,10,deny,manual,820,TRUE,TRUE,,,,
+suede-chelsea-boot-brown,Suede chelsea boot,"<p>A chelsea boot in soft brown suede on a leather sole.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:russet",TRUE,Size,40,suede-chelsea-boot-brown-40,10,deny,manual,890,TRUE,TRUE,https://framerusercontent.com/images/eJ6Vr80zEYAjXScLWYZdSuHjWA.png,1,Suede chelsea boot,active
+suede-chelsea-boot-brown,,,,,,,,41,suede-chelsea-boot-brown-41,10,deny,manual,890,TRUE,TRUE,,,,
+suede-chelsea-boot-brown,,,,,,,,42,suede-chelsea-boot-brown-42,10,deny,manual,890,TRUE,TRUE,,,,
+suede-chelsea-boot-brown,,,,,,,,43,suede-chelsea-boot-brown-43,10,deny,manual,890,TRUE,TRUE,,,,
+suede-chelsea-boot-brown,,,,,,,,44,suede-chelsea-boot-brown-44,10,deny,manual,890,TRUE,TRUE,,,,
+suede-chelsea-boot-brown,,,,,,,,45,suede-chelsea-boot-brown-45,10,deny,manual,890,TRUE,TRUE,,,,
+suede-chelsea-boot-brown,,,,,,,,46,suede-chelsea-boot-brown-46,10,deny,manual,890,TRUE,TRUE,,,,
+cashmere-knit-polo-ash,Cashmere knit polo,"<p>A knitted polo in pure cashmere with an open collar.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Knitwear,"knitwear, look:ash",TRUE,Size,46,cashmere-knit-polo-ash-46,10,deny,manual,1050,TRUE,TRUE,https://framerusercontent.com/images/F3IRIMM3s8WJNIsV2Xou7wuCcI.png,1,Cashmere knit polo,active
+cashmere-knit-polo-ash,,,,,,,,48,cashmere-knit-polo-ash-48,10,deny,manual,1050,TRUE,TRUE,,,,
+cashmere-knit-polo-ash,,,,,,,,50,cashmere-knit-polo-ash-50,10,deny,manual,1050,TRUE,TRUE,,,,
+cashmere-knit-polo-ash,,,,,,,,52,cashmere-knit-polo-ash-52,10,deny,manual,1050,TRUE,TRUE,,,,
+cashmere-knit-polo-ash,,,,,,,,54,cashmere-knit-polo-ash-54,10,deny,manual,1050,TRUE,TRUE,,,,
+cashmere-knit-polo-ash,,,,,,,,56,cashmere-knit-polo-ash-56,10,deny,manual,1050,TRUE,TRUE,,,,
+pleated-wool-trousers-black,Pleated wool trousers,"<p>Single-pleat trousers with a sharp crease.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Trousers and skirts,"trousers-and-skirts, look:ash",TRUE,Size,46,pleated-wool-trousers-black-46,10,deny,manual,790,TRUE,TRUE,https://framerusercontent.com/images/Ky4dAVmVQLdFKk3ULQTJ094.png,1,Pleated wool trousers,active
+pleated-wool-trousers-black,,,,,,,,48,pleated-wool-trousers-black-48,10,deny,manual,790,TRUE,TRUE,,,,
+pleated-wool-trousers-black,,,,,,,,50,pleated-wool-trousers-black-50,10,deny,manual,790,TRUE,TRUE,,,,
+pleated-wool-trousers-black,,,,,,,,52,pleated-wool-trousers-black-52,10,deny,manual,790,TRUE,TRUE,,,,
+pleated-wool-trousers-black,,,,,,,,54,pleated-wool-trousers-black-54,10,deny,manual,790,TRUE,TRUE,,,,
+pleated-wool-trousers-black,,,,,,,,56,pleated-wool-trousers-black-56,10,deny,manual,790,TRUE,TRUE,,,,
+suede-loafer-black,Suede loafer,"<p>An unlined loafer in black suede.</p><p class=""fit"">Cut generous — take your usual size</p>",Attire,Shoes,"shoes, look:ash",TRUE,Size,40,suede-loafer-black-40,10,deny,manual,760,TRUE,TRUE,https://framerusercontent.com/images/8fgxaGH1Nm9vkPwOqLhfG0veMs.png,1,Suede loafer,active
+suede-loafer-black,,,,,,,,41,suede-loafer-black-41,10,deny,manual,760,TRUE,TRUE,,,,
+suede-loafer-black,,,,,,,,42,suede-loafer-black-42,10,deny,manual,760,TRUE,TRUE,,,,
+suede-loafer-black,,,,,,,,43,suede-loafer-black-43,10,deny,manual,760,TRUE,TRUE,,,,
+suede-loafer-black,,,,,,,,44,suede-loafer-black-44,10,deny,manual,760,TRUE,TRUE,,,,
+suede-loafer-black,,,,,,,,45,suede-loafer-black-45,10,deny,manual,760,TRUE,TRUE,,,,
+suede-loafer-black,,,,,,,,46,suede-loafer-black-46,10,deny,manual,760,TRUE,TRUE,,,,

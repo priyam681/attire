@@ -1,0 +1,10 @@
+{%- comment -%} Chosen image, else a bundled theme image, else a placeholder in the editor. Expects: image, fallback, alt {%- endcomment -%}
+{%- if image != blank -%}
+  {{ image | image_url: width: 2400 | image_tag: loading: 'lazy', alt: alt, widths: '600,1000,1400,2400' }}
+{%- elsif fallback != blank and fallback != 'none' -%}
+  {%- assign w = 1275 -%}{%- assign h = 1700 -%}
+  {%- if fallback == 'atelier-1.jpg' -%}{%- assign w = 2400 -%}{%- assign h = 1350 -%}{%- endif -%}
+  <img loading="lazy" width="{{ w }}" height="{{ h }}" src="{{ fallback | asset_url }}" alt="{{ alt | escape }}">
+{%- elsif request.design_mode -%}
+  {{ 'image' | placeholder_svg_tag }}
+{%- endif -%}

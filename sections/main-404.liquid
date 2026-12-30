@@ -1,0 +1,14 @@
+<div class="center" style="padding-top:80px">
+  <p class="muted">{{ section.settings.eyebrow }}</p><h1 class="italic" style="font-size:64px">{{ section.settings.title }}</h1>
+  <p>{{ section.settings.text }}</p>
+  <p style="margin-top:24px"><a class="btn btn--auto" href="{{ routes.root_url }}">{{ section.settings.home_button }}</a> <a class="btn btn--line btn--auto" href="{{ routes.collections_url }}/collection">{{ section.settings.collection_button }}</a></p>
+</div>
+{% schema %}
+{"name":"404","settings":[
+ {"type": "text", "id": "eyebrow", "label": "Small heading", "default": "Page not found"},
+ {"type": "text", "id": "title", "label": "Title", "default": "This page has stepped out."},
+ {"type": "textarea", "id": "text", "label": "Text", "default": "The page you were looking for has moved, or was never hung here."},
+ {"type": "text", "id": "home_button", "label": "Home button", "default": "Back to Home"},
+ {"type": "text", "id": "collection_button", "label": "Collection button", "default": "See the collection"}
+]}
+{% endschema %}

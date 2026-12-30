@@ -1,0 +1,18 @@
+<div class="head"><h1>{{ section.settings.title }}</h1></div>
+<form action="{{ routes.search_url }}" class="search-form wide"><input type="search" name="q" value="{{ search.terms | escape }}" placeholder="{{ settings.search_placeholder | escape }}"><button>{{ section.settings.button }}</button></form>
+{% paginate search.results by 24 %}
+  <div class="grid">
+    {%- for item in search.results -%}
+      {%- if item.object_type == 'product' -%}
+        {%- if item.type == 'Look' -%}{% render 'look-card', look: item %}{%- else -%}{% render 'product-card', product: item %}{%- endif -%}
+      {%- else -%}<a href="{{ item.url }}"><h3 class="big">{{ item.title }}</h3></a>{%- endif -%}
+    {%- else -%}{% if search.performed %}<p>{{ settings.search_nothing }}</p>{% endif %}{%- endfor -%}
+  </div>
+  <div class="center">{{ paginate | default_pagination }}</div>
+{% endpaginate %}
+{% schema %}
+{"name":"Search","settings":[
+ {"type": "text", "id": "title", "label": "Title", "default": "Search"},
+ {"type": "text", "id": "button", "label": "Button", "default": "Search →"}
+]}
+{% endschema %}

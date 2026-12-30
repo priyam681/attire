@@ -1,0 +1,200 @@
+{
+  "sections": {
+    "heading": {
+      "type": "page-heading",
+      "settings": {
+        "title": "The atelier",
+        "intro": "Every Attire piece is cut and finished by hand in one workroom above the river Cervo, twenty minutes from the mill that weaves its cloth."
+      }
+    },
+    "hero": {
+      "type": "image-gallery",
+      "settings": {
+        "columns": "1"
+      },
+      "blocks": {
+        "b0": {
+          "type": "image",
+          "settings": {
+            "fallback": "atelier-1.jpg",
+            "alt": "The workroom",
+            "caption": "The workroom, Biella, early light"
+          }
+        }
+      },
+      "block_order": [
+        "b0"
+      ]
+    },
+    "mill": {
+      "type": "rich-content",
+      "blocks": {
+        "b0": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Eleven tailors, one table each</p>"
+          }
+        },
+        "b1": {
+          "type": "heading",
+          "settings": {
+            "heading": "It begins at the mill",
+            "size": "h2"
+          }
+        },
+        "b2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The double-face cloth is woven as two fabrics joined by a single binding thread. In the workroom that thread is cut by hand along every edge, and the two faces are folded in and stitched to each other. Nothing is lined; nothing is glued.</p><p>The mill has woven for the family since 1952, and the cloth never travels further than the valley before it becomes a coat.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b0",
+        "b1",
+        "b2"
+      ]
+    },
+    "process": {
+      "type": "image-with-text",
+      "settings": {
+        "fallback": "atelier-2.jpg"
+      },
+      "blocks": {
+        "b0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Forty-one hours, one coat",
+            "size": "h2"
+          }
+        },
+        "b1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Chalk",
+            "size": "h3"
+          }
+        },
+        "b2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The pattern is drawn straight onto the cloth, one size at a time, and cut with shears.</p>"
+          }
+        },
+        "b3": {
+          "type": "heading",
+          "settings": {
+            "heading": "Needle",
+            "size": "h3"
+          }
+        },
+        "b4": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Every edge is closed with a hidden slip stitch, about twelve to the centimetre.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4"
+      ]
+    },
+    "details": {
+      "type": "image-gallery",
+      "settings": {
+        "columns": "2"
+      },
+      "blocks": {
+        "b0": {
+          "type": "image",
+          "settings": {
+            "fallback": "atelier-3.jpg",
+            "alt": "Chalk"
+          }
+        },
+        "b1": {
+          "type": "image",
+          "settings": {
+            "fallback": "atelier-4.jpg",
+            "alt": "Needle"
+          }
+        }
+      },
+      "block_order": [
+        "b0",
+        "b1"
+      ]
+    },
+    "quote": {
+      "type": "quotes",
+      "blocks": {
+        "b0": {
+          "type": "quote",
+          "settings": {
+            "quote": "A coat is finished when there is nothing left to take away. Usually that is the hardest week.",
+            "author": "Ilario Benedetti, head of the atelier"
+          }
+        }
+      },
+      "block_order": [
+        "b0"
+      ]
+    },
+    "wide": {
+      "type": "image-gallery",
+      "settings": {
+        "columns": "1"
+      },
+      "blocks": {
+        "b0": {
+          "type": "image",
+          "settings": {
+            "fallback": "atelier-5.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "b0"
+      ]
+    },
+    "closing": {
+      "type": "rich-content",
+      "settings": {
+        "center": true
+      },
+      "blocks": {
+        "b0": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Worn, it should feel like nothing at all.</p>"
+          }
+        },
+        "b1": {
+          "type": "button",
+          "settings": {
+            "label": "See the collection"
+          }
+        }
+      },
+      "block_order": [
+        "b0",
+        "b1"
+      ]
+    }
+  },
+  "order": [
+    "heading",
+    "hero",
+    "mill",
+    "process",
+    "details",
+    "quote",
+    "wide",
+    "closing"
+  ]
+}
+

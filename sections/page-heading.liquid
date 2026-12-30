@@ -1,0 +1,30 @@
+<div class="head"><h1>{{ section.settings.title | default: page.title }}</h1>
+  {%- if section.settings.intro != blank -%}<div class="head__side"><p>{{ section.settings.intro }}</p></div>{%- endif -%}
+</div>
+{% schema %}
+{
+ "name": "Page heading",
+ "disabled_on": {
+  "templates": [
+   "index"
+  ]
+ },
+ "settings": [
+  {
+   "type": "text",
+   "id": "title",
+   "label": "Title (empty = page title)"
+  },
+  {
+   "type": "textarea",
+   "id": "intro",
+   "label": "Intro"
+  }
+ ],
+ "presets": [
+  {
+   "name": "Page heading"
+  }
+ ]
+}
+{% endschema %}

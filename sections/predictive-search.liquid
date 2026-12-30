@@ -1,0 +1,10 @@
+{%- if predictive_search.performed -%}
+  <div class="results">
+    {%- for p in predictive_search.resources.products -%}
+      <a href="{{ p.url }}"><div class="stage">{{ p.featured_image | image_url: width: 300 | image_tag: style: 'aspect-ratio:3/4;object-fit:contain;width:100%;padding:8px' }}</div><span class="serif">{{ p.title }}</span><br><small>{{ p.price | money_without_trailing_zeros }}</small></a>
+    {%- endfor -%}
+    {%- for a in predictive_search.resources.articles -%}<a href="{{ a.url }}"><span class="serif italic big">{{ a.title }}</span></a>{%- endfor -%}
+    {%- if predictive_search.resources.products.size == 0 and predictive_search.resources.articles.size == 0 -%}<p class="muted">{{ settings.search_nothing }}</p>{%- endif -%}
+  </div>
+{%- endif -%}
+{% schema %}{"name":"Predictive search"}{% endschema %}

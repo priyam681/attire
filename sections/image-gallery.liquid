@@ -1,0 +1,108 @@
+<div class="{% case section.settings.columns %}{% when '1' %}wide{% when '3' %}two two--three{% else %}two{% endcase %}">
+  {%- for block in section.blocks -%}
+    <figure {{ block.shopify_attributes }}>
+      {%- render 'theme-image', image: block.settings.image, fallback: block.settings.fallback, alt: block.settings.alt -%}
+      {%- if block.settings.caption != blank -%}<figcaption>{{ block.settings.caption }}</figcaption>{%- endif -%}
+    </figure>
+  {%- endfor -%}
+</div>
+{% schema %}
+{
+ "name": "Images",
+ "disabled_on": {
+  "templates": [
+   "index"
+  ]
+ },
+ "settings": [
+  {
+   "type": "select",
+   "id": "columns",
+   "label": "Images per row",
+   "default": "2",
+   "options": [
+    {
+     "value": "1",
+     "label": "1"
+    },
+    {
+     "value": "2",
+     "label": "2"
+    },
+    {
+     "value": "3",
+     "label": "3"
+    }
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "image",
+   "name": "Image",
+   "settings": [
+    {
+     "type": "image_picker",
+     "id": "image",
+     "label": "Image"
+    },
+    {
+     "type": "select",
+     "id": "fallback",
+     "label": "Theme image (used when none is chosen)",
+     "default": "none",
+     "options": [
+      {
+       "value": "none",
+       "label": "None"
+      },
+      {
+       "value": "atelier-1.jpg",
+       "label": "Atelier 1"
+      },
+      {
+       "value": "atelier-2.jpg",
+       "label": "Atelier 2"
+      },
+      {
+       "value": "atelier-3.jpg",
+       "label": "Atelier 3"
+      },
+      {
+       "value": "atelier-4.jpg",
+       "label": "Atelier 4"
+      },
+      {
+       "value": "atelier-5.jpg",
+       "label": "Atelier 5"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "id": "alt",
+     "label": "Image description"
+    },
+    {
+     "type": "text",
+     "id": "caption",
+     "label": "Caption"
+    }
+   ]
+  }
+ ],
+ "presets": [
+  {
+   "name": "Images",
+   "blocks": [
+    {
+     "type": "image"
+    },
+    {
+     "type": "image"
+    }
+   ]
+  }
+ ]
+}
+{% endschema %}

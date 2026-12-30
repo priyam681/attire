@@ -1,0 +1,38 @@
+{%- comment -%} Colours and fonts from Theme settings, as CSS variables. {%- endcomment -%}
+{%- if settings.original_fonts -%}
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@400;500&display=swap" rel="stylesheet">
+{%- endif -%}
+<style>
+{%- unless settings.original_fonts -%}
+  {%- assign heading = settings.font_heading -%}
+  {%- assign body = settings.font_body -%}
+  {%- assign logo = settings.font_logo -%}
+  {%- assign heading_regular = heading | font_modify: 'weight', '400' | font_modify: 'style', 'normal' -%}
+  {%- assign heading_light = heading | font_modify: 'weight', '300' | font_modify: 'style', 'normal' -%}
+  {%- assign heading_italic = heading | font_modify: 'weight', '400' | font_modify: 'style', 'italic' -%}
+  {%- assign heading_light_italic = heading | font_modify: 'weight', '300' | font_modify: 'style', 'italic' -%}
+  {%- assign body_bold = body | font_modify: 'weight', 'bolder' %}
+  {{ heading | font_face: font_display: 'swap' }}
+  {{ heading_regular | font_face: font_display: 'swap' }}
+  {{ heading_light | font_face: font_display: 'swap' }}
+  {{ heading_italic | font_face: font_display: 'swap' }}
+  {{ heading_light_italic | font_face: font_display: 'swap' }}
+  {{ body | font_face: font_display: 'swap' }}
+  {{ body_bold | font_face: font_display: 'swap' }}
+  {{ logo | font_face: font_display: 'swap' }}
+{%- endunless %}
+  :root{
+    {%- if settings.original_fonts %}
+    --font-heading:'Cormorant Garamond',serif;--font-body:Manrope,sans-serif;--body-weight:400;
+    --font-logo:'Bodoni Moda',serif;--logo-style:italic;--logo-weight:400;
+    {%- else %}
+    --font-heading:"{{ settings.font_heading.family }}",{{ settings.font_heading.fallback_families }};
+    --font-body:"{{ settings.font_body.family }}",{{ settings.font_body.fallback_families }};--body-weight:{{ settings.font_body.weight }};
+    --font-logo:"{{ settings.font_logo.family }}",{{ settings.font_logo.fallback_families }};--logo-style:{{ settings.font_logo.style }};--logo-weight:{{ settings.font_logo.weight }};
+    {%- endif %}
+    --bg:{{ settings.color_bg }};--ink:{{ settings.color_ink }};--muted:{{ settings.color_muted }};--accent:{{ settings.color_accent }};--accent-ink:{{ settings.color_accent_ink }};--panel:{{ settings.color_panel }};--stage-centre:{{ settings.color_stage_centre }};--stage-edge:{{ settings.color_stage_edge }};--wall-centre:{{ settings.color_wall_centre }};--wall-edge:{{ settings.color_wall_edge }};
+    --footer-bg:{{ settings.footer_bg }};--footer-ink:{{ settings.footer_ink }};--footer-muted:{{ settings.footer_muted }};
+  }
+  .dark{--bg:{{ settings.dark_bg }};--ink:{{ settings.dark_ink }};--muted:{{ settings.dark_muted }};--accent:{{ settings.dark_accent }};--accent-ink:{{ settings.dark_accent_ink }};--panel:{{ settings.dark_panel }};--stage-centre:{{ settings.dark_stage_centre }};--stage-edge:{{ settings.dark_stage_edge }};--wall-centre:{{ settings.dark_wall_centre }};--wall-edge:{{ settings.dark_wall_edge }};}
+</style>

@@ -1,0 +1,77 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-collection",
+      "blocks": {
+        "l0": {
+          "type": "look",
+          "settings": {
+            "look": "navy-hours"
+          }
+        },
+        "l1": {
+          "type": "look",
+          "settings": {
+            "look": "tobacco"
+          }
+        }
+      },
+      "block_order": [
+        "l0",
+        "l1"
+      ],
+      "settings": {
+        "title": "The collection",
+        "season": "Autumn–Winter 2026",
+        "note": "[pieces] pieces, [looks] looks",
+        "show_description": false,
+        "show_image": false,
+        "per_page": 16,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "padding_top": 48,
+        "padding_bottom": 48,
+        "image_ratio": "portrait",
+        "image_fit": "contain",
+        "show_second_image": true,
+        "show_vendor": true,
+        "quick_add": true,
+        "enable_filtering": true,
+        "filter_type": "horizontal",
+        "open_side": true,
+        "show_filter_counts": true,
+        "enable_sorting": true,
+        "show_tabs": true,
+        "pagination_type": "load_more",
+        "show_count": true,
+        "show_promos": true,
+        "promo_every": 8,
+        "all_label": "All",
+        "filter_label": "Filter",
+        "apply_label": "Apply",
+        "clear_label": "Clear all",
+        "price_from": "From",
+        "price_to": "To",
+        "sort_label": "Sort",
+        "promo_link": "Shop the look →",
+        "empty": "No pieces here yet.",
+        "showing": "Showing",
+        "of": "of",
+        "results_label": "pieces",
+        "more": "Show more"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

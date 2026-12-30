@@ -1,0 +1,2 @@
+{%- comment -%} One product on the home wall. Expects: p {%- endcomment -%}
+<template data-look data-url="{{ p.url }}" data-title="{{ p.title | escape }}" data-code="{% if p.type == 'Look' %}{{ p.selected_or_first_available_variant.sku }}{% endif %}" data-price="{{ p.price | money_without_trailing_zeros | escape }}" data-img="{{ p.featured_image | image_url: height: 1400 }}"></template>

@@ -1,0 +1,20 @@
+{%- comment -%} Storefront filter groups. Params: filters, auto, open_active, show_counts, from, to {%- endcomment -%}
+{%- for filter in filters -%}
+  {%- assign is_active = false -%}
+  {%- if filter.active_values.size > 0 or filter.min_value.value != nil or filter.max_value.value != nil -%}{%- assign is_active = true -%}{%- endif -%}
+  <details class="facet"{% if open_active and is_active %} open{% endif %}>
+    <summary>{{ filter.label }}</summary>
+    <div class="facet__body">
+    {%- if filter.type == 'price_range' -%}
+      <div class="facet__price">
+        <input type="number" min="0" step="any" name="{{ filter.min_value.param_name }}" placeholder="{{ from | escape }}" aria-label="{{ from | escape }}"{% if filter.min_value.value != nil %} value="{{ filter.min_value.value | divided_by: 100.0 }}"{% endif %}{% if auto %} onchange="this.form.submit()"{% endif %}>
+        <input type="number" min="0" step="any" name="{{ filter.max_value.param_name }}" placeholder="{{ filter.range_max | divided_by: 100.0 | ceil }}" aria-label="{{ to | escape }}"{% if filter.max_value.value != nil %} value="{{ filter.max_value.value | divided_by: 100.0 }}"{% endif %}{% if auto %} onchange="this.form.submit()"{% endif %}>
+      </div>
+    {%- else -%}
+      {%- for v in filter.values -%}
+        <label><input type="checkbox" name="{{ v.param_name }}" value="{{ v.value }}"{% if v.active %} checked{% elsif v.count == 0 %} disabled{% endif %}{% if auto %} onchange="this.form.submit()"{% endif %}> {{ v.label }}{% if show_counts %} <span class="muted">({{ v.count }})</span>{% endif %}</label>
+      {%- endfor -%}
+    {%- endif -%}
+    </div>
+  </details>
+{%- endfor -%}
