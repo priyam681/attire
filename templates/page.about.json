@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "heading": {
@@ -26,10 +35,6 @@
     },
     "story": {
       "type": "image-with-text",
-      "settings": {
-        "fallback": "atelier-2.jpg",
-        "alt": "Cloth being cut"
-      },
       "blocks": {
         "b0": {
           "type": "heading",
@@ -48,7 +53,11 @@
       "block_order": [
         "b0",
         "b1"
-      ]
+      ],
+      "settings": {
+        "fallback": "atelier-2.jpg",
+        "alt": "Cloth being cut"
+      }
     },
     "values": {
       "type": "rich-content",
@@ -108,7 +117,8 @@
         "b4",
         "b5",
         "b6"
-      ]
+      ],
+      "settings": {}
     },
     "closing": {
       "type": "rich-content",
