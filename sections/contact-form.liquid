@@ -24,10 +24,6 @@
       <label>{% render 'tx', v: section.settings.name %}<input name="contact[name]" autocomplete="name" value="{{ form.name | default: customer.name | escape }}" required></label>
       <label>{% render 'tx', v: section.settings.email_field %}<input type="email" name="contact[email]" autocomplete="email" value="{{ form.email | default: customer.email | escape }}" required></label>
     </div>
-    <div class="contact__pair">
-      <label>{% render 'tx', v: section.settings.phone_field %}<input type="tel" name="contact[phone]" autocomplete="tel" value="{{ form.phone | default: customer.phone | escape }}"></label>
-      <label>{% render 'tx', v: section.settings.order_field %}<input name="contact[order_number]"></label>
-    </div>
     <label>{% render 'tx', v: section.settings.message %}<textarea name="contact[body]" rows="5" required>{{ form.body }}</textarea></label>
     <button class="btn"><span>{% render 'tx', v: section.settings.send %}</span><span>→</span></button>
     {%- assign privacy_url = section.settings.privacy_url | default: pages['privacy-policy'].url | default: shop.privacy_policy.url -%}
@@ -137,18 +133,6 @@
    "id": "email_field",
    "label": "Email field",
    "default": "Email"
-  },
-  {
-   "type": "text",
-   "id": "phone_field",
-   "label": "Phone field",
-   "default": "Phone (optional)"
-  },
-  {
-   "type": "text",
-   "id": "order_field",
-   "label": "Order number field",
-   "default": "Order number (optional)"
   },
   {
    "type": "text",

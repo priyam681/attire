@@ -195,12 +195,13 @@ blockquote,.quote{font:italic 300 40px/1.25 var(--font-heading);text-align:cente
 .contact h2,.contact__faq h2{font-style:italic;font-weight:300;font-size:calc(44px*var(--heading-scale,1))}
 .contact__intro>p{max-width:420px;margin-top:12px;font-size:16px}
 .contact__details{margin-top:40px}.contact__details>div{padding:18px 0;border-top:1px solid var(--line)}.contact__details dt{color:var(--muted);font-size:12px}.contact__details dd{font:300 italic 26px/1.3 var(--font-heading);overflow-wrap:anywhere}
-.contact__form{max-width:none;gap:24px;padding:40px;background:color-mix(in srgb,var(--ink) 5%,transparent);border-radius:4px}
-.contact__form label{display:block;min-width:0;color:var(--muted);font-size:12px}
-.contact__form :is(input:not([type=radio]),select,textarea){display:block;width:100%;color:var(--ink);font-size:16px;transition:border-color .2s}
-.contact__form :is(input,select,textarea):focus-visible{outline:0;border-bottom-color:var(--ink)}
-.contact__form textarea{resize:vertical}.contact__form option{background:var(--bg);color:var(--ink)}
-.contact__pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.contact__form{max-width:none;gap:20px;padding:40px;background:color-mix(in srgb,var(--ink) 4%,transparent);border:1px solid var(--line);border-radius:16px}
+.contact__form label{display:block;min-width:0;color:var(--muted);font-size:13px}
+.contact__form :is(input:not([type=radio]),textarea){display:block;width:100%;margin-top:8px;padding:14px 16px;color:var(--ink);font-size:16px;background:var(--bg);border:1px solid var(--line);border-radius:10px;transition:border-color .2s,box-shadow .2s}
+.contact__form :is(input:not([type=radio]),textarea):hover{border-color:var(--muted)}
+.contact__form :is(input:not([type=radio]),textarea):focus{outline:0;border-color:var(--ink);box-shadow:0 0 0 3px color-mix(in srgb,var(--ink) 10%,transparent)}
+.contact__form textarea{min-height:150px;resize:vertical}.contact__form .btn{margin-top:4px;border-radius:var(--btn-radius,10px);padding-block:16px}.contact__note{text-align:center}
+.contact__pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .contact__topics{border:0;display:flex;flex-wrap:wrap;gap:8px;min-width:0}.contact__topics legend{color:var(--muted);font-size:12px;margin-bottom:10px}
 .contact__form .contact__topics label{position:relative;color:var(--ink);font-size:inherit;cursor:pointer}
 .contact__topics input{position:absolute;opacity:0;pointer-events:none}
