@@ -1,0 +1,22 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "legal": "<p class=\"muted\">Placeholder copy — replace with your own privacy policy before selling.</p>\n<h2>What we collect</h2><p>Your name, email, delivery address and order details, and anything you send us through the contact form or newsletter sign-up.</p><h2>Why we use it</h2><p>To make and deliver your order, answer your messages and, if you ask, to write to you. We never sell personal data.</p><h2>Who receives it</h2><p>Only the services needed to run the shop, such as payment, delivery and hosting providers.</p><h2>Cookies</h2><p>Cookies remember your bag, your language and your light or dark choice. Measurement cookies are set only if you allow them.</p><h2>Your rights</h2><p>You can ask to see, correct or delete what we hold at any time by writing to atelier@example.com.</p>"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

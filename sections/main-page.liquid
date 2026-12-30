@@ -2,7 +2,7 @@
 <div class="head"><h1>{{ page.title }}</h1></div>
 <div class="prose">
   {%- if page.content != blank -%}{{ page.content }}
-  {%- elsif page.handle == 'legal' -%}
+  {%- elsif page.handle == 'legal' or template.suffix == 'privacy' or template.suffix == 'policy' -%}
     {{ section.settings.legal }}
   {%- endif -%}
 </div>
@@ -13,7 +13,7 @@
   {
    "type": "html",
    "id": "legal",
-   "label": "Legal text (shown only while the Legal page is empty)",
+   "label": "Legal, privacy or policy text (shown only while the page is empty)",
    "default": "<p class=\"muted\">Placeholder copy — replace with your own terms by editing this page.</p>\n<h2 id=\"terms\">Terms of sale</h2><p>These terms apply to every order placed on this site. Prices are shown in euros and include VAT for deliveries within the European Union. An order is confirmed when we send the confirmation email; until then we may decline it, for example if a piece is no longer available.</p><p>Pieces are made in small numbers. If something you ordered cannot be finished in time, we tell you before any payment is taken.</p>\n<h2 id=\"returns\">Returns</h2><p>You may return any piece within thirty days of delivery, unworn and with its labels. Returns are collected from your door at no cost, and refunds reach the original payment method within ten working days of arriving at the atelier.</p>\n<h2 id=\"privacy\">Privacy</h2><p>We keep only what we need to make and deliver your order and, if you ask, to write to you. We never sell personal data. You can ask to see, correct or delete what we hold at any time by writing to atelier@example.com.</p>\n<h2 id=\"cookies\">Cookies</h2><p>The site uses cookies that remember your bag, your language and your light or dark choice. Measurement cookies are set only if you allow them.</p>"
   },
   {
