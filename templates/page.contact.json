@@ -9,7 +9,6 @@
     "contact": {
       "type": "contact-form",
       "settings": {
-        "houses": "Paris, Milan, Dubai, Shanghai",
         "phone": "+33 1 99 00 00 00",
         "address": "14 rue de Grenelle, 75007 Paris"
       },

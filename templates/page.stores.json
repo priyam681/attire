@@ -51,9 +51,7 @@
     },
     "contact": {
       "type": "contact-form",
-      "settings": {
-        "houses": "Paris, Milan, Dubai, Shanghai"
-      }
+      "settings": {}
     }
   },
   "order": [
