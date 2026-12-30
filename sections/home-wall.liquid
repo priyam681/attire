@@ -3,7 +3,10 @@
 {%- for block in section.blocks -%}
   {%- if block.settings.product != blank -%}{%- assign picked = picked | plus: 1 -%}{%- endif -%}
 {%- endfor -%}
-<div class="wall" data-wall data-look-label="{% render 'tx', v: settings.label_look, e: true %}">
+<div class="wall" data-wall
+  data-autoplay="{{ section.settings.autoplay }}" data-direction="{{ section.settings.direction }}" data-speed="{{ section.settings.speed }}" data-mobile-speed="{{ section.settings.mobile_speed }}"
+  data-pause-hover="{{ section.settings.pause_hover }}" data-zoom="{{ section.settings.hover_zoom }}" data-drag="{{ section.settings.drag_speed }}" data-scroll-speed="{{ section.settings.scroll_speed }}" data-open-time="{{ section.settings.open_time }}"
+  data-look-label="{% render 'tx', v: settings.label_look, e: true %}">
   {%- if picked > 0 -%}
     {%- for block in section.blocks -%}
       {%- if block.settings.product != blank -%}{% render 'wall-item', p: block.settings.product %}{%- endif -%}
@@ -81,6 +84,105 @@
    "id": "empty",
    "label": "Message when there are no looks",
    "default": "Import the products and create a collection with the handle “looks” to fill this wall."
+  },
+  {
+   "type": "header",
+   "content": "Animation"
+  },
+  {
+   "type": "checkbox",
+   "id": "autoplay",
+   "label": "Move automatically",
+   "default": true
+  },
+  {
+   "type": "select",
+   "id": "direction",
+   "label": "Direction",
+   "default": "left",
+   "options": [
+    {
+     "value": "left",
+     "label": "Right to left"
+    },
+    {
+     "value": "right",
+     "label": "Left to right"
+    },
+    {
+     "value": "alternate",
+     "label": "Alternate rows"
+    }
+   ]
+  },
+  {
+   "type": "range",
+   "id": "speed",
+   "label": "Animation speed",
+   "min": 5,
+   "max": 150,
+   "step": 5,
+   "unit": "px",
+   "default": 15,
+   "info": "Pixels per second. Higher is faster."
+  },
+  {
+   "type": "range",
+   "id": "mobile_speed",
+   "label": "Speed on mobile",
+   "min": 0,
+   "max": 200,
+   "step": 10,
+   "unit": "%",
+   "default": 100,
+   "info": "Compared with the speed above. 0 stops it on mobile."
+  },
+  {
+   "type": "checkbox",
+   "id": "pause_hover",
+   "label": "Pause when the mouse is over a look",
+   "default": true
+  },
+  {
+   "type": "range",
+   "id": "hover_zoom",
+   "label": "Zoom on mouse over",
+   "min": 0,
+   "max": 30,
+   "step": 2,
+   "unit": "%",
+   "default": 10
+  },
+  {
+   "type": "range",
+   "id": "drag_speed",
+   "label": "Drag speed",
+   "min": 50,
+   "max": 300,
+   "step": 10,
+   "unit": "%",
+   "default": 120
+  },
+  {
+   "type": "range",
+   "id": "scroll_speed",
+   "label": "Scroll speed",
+   "min": 30,
+   "max": 300,
+   "step": 10,
+   "unit": "%",
+   "default": 100
+  },
+  {
+   "type": "range",
+   "id": "open_time",
+   "label": "Look opening animation time",
+   "min": 0,
+   "max": 2000,
+   "step": 100,
+   "unit": "ms",
+   "default": 1100,
+   "info": "Higher is slower. 0 opens instantly."
   },
   {
    "type": "header",

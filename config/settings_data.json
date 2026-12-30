@@ -15,10 +15,7 @@
         "settings": {
           "menu": "main-menu",
           "logo_text": "Attire",
-          "show_language": true,
-          "menu_label": "Menu",
-          "search_label": "Search",
-          "bag_label": "Bag"
+          "show_language": true
         }
       },
       "footer": {

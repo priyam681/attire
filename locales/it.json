@@ -49,6 +49,7 @@
     "in-this-story": "In questo articolo",
     "notes-from-the-workroom-the-mill-and-the-cities-we-keep-stores-in": "Appunti dal laboratorio, dal lanificio e dalle città dei nostri negozi.",
     "your-bag": "La tua borsa",
+    "view-bag": "Vedi la borsa",
     "your-bag-is-empty": "La tua borsa è vuota.",
     "size": "Taglia",
     "remove": "Rimuovi",
@@ -119,6 +120,21 @@
     "tuesday-to-saturday-11-to-19": "Da martedì a sabato, 11–19",
     "monday-to-saturday-10-to-19": "Da lunedì a sabato, 10–19",
     "every-day-10-to-22": "Tutti i giorni, 10–22",
-    "every-day-11-to-21": "Tutti i giorni, 11–21"
+    "every-day-11-to-21": "Tutti i giorni, 11–21",
+    "email-us": "Scriveteci",
+    "call-us": "Chiamateci",
+    "reply-time": "Tempi di risposta",
+    "within-one-working-day": "Entro un giorno lavorativo",
+    "good-to-know": "Buono a sapersi",
+    "how-do-i-book-a-fitting": "Come si prenota una prova?",
+    "choose-a-fitting-above-and-tell-us-which-house-and-which-days-suit-you-every-fit": "Scegliete la prova qui sopra e diteci quale maison e quali giorni preferite. Ogni prova è privata e dura circa un’ora.",
+    "can-i-return-a-piece": "Posso rendere un capo?",
+    "yes-any-piece-can-be-returned-within-thirty-days-of-delivery-unworn-and-with-its": "Sì. Ogni capo può essere reso entro trenta giorni dalla consegna, non indossato e con le etichette. Lo ritiriamo gratuitamente a domicilio.",
+    "when-will-my-refund-arrive": "Quando arriva il rimborso?",
+    "within-ten-working-days-of-the-piece-arriving-at-the-atelier-to-your-original-pa": "Entro dieci giorni lavorativi dall’arrivo del capo in atelier, sul metodo di pagamento originale.",
+    "phone-optional": "Telefono (facoltativo)",
+    "order-number-optional": "Numero d’ordine (facoltativo)",
+    "we-use-these-details-only-to-answer-you": "Usiamo questi dati solo per rispondervi.",
+    "privacy-policy": "Informativa sulla privacy"
   }
 }

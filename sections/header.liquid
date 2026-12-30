@@ -1,6 +1,6 @@
 {% render 'section-colors', section: section %}
 <header class="header">
-  <button class="header__menu" data-menu aria-label="{% render 'tx', v: section.settings.menu_label, e: true %}"><i></i>{% render 'tx', v: section.settings.menu_label %}</button>
+  <button class="header__menu" data-menu aria-label="{% render 'tx', v: 'Menu', e: true %}"><i></i>{% render 'tx', v: 'Menu' %}</button>
   <nav class="header__nav">
     {%- for link in linklists[section.settings.menu].links -%}<a href="{{ link.url }}"{% if link.active or link.child_active %} aria-current="page"{% endif %}>{{ link.title }}</a>{%- endfor -%}
   </nav>
@@ -9,7 +9,7 @@
     {%- else -%}{{ section.settings.logo_text }}{%- endif -%}
   </a>
   <div class="header__tools">
-    <button class="header__icon" data-open="search-drawer" aria-label="{% capture search_text %}{% render 'tx', v: section.settings.search_label %}{% endcapture %}{{ search_text | strip }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+    <button class="header__icon" data-open="search-drawer" aria-label="{% capture search_text %}{% render 'tx', v: 'Search' %}{% endcapture %}{{ search_text | strip }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
     {%- if section.settings.show_language -%}
     {%- form 'localization', class: 'lang hide-m' -%}
       <details>
@@ -27,7 +27,7 @@
     {%- if shop.customer_accounts_enabled -%}
     <a class="header__icon" href="{{ routes.account_url }}" aria-label="{% render 'tx', v: 'Account', e: true %}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></a>
     {%- endif -%}
-    <a class="header__icon" href="{{ routes.cart_url }}" data-open="cart-drawer" aria-label="{% capture bag_text %}{% render 'tx', v: section.settings.bag_label %}{% endcapture %}{{ bag_text | strip }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg> <b class="count{% if cart.item_count > 0 %} count--on{% endif %}" data-count>{{ cart.item_count }}</b></a>
+    <a class="header__icon" href="{{ routes.cart_url }}"{% unless settings.cart_type == 'page' %} data-open="cart-drawer"{% endunless %} aria-label="{% capture bag_text %}{% render 'tx', v: 'Bag' %}{% endcapture %}{{ bag_text | strip }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg> <b class="count{% if cart.item_count > 0 %} count--on{% endif %}" data-count>{{ cart.item_count }}</b></a>
   </div>
 </header>
 {% schema %}
@@ -58,28 +58,6 @@
    "label": "Show language switcher",
    "info": "Add more languages in Settings → Languages",
    "default": true
-  },
-  {
-   "type": "header",
-   "content": "Labels"
-  },
-  {
-   "type": "text",
-   "id": "menu_label",
-   "label": "Menu button",
-   "default": "Menu"
-  },
-  {
-   "type": "text",
-   "id": "search_label",
-   "label": "Search button",
-   "default": "Search"
-  },
-  {
-   "type": "text",
-   "id": "bag_label",
-   "label": "Bag link",
-   "default": "Bag"
   },
   {
    "type": "header",

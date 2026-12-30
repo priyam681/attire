@@ -14,7 +14,7 @@
    |---|---|---|---|
    | Collection | `collection` | Product type is not equal to `Look` | Default collection |
    | Looks | `looks` | Product type is equal to `Look` | `looks` |
-5. **Online Store → Pages**, create `Atelier` (template `atelier`), `Stores` (template `stores`), `Legal` (template `legal`).
+5. **Online Store → Pages**, create `Atelier` (template `atelier`), `Stores` (template `stores`), `Legal` (template `legal`), `Contact` (template `contact`), `About us` (template `about`), `Privacy policy` (template `privacy`), `Shop policy` (template `policy`). Leave their content empty: Contact and About us are edited in the theme editor, and the Privacy and Shop policy text shows until you write your own. The policy text is placeholder copy, so replace it before selling.
 6. **Online Store → Blog posts**, create a blog with the handle `journal`, then one post per file in `store-data/journal/`. The comment at the top of each file gives title, handle, excerpt, date, tags and image. Paste the rest in the editor's HTML view. Keep the tags as written: they link the products under "In this story".
 7. **Content → Menus:** header links come from `main-menu` (Collection, Looks, Atelier, Journal); footer links from `footer` (Collection, Looks, Atelier, Stores, Legal, Journal). Collection page category tabs come from `category-tabs`, one link per tag, such as Collection filtered by `outerwear`.
 
@@ -40,6 +40,9 @@ Filters come from Shopify: install the **Search & Discovery** app and choose the
 
 ## Home page products
 Theme editor → Home page → Look wall → **Add block → Product**, one per item, in the order you want. With no products picked, the wall shows the chosen collection, or all looks. Cut-out photos on a transparent background look best.
+
+## Home page animation
+Theme editor → Home page → Look wall → **Animation**: automatic movement on/off, direction (right to left, left to right, alternate rows), speed (desktop and mobile), pause on mouse over, zoom, drag speed, scroll speed and look opening time.
 
 ## Reusable sections
 On any page except the home page: **Add section**, then add blocks inside it.

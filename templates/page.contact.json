@@ -1,0 +1,50 @@
+{
+  "sections": {
+    "heading": {
+      "type": "page-heading",
+      "settings": {
+        "intro": "Questions about an order, a fitting or an alteration: write to us and a person will answer."
+      }
+    },
+    "contact": {
+      "type": "contact-form",
+      "settings": {
+        "houses": "",
+        "phone": "+33 1 99 00 00 00",
+        "address": "14 rue de Grenelle, 75007 Paris"
+      },
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "How do I book a fitting?",
+            "answer": "Choose A fitting above and tell us which house and which days suit you. Every fitting is private and takes about an hour."
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "Can I return a piece?",
+            "answer": "Yes. Any piece can be returned within thirty days of delivery, unworn and with its labels. We collect it from your door at no cost."
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "When will my refund arrive?",
+            "answer": "Within ten working days of the piece arriving at the atelier, to your original payment method."
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3"
+      ]
+    }
+  },
+  "order": [
+    "heading",
+    "contact"
+  ]
+}

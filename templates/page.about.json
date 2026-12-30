@@ -1,0 +1,138 @@
+{
+  "sections": {
+    "heading": {
+      "type": "page-heading",
+      "settings": {
+        "intro": "Attire makes a small number of pieces, cut and finished by hand in one workroom in Biella."
+      }
+    },
+    "hero": {
+      "type": "image-gallery",
+      "blocks": {
+        "b0": {
+          "type": "image",
+          "settings": {
+            "fallback": "atelier-1.jpg",
+            "alt": "The workroom"
+          }
+        }
+      },
+      "block_order": [
+        "b0"
+      ],
+      "settings": {
+        "columns": "1"
+      }
+    },
+    "story": {
+      "type": "image-with-text",
+      "settings": {
+        "fallback": "atelier-2.jpg",
+        "alt": "Cloth being cut"
+      },
+      "blocks": {
+        "b0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Where we come from",
+            "size": "h2"
+          }
+        },
+        "b1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The workroom sits above the river Cervo, twenty minutes from the mill that weaves our cloth. The mill has woven for the family since 1952.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b0",
+        "b1"
+      ]
+    },
+    "values": {
+      "type": "rich-content",
+      "blocks": {
+        "b0": {
+          "type": "heading",
+          "settings": {
+            "heading": "How we work",
+            "size": "h2"
+          }
+        },
+        "b1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Few pieces",
+            "size": "h3"
+          }
+        },
+        "b2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Pieces are made in small numbers, so that each one can be finished properly.</p>"
+          }
+        },
+        "b3": {
+          "type": "heading",
+          "settings": {
+            "heading": "By hand",
+            "size": "h3"
+          }
+        },
+        "b4": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Nothing is lined to hide the work, and nothing is glued.</p>"
+          }
+        },
+        "b5": {
+          "type": "heading",
+          "settings": {
+            "heading": "Kept for years",
+            "size": "h3"
+          }
+        },
+        "b6": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We would rather alter a coat than replace it.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6"
+      ]
+    },
+    "closing": {
+      "type": "rich-content",
+      "blocks": {
+        "b0": {
+          "type": "button",
+          "settings": {
+            "label": "See the collection"
+          }
+        }
+      },
+      "block_order": [
+        "b0"
+      ],
+      "settings": {
+        "center": true
+      }
+    }
+  },
+  "order": [
+    "heading",
+    "hero",
+    "story",
+    "values",
+    "closing"
+  ]
+}

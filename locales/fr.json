@@ -49,6 +49,7 @@
     "in-this-story": "Dans cet article",
     "notes-from-the-workroom-the-mill-and-the-cities-we-keep-stores-in": "Notes de l’atelier, de la filature et des villes de nos boutiques.",
     "your-bag": "Votre panier",
+    "view-bag": "Voir le panier",
     "your-bag-is-empty": "Votre panier est vide.",
     "size": "Taille",
     "remove": "Retirer",
@@ -119,6 +120,21 @@
     "tuesday-to-saturday-11-to-19": "Du mardi au samedi, 11 h – 19 h",
     "monday-to-saturday-10-to-19": "Du lundi au samedi, 10 h – 19 h",
     "every-day-10-to-22": "Tous les jours, 10 h – 22 h",
-    "every-day-11-to-21": "Tous les jours, 11 h – 21 h"
+    "every-day-11-to-21": "Tous les jours, 11 h – 21 h",
+    "email-us": "Écrivez-nous",
+    "call-us": "Appelez-nous",
+    "reply-time": "Délai de réponse",
+    "within-one-working-day": "Sous un jour ouvré",
+    "good-to-know": "Bon à savoir",
+    "how-do-i-book-a-fitting": "Comment réserver un essayage ?",
+    "choose-a-fitting-above-and-tell-us-which-house-and-which-days-suit-you-every-fit": "Choisissez l’essayage ci-dessus et indiquez la maison et les jours qui vous conviennent. Chaque essayage est privé et dure environ une heure.",
+    "can-i-return-a-piece": "Puis-je retourner une pièce ?",
+    "yes-any-piece-can-be-returned-within-thirty-days-of-delivery-unworn-and-with-its": "Oui. Toute pièce peut être retournée dans les trente jours suivant la livraison, non portée et avec ses étiquettes. Nous la récupérons gratuitement à votre porte.",
+    "when-will-my-refund-arrive": "Quand serai-je remboursé ?",
+    "within-ten-working-days-of-the-piece-arriving-at-the-atelier-to-your-original-pa": "Dans les dix jours ouvrés suivant l’arrivée de la pièce à l’atelier, sur votre moyen de paiement d’origine.",
+    "phone-optional": "Téléphone (facultatif)",
+    "order-number-optional": "Numéro de commande (facultatif)",
+    "we-use-these-details-only-to-answer-you": "Nous utilisons ces informations uniquement pour vous répondre.",
+    "privacy-policy": "Politique de confidentialité"
   }
 }

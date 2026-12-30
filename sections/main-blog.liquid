@@ -5,6 +5,8 @@
   {%- if first -%}
     <a class="wide" style="display:block" href="{{ first.url }}">{{ first.image | image_url: width: 2000 | image_tag: alt: first.title }}
       <p class="serif italic big">{{ first.title }}</p><p class="muted">{{ first.excerpt_or_content | strip_html | truncate: 160 }}</p></a>
+  {%- else -%}
+    <div class="prose prose--center"><p class="muted">{% render 'tx', v: section.settings.empty %}</p></div>
   {%- endif -%}
   <div class="grid">
     {%- for article in blog.articles offset: 1 -%}
@@ -26,6 +28,12 @@
    "id": "intro",
    "label": "Intro",
    "default": "Notes from the workroom, the mill and the cities we keep stores in."
+  },
+  {
+   "type": "text",
+   "id": "empty",
+   "label": "Text when there are no articles",
+   "default": "No articles yet."
   },
   {
    "type": "header",

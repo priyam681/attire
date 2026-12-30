@@ -49,6 +49,7 @@
     "in-this-story": "इस कहानी में",
     "notes-from-the-workroom-the-mill-and-the-cities-we-keep-stores-in": "वर्करूम, मिल और हमारे स्टोर वाले शहरों से नोट्स।",
     "your-bag": "आपका बैग",
+    "view-bag": "बैग देखें",
     "your-bag-is-empty": "आपका बैग खाली है।",
     "size": "साइज़",
     "remove": "हटाएँ",
@@ -119,6 +120,21 @@
     "tuesday-to-saturday-11-to-19": "मंगलवार से शनिवार, 11 से 19",
     "monday-to-saturday-10-to-19": "सोमवार से शनिवार, 10 से 19",
     "every-day-10-to-22": "हर दिन, 10 से 22",
-    "every-day-11-to-21": "हर दिन, 11 से 21"
+    "every-day-11-to-21": "हर दिन, 11 से 21",
+    "email-us": "हमें ईमेल करें",
+    "call-us": "हमें कॉल करें",
+    "reply-time": "जवाब का समय",
+    "within-one-working-day": "एक कार्य दिवस के भीतर",
+    "good-to-know": "जानने योग्य बातें",
+    "how-do-i-book-a-fitting": "फ़िटिंग कैसे बुक करें?",
+    "choose-a-fitting-above-and-tell-us-which-house-and-which-days-suit-you-every-fit": "ऊपर फ़िटिंग चुनें और बताएँ कि आपके लिए कौन सा हाउस और कौन से दिन ठीक हैं। हर फ़िटिंग निजी होती है और लगभग एक घंटा लेती है।",
+    "can-i-return-a-piece": "क्या मैं कोई पीस लौटा सकता/सकती हूँ?",
+    "yes-any-piece-can-be-returned-within-thirty-days-of-delivery-unworn-and-with-its": "हाँ। डिलीवरी के तीस दिनों के भीतर कोई भी पीस लौटाया जा सकता है, बिना पहना हुआ और लेबल सहित। हम इसे आपके दरवाज़े से मुफ़्त ले जाते हैं।",
+    "when-will-my-refund-arrive": "मेरा रिफ़ंड कब आएगा?",
+    "within-ten-working-days-of-the-piece-arriving-at-the-atelier-to-your-original-pa": "पीस के अटेलिए पहुँचने के दस कार्य दिवसों के भीतर, आपके मूल भुगतान माध्यम में।",
+    "phone-optional": "फ़ोन (वैकल्पिक)",
+    "order-number-optional": "ऑर्डर नंबर (वैकल्पिक)",
+    "we-use-these-details-only-to-answer-you": "हम इन जानकारियों का उपयोग केवल आपको जवाब देने के लिए करते हैं।",
+    "privacy-policy": "गोपनीयता नीति"
   }
 }

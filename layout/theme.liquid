@@ -28,7 +28,7 @@
   {% capture t_size %}{% render 'tx', v: settings.error_choose_size %}{% endcapture %}
   {% capture t_sold %}{% render 'tx', v: settings.error_sold_out %}{% endcapture %}
   {% capture t_bag %}{% render 'tx', v: settings.error_bag %}{% endcapture %}
-  <script>window.routes={add:'{{ routes.cart_add_url }}.js',change:'{{ routes.cart_change_url }}.js',root:'{{ routes.root_url | remove_last: "/" }}/',predictive:'{{ routes.predictive_search_url }}'};window.strings={looks:{{ t_looks | json }},chooseSize:{{ t_size | json }},soldOut:{{ t_sold | json }},bagError:{{ t_bag | json }}};</script>
+  <script>window.routes={cart:'{{ routes.cart_url }}',cartPage:{% if settings.cart_type == 'page' %}true{% else %}false{% endif %},add:'{{ routes.cart_add_url }}.js',change:'{{ routes.cart_change_url }}.js',root:'{{ routes.root_url | remove_last: "/" }}/',predictive:'{{ routes.predictive_search_url }}'};window.strings={looks:{{ t_looks | json }},chooseSize:{{ t_size | json }},soldOut:{{ t_sold | json }},bagError:{{ t_bag | json }}};</script>
   <script src="{{ 'theme.js' | asset_url }}" defer></script>
 </body>
 </html>

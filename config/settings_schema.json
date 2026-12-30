@@ -686,6 +686,22 @@
     ]
   },
   {
+    "name": "Cart",
+    "settings": [
+      {
+        "type": "select",
+        "id": "cart_type",
+        "label": "Cart type",
+        "options": [
+          { "value": "drawer", "label": "Drawer" },
+          { "value": "page", "label": "Cart page" }
+        ],
+        "default": "drawer",
+        "info": "What the bag icon and Add to bag open."
+      }
+    ]
+  },
+  {
     "name": "General labels",
     "settings": [
       {

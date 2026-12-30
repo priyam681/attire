@@ -19,9 +19,12 @@ async function refreshCart(){
 async function cartPost(url,body){
   const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)});
   if(!r.ok){const e=await r.json().catch(()=>({}));alert(e.description||window.strings.bagError);}
-  await refreshCart();return r.ok;
+  await refreshCart();
+  /* the cart page is drawn by the server, so load it again after a change in the drawer */
+  if(r.ok&&$('[data-cart-page]'))location.reload();
+  return r.ok;
 }
-const addItems=async ids=>{if(await cartPost(window.routes.add,{items:ids.map(id=>({id:+id,quantity:1}))}))openDrawer('cart-drawer')};
+const addItems=async ids=>{if(await cartPost(window.routes.add,{items:ids.map(id=>({id:+id,quantity:1}))})){if(window.routes.cartPage)location.href=window.routes.cart;else openDrawer('cart-drawer')}};
 
 document.addEventListener('click',async e=>{
   const t=e.target.closest('button,a,[data-close]');if(!t)return;
@@ -83,3 +86,9 @@ $('#search-drawer input').addEventListener('input',e=>{
 const closeLang=t=>$$('.lang details[open]').forEach(d=>{if(!d.contains(t))d.open=false});
 document.addEventListener('click',e=>closeLang(e.target));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLang(null)});
+/* the header changes its look once the page is scrolled */
+const headSection=$('.header')?.closest('.shopify-section');
+if(headSection){
+  const mark=()=>headSection.classList.toggle('is-scrolled',scrollY>0);
+  addEventListener('scroll',mark,{passive:true});mark();
+}

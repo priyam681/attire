@@ -11,14 +11,19 @@
           <a href="{{ item.url }}" class="thumb">{{ item.image | image_url: width: 160 | image_tag: alt: item.title }}</a>
           <div><p class="serif">{{ item.product.title }}</p>
             {%- unless item.product.has_only_default_variant %}<small class="muted">{% render 'tx', v: section.settings.size_label %} {{ item.variant.title }}</small>{% endunless -%}
-            <div class="qty"><button data-qty="{{ item.quantity | minus: 1 }}" data-key="{{ item.key }}">−</button><span>{{ item.quantity }}</span><button data-qty="{{ item.quantity | plus: 1 }}" data-key="{{ item.key }}">+</button><button data-qty="0" data-key="{{ item.key }}" class="muted">{% render 'tx', v: section.settings.remove %}</button></div>
+            <div class="qty"><div class="stepper"><button data-qty="{{ item.quantity | minus: 1 }}" data-key="{{ item.key }}">−</button><span>{{ item.quantity }}</span><button data-qty="{{ item.quantity | plus: 1 }}" data-key="{{ item.key }}">+</button></div><button data-qty="0" data-key="{{ item.key }}" class="qty__remove muted">{% render 'tx', v: section.settings.remove %}</button></div>
           </div>
           <span>{{ item.final_line_price | money_without_trailing_zeros }}</span>
         </div>
       {%- endfor -%}
     </div>
-    <div class="total"><span>{% render 'tx', v: section.settings.total %}</span><span>{{ cart.total_price | money_without_trailing_zeros }}</span></div>
-    <form action="{{ routes.cart_url }}" method="post"><button class="btn" name="checkout"><span>{% render 'tx', v: section.settings.checkout %}</span><span>→</span></button></form>
+    <div class="drawer__foot">
+      <div class="total"><span>{% render 'tx', v: section.settings.total %}</span><span>{{ cart.total_price | money_without_trailing_zeros }}</span></div>
+      <form action="{{ routes.cart_url }}" method="post"><button class="btn" name="checkout"><span>{% render 'tx', v: section.settings.checkout %}</span><span>→</span></button></form>
+      {%- if section.settings.view_cart != blank %}
+      <a class="btn btn--line drawer__view" href="{{ routes.cart_url }}">{% render 'tx', v: section.settings.view_cart %}</a>
+      {%- endif %}
+    </div>
   {%- endif -%}
 </aside>
 {% schema %}
@@ -66,6 +71,13 @@
    "id": "checkout",
    "label": "Checkout button",
    "default": "Checkout"
+  },
+  {
+   "type": "text",
+   "id": "view_cart",
+   "label": "Cart page button",
+   "default": "View bag",
+   "info": "Leave empty to hide the button."
   },
   {
    "type": "header",

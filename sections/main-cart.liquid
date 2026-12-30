@@ -1,19 +1,33 @@
 {% render 'section-colors', section: section %}
-<div class="head"><h1>{% render 'tx', v: section.settings.title %}</h1></div>
-<div class="prose">
-  {%- if cart.item_count == 0 -%}<p>{% render 'tx', v: section.settings.empty %}</p><a class="btn btn--line btn--auto" href="{{ routes.collections_url }}/collection">{% render 'tx', v: section.settings.empty_button %}</a>
+<div class="cart" data-cart-page>
+  <div class="cart__head"><h1>{% render 'tx', v: section.settings.title %}</h1>{% if cart.item_count > 0 %}<span class="muted">({{ cart.item_count }})</span>{% endif %}</div>
+  {%- if cart.item_count == 0 -%}
+    <div class="cart__empty"><p class="muted">{% render 'tx', v: section.settings.empty %}</p><a class="btn btn--line btn--auto" href="{{ routes.collections_url }}/collection">{% render 'tx', v: section.settings.empty_button %}</a></div>
   {%- else -%}
-    <form action="{{ routes.cart_url }}" method="post">
-      {%- for item in cart.items -%}
-        <div class="line"><a class="thumb" href="{{ item.url }}">{{ item.image | image_url: width: 160 | image_tag }}</a>
-          <div><p class="serif">{{ item.product.title }}</p><small class="muted">{{ item.variant.title | remove: 'Default Title' }}</small><br>
-          <input type="number" name="updates[]" value="{{ item.quantity }}" min="0" style="width:60px;border-bottom:1px solid var(--line)" aria-label="{% render 'tx', v: section.settings.quantity, e: true %}"></div>
-          <span>{{ item.final_line_price | money_without_trailing_zeros }}</span></div>
-      {%- endfor -%}
-      <p class="total">{% render 'tx', v: section.settings.total %} <span>{{ cart.total_price | money_without_trailing_zeros }}</span></p>
-      <button class="btn btn--line" name="update" style="margin-bottom:8px"><span>{% render 'tx', v: section.settings.update %}</span></button>
-      <button class="btn" name="checkout"><span>{% render 'tx', v: section.settings.checkout %}</span><span>→</span></button>
-    </form>
+    <div class="cart__body">
+      <div class="cart__lines">
+        {%- for item in cart.items -%}
+          {%- assign change = routes.cart_change_url | append: '?id=' | append: item.key | append: '&quantity=' -%}
+          <div class="line">
+            <a class="thumb" href="{{ item.url }}">{{ item.image | image_url: width: 300 | image_tag: alt: item.title }}</a>
+            <div class="cart__info">
+              <a class="serif" href="{{ item.url }}">{{ item.product.title }}</a>
+              {%- unless item.product.has_only_default_variant %}<small class="muted">{% render 'tx', v: section.settings.size_label %} {{ item.variant.title }}</small>{% endunless -%}
+              <div class="qty">
+                <div class="stepper" role="group" aria-label="{% render 'tx', v: section.settings.quantity, e: true %}"><a href="{{ change }}{{ item.quantity | minus: 1 }}">−</a><span>{{ item.quantity }}</span><a href="{{ change }}{{ item.quantity | plus: 1 }}">+</a></div>
+                <a class="qty__remove muted" href="{{ item.url_to_remove }}">{% render 'tx', v: section.settings.remove %}</a>
+              </div>
+            </div>
+            <span class="cart__price">{{ item.final_line_price | money_without_trailing_zeros }}</span>
+          </div>
+        {%- endfor -%}
+      </div>
+      <form class="cart__summary" action="{{ routes.cart_url }}" method="post">
+        <p class="total"><span>{% render 'tx', v: section.settings.total %}</span><span>{{ cart.total_price | money_without_trailing_zeros }}</span></p>
+        <button class="btn" name="checkout"><span>{% render 'tx', v: section.settings.checkout %}</span><span>→</span></button>
+        <a class="cart__more" href="{{ routes.collections_url }}/collection">{% render 'tx', v: section.settings.empty_button %}</a>
+      </form>
+    </div>
   {%- endif -%}
 </div>
 {% schema %}
@@ -46,15 +60,21 @@
   },
   {
    "type": "text",
-   "id": "total",
-   "label": "Total",
-   "default": "Total"
+   "id": "size_label",
+   "label": "Size",
+   "default": "Size"
   },
   {
    "type": "text",
-   "id": "update",
-   "label": "Update button",
-   "default": "Update bag"
+   "id": "remove",
+   "label": "Remove",
+   "default": "Remove"
+  },
+  {
+   "type": "text",
+   "id": "total",
+   "label": "Total",
+   "default": "Total"
   },
   {
    "type": "text",

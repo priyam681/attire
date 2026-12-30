@@ -49,6 +49,7 @@
     "in-this-story": "In this story",
     "notes-from-the-workroom-the-mill-and-the-cities-we-keep-stores-in": "Notes from the workroom, the mill and the cities we keep stores in.",
     "your-bag": "Your bag",
+    "view-bag": "View bag",
     "your-bag-is-empty": "Your bag is empty.",
     "size": "Size",
     "remove": "Remove",
@@ -119,6 +120,21 @@
     "tuesday-to-saturday-11-to-19": "Tuesday to Saturday, 11 to 19",
     "monday-to-saturday-10-to-19": "Monday to Saturday, 10 to 19",
     "every-day-10-to-22": "Every day, 10 to 22",
-    "every-day-11-to-21": "Every day, 11 to 21"
+    "every-day-11-to-21": "Every day, 11 to 21",
+    "email-us": "Email us",
+    "call-us": "Call us",
+    "reply-time": "Reply time",
+    "within-one-working-day": "Within one working day",
+    "good-to-know": "Good to know",
+    "how-do-i-book-a-fitting": "How do I book a fitting?",
+    "choose-a-fitting-above-and-tell-us-which-house-and-which-days-suit-you-every-fit": "Choose A fitting above and tell us which house and which days suit you. Every fitting is private and takes about an hour.",
+    "can-i-return-a-piece": "Can I return a piece?",
+    "yes-any-piece-can-be-returned-within-thirty-days-of-delivery-unworn-and-with-its": "Yes. Any piece can be returned within thirty days of delivery, unworn and with its labels. We collect it from your door at no cost.",
+    "when-will-my-refund-arrive": "When will my refund arrive?",
+    "within-ten-working-days-of-the-piece-arriving-at-the-atelier-to-your-original-pa": "Within ten working days of the piece arriving at the atelier, to your original payment method.",
+    "phone-optional": "Phone (optional)",
+    "order-number-optional": "Order number (optional)",
+    "we-use-these-details-only-to-answer-you": "We use these details only to answer you.",
+    "privacy-policy": "Privacy policy"
   }
 }

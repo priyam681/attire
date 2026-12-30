@@ -1,17 +1,55 @@
 {% render 'section-colors', section: section %}
-<div class="two" id="contact">
-  <div><h2 class="italic" style="font-size:calc(44px*var(--heading-scale,1))">{% render 'tx', v: section.settings.contact_heading %}</h2><p class="muted">{% render 'tx', v: section.settings.contact_text %}</p><p><a href="mailto:{{ section.settings.email }}">{{ section.settings.email }}</a></p></div>
-  {% form 'contact', class: 'form' %}
-    {% if form.posted_successfully? %}<p>{% render 'tx', v: section.settings.success %}</p>{% endif %}
-    {{ form.errors | default_errors }}
-    <input name="contact[name]" placeholder="{% render 'tx', v: section.settings.name, e: true %}" aria-label="{% render 'tx', v: section.settings.name, e: true %}" required>
-    <input type="email" name="contact[email]" placeholder="{% render 'tx', v: section.settings.email_field, e: true %}" aria-label="{% render 'tx', v: section.settings.email_field, e: true %}" required>
-    <label>{% render 'tx', v: section.settings.about %}<select name="contact[about]">{% assign options = section.settings.about_options | split: ',' %}{% for o in options %}{% assign opt = o | strip %}<option value="{{ opt }}">{% render 'tx', v: opt %}</option>{% endfor %}</select></label>
+<div class="contact" id="contact">
+  <div class="contact__intro">
+    <h2 class="italic">{% render 'tx', v: section.settings.contact_heading %}</h2>
+    <p class="muted">{% render 'tx', v: section.settings.contact_text %}</p>
+    <dl class="contact__details">
+      {%- if section.settings.email != blank -%}<div><dt>{% render 'tx', v: section.settings.email_label %}</dt><dd><a href="mailto:{{ section.settings.email }}">{{ section.settings.email }}</a></dd></div>{%- endif -%}
+      {%- if section.settings.phone != blank -%}<div><dt>{% render 'tx', v: section.settings.phone_label %}</dt><dd><a href="tel:{{ section.settings.phone | remove: ' ' }}">{{ section.settings.phone }}</a></dd></div>{%- endif -%}
+      {%- if section.settings.address != blank -%}<div><dt>{% render 'tx', v: section.settings.address_label %}</dt><dd><a href="https://maps.google.com/?q={{ section.settings.address | url_encode }}" target="_blank" rel="noopener">{{ section.settings.address }}</a></dd></div>{%- endif -%}
+      {%- if section.settings.reply_value != blank -%}<div><dt>{% render 'tx', v: section.settings.reply_label %}</dt><dd>{% render 'tx', v: section.settings.reply_value %}</dd></div>{%- endif -%}
+    </dl>
+  </div>
+  {% form 'contact', class: 'form contact__form' %}
+    {% if form.posted_successfully? %}<p class="contact__success" role="status">{% render 'tx', v: section.settings.success %}</p>{% endif %}
+    {%- if form.errors -%}<div class="error" role="alert">{{ form.errors | default_errors }}</div>{%- endif -%}
+    <fieldset class="contact__topics">
+      <legend>{% render 'tx', v: section.settings.about %}</legend>
+      {%- assign options = section.settings.about_options | split: ',' -%}
+      {%- for o in options -%}{%- assign opt = o | strip -%}
+        <label><input type="radio" name="contact[about]" value="{{ opt | escape }}"{% if forloop.first %} checked{% endif %}><span>{% render 'tx', v: opt %}</span></label>
+      {%- endfor -%}
+    </fieldset>
+    <div class="contact__pair">
+      <label>{% render 'tx', v: section.settings.name %}<input name="contact[name]" autocomplete="name" value="{{ form.name | default: customer.name | escape }}" required></label>
+      <label>{% render 'tx', v: section.settings.email_field %}<input type="email" name="contact[email]" autocomplete="email" value="{{ form.email | default: customer.email | escape }}" required></label>
+    </div>
+    <div class="contact__pair">
+      <label>{% render 'tx', v: section.settings.phone_field %}<input type="tel" name="contact[phone]" autocomplete="tel" value="{{ form.phone | default: customer.phone | escape }}"></label>
+      <label>{% render 'tx', v: section.settings.order_field %}<input name="contact[order_number]"></label>
+    </div>
+    {%- if section.settings.houses != blank -%}
     <label>{% render 'tx', v: section.settings.house %}<select name="contact[house]">{% assign houses = section.settings.houses | split: ',' %}{% for h in houses %}<option>{{ h | strip }}</option>{% endfor %}</select></label>
-    <textarea name="contact[body]" rows="4" placeholder="{% render 'tx', v: section.settings.message, e: true %}" aria-label="{% render 'tx', v: section.settings.message, e: true %}"></textarea>
+    {%- endif -%}
+    <label>{% render 'tx', v: section.settings.message %}<textarea name="contact[body]" rows="5" required>{{ form.body }}</textarea></label>
     <button class="btn"><span>{% render 'tx', v: section.settings.send %}</span><span>→</span></button>
+    {%- assign privacy_url = section.settings.privacy_url | default: pages['privacy-policy'].url | default: shop.privacy_policy.url -%}
+    {%- if privacy_url != blank and section.settings.privacy_note != blank -%}
+    <p class="contact__note muted">{% render 'tx', v: section.settings.privacy_note %} <a href="{{ privacy_url }}">{% render 'tx', v: section.settings.privacy_link %}</a></p>
+    {%- endif -%}
   {% endform %}
 </div>
+{%- assign faq_blocks = section.blocks | where: 'type', 'question' -%}
+{%- if faq_blocks.size > 0 -%}
+<div class="contact__faq">
+  <h2 class="italic">{% render 'tx', v: section.settings.faq_heading %}</h2>
+  <div>
+    {%- for block in faq_blocks -%}
+      <details {{ block.shopify_attributes }}><summary>{% render 'tx', v: block.settings.question %}</summary><p class="muted">{% render 'tx', v: block.settings.answer %}</p></details>
+    {%- endfor -%}
+  </div>
+</div>
+{%- endif -%}
 {% schema %}
 {
  "name": "Contact form",
@@ -21,6 +59,10 @@
   ]
  },
  "settings": [
+  {
+   "type": "header",
+   "content": "Introduction"
+  },
   {
    "type": "text",
    "id": "contact_heading",
@@ -34,10 +76,58 @@
    "default": "We answer within one working day, in English, French, Spanish, Russian, Chinese or Arabic."
   },
   {
+   "type": "header",
+   "content": "Contact details"
+  },
+  {
    "type": "text",
    "id": "email",
    "label": "Email",
    "default": "atelier@example.com"
+  },
+  {
+   "type": "text",
+   "id": "email_label",
+   "label": "Email label",
+   "default": "Email us"
+  },
+  {
+   "type": "text",
+   "id": "phone_label",
+   "label": "Phone label",
+   "default": "Call us"
+  },
+  {
+   "type": "text",
+   "id": "phone",
+   "label": "Phone (leave empty to hide)"
+  },
+  {
+   "type": "text",
+   "id": "address_label",
+   "label": "Address label",
+   "default": "Visit us"
+  },
+  {
+   "type": "text",
+   "id": "address",
+   "label": "Address (leave empty to hide)"
+  },
+  {
+   "type": "text",
+   "id": "reply_label",
+   "label": "Reply time label",
+   "default": "Reply time"
+  },
+  {
+   "type": "text",
+   "id": "reply_value",
+   "label": "Reply time",
+   "default": "Within one working day"
+  },
+  {
+   "type": "header",
+   "content": "Form"
   },
   {
    "type": "text",
@@ -50,6 +140,35 @@
    "id": "email_field",
    "label": "Email field",
    "default": "Email"
+  },
+  {
+   "type": "text",
+   "id": "phone_field",
+   "label": "Phone field",
+   "default": "Phone (optional)"
+  },
+  {
+   "type": "text",
+   "id": "order_field",
+   "label": "Order number field",
+   "default": "Order number (optional)"
+  },
+  {
+   "type": "text",
+   "id": "privacy_note",
+   "label": "Privacy note (leave empty to hide)",
+   "default": "We use these details only to answer you."
+  },
+  {
+   "type": "text",
+   "id": "privacy_link",
+   "label": "Privacy link text",
+   "default": "Privacy policy"
+  },
+  {
+   "type": "url",
+   "id": "privacy_url",
+   "label": "Privacy link (empty = Privacy policy page)"
   },
   {
    "type": "text",
@@ -73,6 +192,7 @@
    "type": "text",
    "id": "houses",
    "label": "Store options (comma separated)",
+   "info": "Leave empty to hide the store field",
    "default": "Paris, Milan, Dubai, Shanghai"
   },
   {
@@ -95,6 +215,16 @@
   },
   {
    "type": "header",
+   "content": "Questions (add them as blocks)"
+  },
+  {
+   "type": "text",
+   "id": "faq_heading",
+   "label": "Questions heading",
+   "default": "Good to know"
+  },
+  {
+   "type": "header",
    "content": "Colours (leave empty for theme colours)"
   },
   {
@@ -111,6 +241,26 @@
  "presets": [
   {
    "name": "Contact form"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "question",
+   "name": "Question",
+   "settings": [
+    {
+     "type": "text",
+     "id": "question",
+     "label": "Question",
+     "default": "Question"
+    },
+    {
+     "type": "textarea",
+     "id": "answer",
+     "label": "Answer",
+     "default": "Answer"
+    }
+   ]
   }
  ]
 }

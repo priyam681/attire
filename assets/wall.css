@@ -7,7 +7,7 @@
 .wall__scroll{position:fixed;bottom:28px;right:var(--pad);font-size:12px;color:var(--muted);pointer-events:none}
 @media(max-width:990px){.wall__scroll{display:none}}
 .stepin{position:fixed;inset:0;z-index:10;display:grid;grid-template-columns:340px 1fr 460px;gap:24px;padding:92px 67px 34px 64px}
-.stepin::before{content:'';position:fixed;inset:0;z-index:-1;background:color-mix(in srgb,var(--bg) 75%,transparent);backdrop-filter:blur(18px);animation:stepin-fade .5s ease both}
+.stepin::before{content:'';position:fixed;inset:0;z-index:-1;background:color-mix(in srgb,var(--bg) 75%,transparent);backdrop-filter:blur(18px);animation:stepin-fade calc(.5s*var(--pace,1)) ease both}
 .stepin__text{display:flex;flex-direction:column;justify-content:space-between;padding:40px 16px;grid-column:1}
 .stepin h2{font-size:calc(64px*var(--heading-scale,1));font-style:italic;font-weight:300}
 .stepin [data-nav] em{font-size:18px}
@@ -16,9 +16,9 @@
 .stepin__figure::after{content:'';position:absolute;z-index:-1;left:14%;right:14%;bottom:-13px;height:26px;border-radius:50%;filter:blur(2px);background:radial-gradient(closest-side,#16130f38,#0000)}
 .stepin.flying .stepin__figure{visibility:hidden}
 .stepin__panel{grid-column:3}
-.stepin__text{animation:stepin-left .7s cubic-bezier(.2,.7,.2,1) var(--wait,0ms) both}
-.stepin__panel{animation:stepin-right .7s cubic-bezier(.2,.7,.2,1) var(--wait,0ms) both}
-.stepin.leaving::before,.stepin.leaving .stepin__text,.stepin.leaving .stepin__panel{animation:stepin-fade .45s ease reverse both}
+.stepin__text{animation:stepin-left calc(.7s*var(--pace,1)) cubic-bezier(.2,.7,.2,1) var(--wait,0ms) both}
+.stepin__panel{animation:stepin-right calc(.7s*var(--pace,1)) cubic-bezier(.2,.7,.2,1) var(--wait,0ms) both}
+.stepin.leaving::before,.stepin.leaving .stepin__text,.stepin.leaving .stepin__panel{animation:stepin-fade calc(.45s*var(--pace,1)) ease reverse both}
 .stepin.leaving{pointer-events:none}
 .wall__fly{position:fixed;z-index:15;pointer-events:none;max-width:none;object-fit:contain}
 @keyframes stepin-fade{from{opacity:0}}

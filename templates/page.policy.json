@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "legal": "<p class=\"muted\">Placeholder copy — replace with your own terms before selling.</p>\n<h2 id=\"shipping\">Shipping</h2><p>Prices are shown in euros and include VAT for deliveries within the European Union. Delivery time and cost are shown at checkout.</p><h2 id=\"returns\">Returns and refunds</h2><p>You may return any piece within thirty days of delivery, unworn and with its labels. Returns are collected from your door at no cost, and refunds reach the original payment method within ten working days of arriving at the atelier.</p><h2 id=\"terms\">Terms of sale</h2><p>An order is confirmed when we send the confirmation email; until then we may decline it, for example if a piece is no longer available.</p>"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
