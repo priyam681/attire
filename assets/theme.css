@@ -98,7 +98,7 @@ blockquote,.quote{font:italic 300 40px/1.25 var(--font-heading);text-align:cente
  .head,.split{display:block}.head__side{text-align:left;margin-top:16px}
  .grid{grid-template-columns:repeat(var(--cols-m,2),1fr);gap:32px 10px}.two{grid-template-columns:1fr}.two--flip>:first-child{order:0}
  .split__info{position:static;margin-top:24px}.quick{display:none}.promo{grid-template-columns:1fr 1fr}
- .footer__nav{width:100%;margin-left:0;grid-template-columns:repeat(2,1fr);gap:4px 16px;font-size:24px}.footer h2,.news-section h2{font-size:calc(40px*var(--heading-scale,1))}
+ .footer__nav{width:100%;margin-left:0;grid-template-columns:repeat(2,1fr);gap:4px 16px;font-size:clamp(20px,6.4vw,24px)}.footer h2,.news-section h2{font-size:calc(40px*var(--heading-scale,1))}
 }
 
 /* page width: --pad grows on wide screens, so anything nested inside a padded wrapper goes back to the plain gutter */
