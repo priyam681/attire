@@ -1,12 +1,3 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
     "heading": {
@@ -18,8 +9,38 @@
     "contact": {
       "type": "contact-form",
       "settings": {
-        "houses": "Paris, Milan, Dubai, Shanghai"
-      }
+        "houses": "Paris, Milan, Dubai, Shanghai",
+        "phone": "+33 1 99 00 00 00",
+        "address": "14 rue de Grenelle, 75007 Paris"
+      },
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "How do I book a fitting?",
+            "answer": "Choose A fitting above and tell us which house and which days suit you. Every fitting is private and takes about an hour."
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "Can I return a piece?",
+            "answer": "Yes. Any piece can be returned within thirty days of delivery, unworn and with its labels. We collect it from your door at no cost."
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "When will my refund arrive?",
+            "answer": "Within ten working days of the piece arriving at the atelier, to your original payment method."
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3"
+      ]
     }
   },
   "order": [
