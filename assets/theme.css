@@ -195,7 +195,7 @@ blockquote,.quote{font:italic 300 40px/1.25 var(--font-heading);text-align:cente
 .contact h2,.contact__faq h2{font-style:italic;font-weight:300;font-size:calc(44px*var(--heading-scale,1))}
 .contact__intro>p{max-width:420px;margin-top:12px;font-size:16px}
 .contact__details{margin-top:40px}.contact__details>div{padding:18px 0;border-top:1px solid var(--line)}.contact__details dt{color:var(--muted);font-size:12px}.contact__details dd{font:300 italic 26px/1.3 var(--font-heading);overflow-wrap:anywhere}
-.contact__form{max-width:none;gap:20px;padding:40px;background:color-mix(in srgb,var(--ink) 4%,transparent);border:1px solid var(--line);border-radius:16px}
+.contact__form{width:100%;max-width:560px;justify-self:end;gap:20px;padding:40px;background:color-mix(in srgb,var(--ink) 4%,transparent);border:1px solid var(--line);border-radius:16px}
 .contact__form label{display:block;min-width:0;color:var(--muted);font-size:13px}
 .contact__form :is(input:not([type=radio]),textarea){display:block;width:100%;margin-top:8px;padding:14px 16px;color:var(--ink);font-size:16px;background:var(--bg);border:1px solid var(--line);border-radius:10px;transition:border-color .2s,box-shadow .2s}
 .contact__form :is(input:not([type=radio]),textarea):hover{border-color:var(--muted)}
@@ -212,5 +212,5 @@ blockquote,.quote{font:italic 300 40px/1.25 var(--font-heading);text-align:cente
 .contact__success{padding:14px 18px;border:1px solid var(--line);border-radius:4px}
 .contact__faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px 72px;padding:64px var(--pad) 96px;border-top:1px solid var(--line)}
 .contact__faq details{padding:20px 0;border-bottom:1px solid var(--line)}.contact__faq details:first-child{padding-top:0}.contact__faq summary{gap:16px;font-size:22px}
-@media(max-width:990px){.contact,.contact__faq{grid-template-columns:1fr;gap:32px}.contact{padding-block:32px 48px}.contact__faq{padding-block:48px 64px}}
+@media(max-width:990px){.contact,.contact__faq{grid-template-columns:1fr;gap:32px}.contact__form{justify-self:center}.contact{padding-block:32px 48px}.contact__faq{padding-block:48px 64px}}
 @media(max-width:600px){.contact__form{padding:24px 16px}.contact__pair{grid-template-columns:1fr}}
