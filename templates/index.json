@@ -1,13 +1,45 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "main": {
-      "type": "home-wall"
+      "type": "home-wall",
+      "settings": {
+        "collection": "collection",
+        "hint": "Drag to wander  ·  Click a look to step closer",
+        "scroll": "Scroll to move through",
+        "cursor": "View",
+        "empty": "Import the products and create a collection with the handle “looks” to fill this wall.",
+        "autoplay": true,
+        "direction": "left",
+        "speed": 15,
+        "mobile_speed": 100,
+        "pause_hover": true,
+        "hover_zoom": 10,
+        "drag_speed": 120,
+        "scroll_speed": 100,
+        "open_time": 1100,
+        "bg_color": "",
+        "text_color": ""
+      }
     },
     "newsletter": {
       "type": "newsletter",
       "settings": {
         "heading": "Letters from the atelier",
-        "text": ""
+        "text": "",
+        "email_placeholder": "Your email",
+        "button": "Subscribe →",
+        "success": "Thank you. The next letter is yours.",
+        "bg_color": "",
+        "text_color": ""
       }
     }
   },
