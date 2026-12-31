@@ -12,7 +12,7 @@
     "main": {
       "type": "home-wall",
       "settings": {
-        "collection": "collection",
+        "collection": "looks",
         "hint": "Drag to wander  ·  Click a look to step closer",
         "scroll": "Scroll to move through",
         "cursor": "View",
